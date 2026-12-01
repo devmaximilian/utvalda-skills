@@ -1,0 +1,111 @@
+---
+name: swedish-proofread-general
+description: Proofread Swedish text so it reads as written by a Swede, not translated from English. Load before writing, proposing or reviewing any Swedish wording (web copy, articles, emails, UI text, documents), and whenever a Swedish text sounds off, translated or "not Swedish".
+---
+
+# Swedish proofreading (general)
+
+For every sentence, ask: would a Swede writing from scratch, who had never seen an English version, put it this way? The checks below are aids for finding faults, not bans. Do not over-apply any one of them, and do not treat a phrase as wrong just because English has a similar one.
+
+## How to run the pass
+
+1. Draft from the thought, not from an English sentence.
+2. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
+3. Read again for part 2 (grammar) and part 3 (conventions).
+4. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
+5. Present before and after, with a line on what changed and why.
+
+## 1. The usual tells
+
+- **Definite form only where needed.** English "the" does not map to Swedish definite form. Use bare or indefinite nouns for general statements and anything not yet pointed out: "kontrollera uppgifter", not "kontrollera uppgifterna". Keep definite form for a known, specific or unique thing. Test: could the sentence be about such things in general? Then drop it.
+- **No needless prepositions or particles.** Choose the verb that needs none: "Vi försökte förbättra", not "Vi provade att förbättra"; "två av tre fall", not "i två fall av tre". Keep particles an idiom requires ("lägga undan pengar").
+- **"det som", not "vad som"**, for English relative "what": "Vi visar det som står i avtalet." "Vad" is fine in real and indirect questions ("vad som händer sedan").
+- **No emphasis words.** Cut "verkligen", "just", "helt", "väldigt", "unik" where they only add weight.
+- **The plain term of the field, not a paraphrase or an everyday stand-in.**
+- **No Oxford comma.** Swedish never puts a comma before "och", "eller" or "samt" in a list: "lån, avgifter och skatter", not "lån, avgifter, och skatter".
+- **Swedish register: modest, orderly, plain.** No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise, no superlatives without a comparison, few exclamation marks.
+
+## 2. Sentence preferences
+
+- **The topic is the subject**, in s-passive if needed: "Priset höjdes med 5 % 2024." Do not add "vi" or an actor just to make a sentence active.
+- **A passive with an "av" agent is out**: "Vi granskar texten", not "Texten granskas av oss". ("styrs av regler", "beror på" with a thing are fine.)
+- **"Vi" for what we have done or stand for**, with "har" in a main clause ("Vi har läst ..."); drop "har" in a subordinate clause ("regler som vi skrivit"). Do not repeat "vi" within a sentence.
+- **Shortest wording that is still clear.** Do not repeat a noun the reader already has; no tacked-on clause explaining the process.
+- **One exact verb over a paraphrase**, even a formal one: "tillkommer", "förekommer", "tillgängliggör".
+- **Describe the thing, not the reader**: "Tabellen visar lånen.", not "Här kan du se lånen." Point with a plain definite noun: "Sidan visar ...".
+- **Amounts**: "är" plus signs ("Avgiften är 720 kr/m² per år."). A change: "Lånen ökade med 2,4 mnkr 2024." Time last when it is not the point.
+- **Comparison**: two sentences with both figures; let the reader compare.
+- **Definition**: "X är Y."
+- **Missing value**: "Uppgift om ränta saknas." Uncertainty: "Fel kan förekomma."
+- **Say the link between sentences**: "Därför", "alltså", "däremot", "dessutom", rather than dashes, semicolons or unlinked sentences.
+- **A request is friendly and comes first**: "Hör gärna av dig om du hittar ett fel." A caveat is a plain imperative: "Kontrollera viktiga uppgifter mot originalet."
+- **Generic statements in indefinite singular**: "En förening med lån betalar ränta."
+- **Present tense for the future**; "kommer att" only for prediction.
+- **Headings**: a short noun phrase, capital on the first word only, no full stop.
+
+## 3. Grammar where Swedish differs from English
+
+**Articles and possessives**
+- No article for a role after vara/bli/som: "hon är ordförande".
+- Verb and noun forming one activity take a bare noun: "ta lån", "betala avgift".
+- No definite ending after a genitive, a possessive, "samma", "nästa", "följande", "varje", "denna". "Den här" does take it.
+- Adjective before a definite noun needs article and ending: "den stora skulden".
+- English "your/its" is over-translated: "Avgiften höjdes", not "Föreningen höjde sin avgift". "Sin" points to the subject of its own clause; "dess/deras" elsewhere.
+
+**Word order**
+- Finite verb second in a main clause: "I år höjde föreningen avgiften."
+- "Inte" and other sentence adverbs before the verb in a subordinate clause ("som inte har"), after it in a main clause ("Vi visar också").
+- Keep what stands before the verb short; main point first, condition after.
+- Do not start every sentence with the subject; open with what was just mentioned or with time and place.
+- Particle before the object: "lägga undan pengar".
+
+**Verbs**
+- English "is" spreads over "står" (text), "ligger" (level, place), "finns" (existence), "blir" (result).
+- English -ing: use an att-clause, an infinitive or a new sentence. No participle openers ("Baserat på ...").
+- Preteritum with a stated past time; perfekt for a result that still holds.
+- "Man" as generic subject; "du" only when addressing the reader. Overused "du kan" is a tell.
+- Split separable verbs in plain prose: "ta bort", not "borttaga".
+- Verbs over nouns: "kontrollera", not "genomföra en kontroll av".
+
+**Prepositions** (they do not translate)
+- "2024" or "under 2024", never "i 2024". "På tio år" for change, "i tio år" for duration. "Med tiden", not "över tid".
+- "öka med 5 procent", "öka till 720 kronor", "en ökning på 5 procent".
+- "orsak till", "skäl till", "brist på", "behov av", "krav på", "ansvar för", "tillgång till", "uppgift om", "jämfört med".
+- English "of" is rarely "av": use a compound, a genitive or the noun's own preposition ("priset på", "kartan över").
+
+**Borrowed phrases and false friends**
+
+| Tell | Usually better |
+| --- | --- |
+| när det kommer till | när det gäller |
+| ta plats (happen) | äga rum, ske |
+| spendera tid | ägna tid åt |
+| göra skillnad | spela roll |
+| över tid | med tiden, genom åren |
+| i slutändan | till slut |
+| baserat på | utifrån, enligt |
+| ha en påverkan på | påverka |
+| göra ett beslut | fatta beslut |
+| adressera ett problem | ta itu med |
+| vänligen ... | plain imperative or "... gärna" |
+
+"eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
+
+**Everyday word over office word**: inte (ej), bara (endast), och (samt), men (dock), om (huruvida, avseende, gällande), få (erhålla), ge (tillhandahålla), eftersom (då), som (vilken).
+
+## 4. Writing conventions (Språkrådet)
+
+- Compounds are one word ("avgiftshöjning"); hyphen with abbreviations and numbers ("K3-regler", "50-talet").
+- Small letter for weekdays, months, languages, nationalities and titles. Only the first word of a heading or multi-word name is capitalised.
+- "24 768", "3,5", "50 %", "720 kr/m²", each with a non-breaking space. Small and round numbers in letters.
+- "18 november 2026" in text, "2026-11-18" alone; "kl. 9.45".
+- Ranges with an en dash, no spaces: "2019–2024". No em dash. Minus is "−".
+- Quotation marks ”like this”.
+- No comma after a short opening adverbial or before an "att"-clause. (For lists, see "No Oxford comma" in part 1.)
+- Genitive without apostrophe: "Bolagsverkets", "Lars lägenhet".
+- "De" subject, "dem" object; "var" position, "vart" direction; "före" + noun, "innan" + clause.
+- Address the reader as "du", lower case. Swedish has no "please".
+
+## When a native speaker corrects a wording
+
+Their correction outranks everything here. Add it to part 1 or 2 with their fix as the example.
