@@ -22,3 +22,7 @@ cp -r utvalda-skills/skills/swedish-proofread-general ~/.claude/skills/
 Other agents use their own skills directory. See the documentation of your agent.
 
 You can also paste the content of a `SKILL.md` file into any chat assistant as instructions.
+
+## License
+
+[MIT](LICENSE)
