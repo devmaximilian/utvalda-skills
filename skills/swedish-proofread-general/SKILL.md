@@ -23,6 +23,8 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - **No emphasis words.** Cut "verkligen", "just", "helt", "väldigt", "unik" where they only add weight.
 - **The plain term of the field, not a paraphrase or an everyday stand-in.**
 - **No Oxford comma.** Swedish never puts a comma before "och", "eller" or "samt" in a list: "lån, avgifter och skatter", not "lån, avgifter, och skatter".
+- **Capital letter only where Swedish needs one.** Only the first word of a title or multi-word name takes a capital: "Sagan om ringen", "Förenta nationerna", "Svenska kyrkan". Weekdays, months, languages, nationalities and job titles are lower case. No capital after a colon unless a full sentence follows.
+- **No apostrophe, ever.** Genitive takes a plain -s: "Annas café", "Bolagsverkets", and no extra -s after a name ending in s: "Lars lägenhet". An ending on an abbreviation or numeral takes a colon: "EU:s", "SMS:et", "USB:er", "3:e". A compound with an abbreviation or numeral takes a hyphen: "K3-regler", "1990-talet".
 - **Swedish register: modest, orderly, plain.** No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise, no superlatives without a comparison, few exclamation marks.
 
 ## 2. Sentence preferences
@@ -96,13 +98,11 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 ## 4. Writing conventions (Språkrådet)
 
 - Compounds are one word ("avgiftshöjning"); hyphen with abbreviations and numbers ("K3-regler", "50-talet").
-- Small letter for weekdays, months, languages, nationalities and titles. Only the first word of a heading or multi-word name is capitalised.
 - "24 768", "3,5", "50 %", "720 kr/m²", each with a non-breaking space. Small and round numbers in letters.
 - "18 november 2026" in text, "2026-11-18" alone; "kl. 9.45".
 - Ranges with an en dash, no spaces: "2019–2024". No em dash. Minus is "−".
 - Quotation marks ”like this”.
 - No comma after a short opening adverbial or before an "att"-clause. (For lists, see "No Oxford comma" in part 1.)
-- Genitive without apostrophe: "Bolagsverkets", "Lars lägenhet".
 - "De" subject, "dem" object; "var" position, "vart" direction; "före" + noun, "innan" + clause.
 - Address the reader as "du", lower case. Swedish has no "please".
 
