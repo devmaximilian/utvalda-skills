@@ -110,7 +110,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 | vid slutet av | i slutet av |
 | jag har bott här sedan tre år | jag har bott här i tre år |
 | så mycket människor | så många människor |
-| jobba full tid, part time | jobba heltid, deltid |
+| jobba full tid ("full" means drunk), part time | jobba heltid, deltid |
 | Kära kund (letter opening) | Hej |
 | vi är stolta att presentera | cut it; say what is new |
 
