@@ -26,6 +26,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - **Capital letter only where Swedish needs one.** Only the first word of a title or multi-word name takes a capital: "Sagan om ringen", "Förenta nationerna", "Svenska kyrkan". Weekdays, months, languages, nationalities and job titles are lower case. No capital after a colon unless a full sentence follows.
 - **No apostrophe, ever.** Genitive takes a plain -s: "Annas café", "Bolagsverkets", and no extra -s after a name ending in s: "Lars lägenhet". An ending on an abbreviation or numeral takes a colon: "EU:s", "SMS:et", "USB:er", "3:e". A compound with an abbreviation or numeral takes a hyphen: "K3-regler", "1990-talet".
 - **Swedish words, not English ones.** Use the Swedish word, not an English word or a Swedish verb made from one ("supporta", "deploya"): "återkoppling", not "feedback"; "stödja", not "supporta". When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "deadline", "skrolla"). See the word list in part 3.
+- **Compounds are one word.** A split compound (särskrivning) changes the meaning and is the error Swedes notice most: "sjuksköterska", not "sjuk sköterska" (a nurse who is ill); "rökfritt", not "rök fritt"; "avgiftshöjning".
 - **Swedish register: modest, orderly, plain.** No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise, no superlatives without a comparison, few exclamation marks.
 
 ## 2. Sentence preferences
@@ -96,6 +97,21 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 | så långt (so far) | hittills |
 | i slutet av dagen | när allt kommer omkring |
 | ha en bra dag | ha det bra |
+| jag är ledsen (apology) | förlåt, tyvärr, jag beklagar |
+| du är välkommen (reply to thanks) | varsågod, ingen orsak |
+| känn dig fri att ... | du får gärna ..., hör gärna av dig |
+| det är upp till dig | du bestämmer, det är ditt val |
+| vara på samma sida | vara överens |
+| tänka utanför boxen | tänka nytt |
+| lågt hängande frukt | det som är lätt att åtgärda |
+| på daglig basis | dagligen |
+| på regelbunden basis | regelbundet |
+| springa ett företag | driva ett företag |
+| vid slutet av | i slutet av |
+| jag har bott här sedan tre år | jag har bott här i tre år |
+| så mycket människor | så många människor |
+| Kära kund (letter opening) | Hej |
+| vi är stolta att presentera | cut it; say what is new |
 
 **English words and Swenglish verbs**
 
@@ -134,19 +150,28 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 
 Keep an English term only when the field has no Swedish one and Swedes in the field use it ("server", "cache"). Check doubtful words in SAOL on svenska.se.
 
-"eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
+"eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "notera" = anteckna, not märka; "applicera" = stryka på, not söka; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
+
+**Errors Swedes make**
+
+- **"att" or "och"**: "att" before an infinitive, "och" between two verbs in the same form. "Jag försöker att sova", not "Jag försöker och sova"; "Glöm inte att ringa". "Sitter och läser" is correct. Test: English "to" is "att", English "and" is "och".
+- **"de" or "dem"**: "de" is subject, "dem" is object. Test: English "they" is "de", English "them" is "dem". "Dom" is speech only, never in writing.
+- **Comparison**: "större än", not "större som"; "bättre", not "mer bättre"; "mer intressant" or "intressantare", not "mer intressantare".
+- **Doubled words**: "anledningen är att", not "anledningen är för att"; "på grund av", not "pga av".
+- **"jag" or "mig"**: "Anna och jag gick", not "Mig och Anna gick". Put yourself last.
+- **Chat words in prose**: no "typ", "asså", "iaf" or "dom". Write out "till exempel", "bland annat" and "på grund av" in running text.
+- **Frequent misspellings**: "intressant", "parallell", "definitivt", "rekommendera", "kommunicera", "självklart".
 
 **Everyday word over office word**: inte (ej), bara (endast), och (samt), men (dock), om (huruvida, avseende, gällande), få (erhålla), ge (tillhandahålla), eftersom (då), som (vilken).
 
 ## 4. Writing conventions (Språkrådet)
 
-- Compounds are one word ("avgiftshöjning"); hyphen with abbreviations and numbers ("K3-regler", "50-talet").
 - "24 768", "3,5", "50 %", "720 kr/m²", each with a non-breaking space. Small and round numbers in letters.
-- "18 november 2026" in text, "2026-11-18" alone; "kl. 9.45".
+- "18 november 2026" in text, "2026-11-18" alone, never "November 18, 2026". 24-hour clock: "kl. 15.00", not "3 PM"; "kl. 9.45".
 - Ranges with an en dash, no spaces: "2019–2024". No em dash. Minus is "−".
 - Quotation marks ”like this”.
 - No comma after a short opening adverbial or before an "att"-clause. (For lists, see "No Oxford comma" in part 1.)
-- "De" subject, "dem" object; "var" position, "vart" direction; "före" + noun, "innan" + clause.
+- "var" position, "vart" direction; "före" + noun, "innan" + clause.
 - Address the reader as "du", lower case. Swedish has no "please".
 
 ## When a native speaker corrects a wording
