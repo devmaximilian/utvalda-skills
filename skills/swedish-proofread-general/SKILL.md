@@ -25,6 +25,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - **No Oxford comma.** Swedish never puts a comma before "och", "eller" or "samt" in a list: "lån, avgifter och skatter", not "lån, avgifter, och skatter".
 - **Capital letter only where Swedish needs one.** Only the first word of a title or multi-word name takes a capital: "Sagan om ringen", "Förenta nationerna", "Svenska kyrkan". Weekdays, months, languages, nationalities and job titles are lower case. No capital after a colon unless a full sentence follows.
 - **No apostrophe, ever.** Genitive takes a plain -s: "Annas café", "Bolagsverkets", and no extra -s after a name ending in s: "Lars lägenhet". An ending on an abbreviation or numeral takes a colon: "EU:s", "SMS:et", "USB:er", "3:e". A compound with an abbreviation or numeral takes a hyphen: "K3-regler", "1990-talet".
+- **Swedish words, not English ones.** Use the Swedish word, not an English word or a Swedish verb made from one ("supporta", "deploya"): "återkoppling", not "feedback"; "stödja", not "supporta". When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "skrolla"). See the word list in part 3.
 - **Swedish register: modest, orderly, plain.** No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise, no superlatives without a comparison, few exclamation marks.
 
 ## 2. Sentence preferences
@@ -90,6 +91,49 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 | göra ett beslut | fatta beslut |
 | adressera ett problem | ta itu med |
 | vänligen ... | plain imperative or "... gärna" |
+| det gör sense | det är rimligt, det stämmer |
+| i termer av | när det gäller, i fråga om |
+| så långt (so far) | hittills |
+| i slutet av dagen | när allt kommer omkring |
+| ha en bra dag | ha det bra |
+
+**English words and Swenglish verbs**
+
+| Tell | Usually better |
+| --- | --- |
+| deadline | sista dag, tidsgräns |
+| feedback, input | återkoppling, synpunkter |
+| issue | problem, fråga, ärende |
+| case | fall, ärende |
+| event | evenemang |
+| workshop | arbetsmöte |
+| meeting, call | möte, samtal |
+| outcome | resultat, utfall |
+| key takeaways | slutsatser, det viktigaste |
+| insights | insikter, lärdomar |
+| best practice | beprövad metod, god praxis |
+| roadmap | färdplan |
+| onboarding | introduktion |
+| benchmark | jämförelse, riktmärke |
+| dashboard | översikt |
+| performance | prestanda (technical), resultat |
+| community | gemenskap |
+| followers | följare |
+| supporta | stödja |
+| briefa | informera, sätta in |
+| pitcha | presentera |
+| launcha | lansera |
+| releasa | släppa, ge ut |
+| deploya | driftsätta |
+| implementera | införa, genomföra |
+| forwarda | vidarebefordra |
+| checka av | stämma av, kontrollera |
+| tracka | följa upp, spåra |
+| sharea | dela |
+| scrolla | skrolla, bläddra |
+| streama | strömma |
+
+Keep an English term only when the field has no Swedish one and Swedes in the field use it ("server", "cache"). Check doubtful words in SAOL on svenska.se.
 
 "eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
 
