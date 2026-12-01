@@ -1,4 +1,4 @@
-# selektiva-skills
+# utvalda-skills
 
 A curated selection of my Claude skills, shared for anyone who finds them useful.
 
@@ -13,8 +13,8 @@ A curated selection of my Claude skills, shared for anyone who finds them useful
 Copy a skill folder into your Claude skills directory:
 
 ```bash
-git clone https://github.com/devmaximilian/selektiva-skills.git
-cp -r selektiva-skills/skills/swedish-proofread-general ~/.claude/skills/
+git clone https://github.com/devmaximilian/utvalda-skills.git
+cp -r utvalda-skills/skills/swedish-proofread-general ~/.claude/skills/
 ```
 
 Claude Code picks up the skill in the next session.
