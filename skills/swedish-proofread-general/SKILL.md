@@ -110,7 +110,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 | vid slutet av | i slutet av |
 | jag har bott här sedan tre år | jag har bott här i tre år |
 | så mycket människor | så många människor |
-| jobba full tid ("full" means drunk), part time | jobba heltid, deltid |
+| jobba full tid, part time | jobba heltid, deltid |
 | Kära kund (letter opening) | Hej |
 | vi är stolta att presentera | cut it; say what is new |
 
@@ -151,7 +151,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 
 Keep an English term only when the field has no Swedish one and Swedes in the field use it ("server", "cache"). Check doubtful words in SAOL on svenska.se.
 
-"eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "notera" = anteckna, not märka; "applicera" = stryka på, not söka; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
+"eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "notera" = anteckna, not märka; "applicera" = stryka på, not söka; "full" also means drunk, so English "full" is usually "hel", "hela", "fullständig" or "fullt ut": "heltid", "ett helt år", "betala hela beloppet" (not "betala i full"), "fullständigt namn", "läs hela texten". Swedish idioms such as "full fart" and "fullt ansvar" are fine; "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi".
 
 **Errors Swedes make**
 
