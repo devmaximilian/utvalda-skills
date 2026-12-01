@@ -1,6 +1,8 @@
 # utvalda-skills
 
-A curated selection of my Claude skills, shared for anyone who finds them useful.
+A curated selection of my agent skills, shared for anyone who finds them useful.
+
+Each skill is a folder with a `SKILL.md` file in the [Agent Skills](https://agentskills.io) format. Claude Code, Codex, GitHub Copilot, Cursor and other agents that support this format can use them.
 
 ## Skills
 
@@ -10,11 +12,13 @@ A curated selection of my Claude skills, shared for anyone who finds them useful
 
 ## Installation
 
-Copy a skill folder into your Claude skills directory:
+Copy a skill folder into the skills directory of your agent. For example, for Claude Code:
 
 ```bash
 git clone https://github.com/devmaximilian/utvalda-skills.git
 cp -r utvalda-skills/skills/swedish-proofread-general ~/.claude/skills/
 ```
 
-Claude Code picks up the skill in the next session.
+Other agents use their own skills directory. See the documentation of your agent.
+
+You can also paste the content of a `SKILL.md` file into any chat assistant as instructions.
