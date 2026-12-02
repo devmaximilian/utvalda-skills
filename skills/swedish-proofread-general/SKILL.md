@@ -11,7 +11,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 
 1. Draft from the thought, not from an English sentence.
 2. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
-3. Read again for part 2 (grammar) and part 3 (conventions).
+3. Read again for part 2 (sentences), part 3 (grammar), part 4 (politeness and greetings) and part 5 (conventions).
 4. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
 5. Present before and after, with a line on what changed and why.
 
@@ -165,7 +165,41 @@ Keep an English term only when the field has no Swedish one and Swedes in the fi
 
 **Everyday word over office word**: inte (ej), bara (endast), och (samt), men (dock), om (huruvida, avseende, gällande), få (erhålla), ge (tillhandahålla), eftersom (då), som (vilken).
 
-## 4. Writing conventions (Språkrådet)
+## 4. Politeness and greetings
+
+Politeness is welcome in Swedish, but it is short and plain. One warm phrase is enough. Keep a polite phrase the writer chose; tone it down when it is hyperbolic or sounds American, and say why.
+
+**Tone down**
+
+| Hyperbolic | Swedish level |
+| --- | --- |
+| Hoppas du har en fantastisk dag! | Ha en trevlig dag. / Trevlig helg! |
+| Tack så otroligt mycket för ditt fantastiska svar! | Tack för svaret! / Stort tack för hjälpen. |
+| Vi är så glada att få välkomna dig! | Välkommen! |
+| Jag hoppas att det här mejlet hittar dig väl. | cut it |
+| Tveka inte att höra av dig! | Hör gärna av dig. |
+| Vi ser verkligen fram emot att träffa dig! | Vi ser fram emot att träffa dig. |
+| Absolut! / Självklart! (as filler) | Ja. / Det går bra. |
+
+Fine as they are: "Tack!", "Tack för hjälpen", "Tack på förhand", "Hör gärna av dig", "Trevlig helg", "Ha det bra", "Vi hörs".
+
+**Openings**
+
+- "Hej Anna!" or "Hej Anna," is the standard opening, also at work. No comma between "Hej" and the name.
+- "Hej!" or "Hej alla!" for an unknown reader or a group.
+- "God dag" is a dated but accepted opening for a formal letter.
+- "Bästa Anna" is formal and somewhat dated.
+- "Kära" only in a personal letter, never to a customer.
+
+**Closings**
+
+- "Med vänlig hälsning" is the traditional closing and is right in any formal or work text. "Vänliga hälsningar" is just as common.
+- "Hälsningar" is short and neutral.
+- "Bästa hälsningar" is newer and accepted; "Varma hälsningar" only for people the writer knows.
+- "Högaktningsfullt" is old and very formal; use it only in an official letter that asks for it.
+- No comma after the closing; the name goes on the next line. Write the closing out in full, not "MVH", at least in first contact.
+
+## 5. Writing conventions (Språkrådet)
 
 - "24 768", "3,5", "50 %", "720 kr/m²", each with a non-breaking space. Small and round numbers in letters.
 - "18 november 2026" in text, "2026-11-18" alone, never "November 18, 2026". 24-hour clock: "kl. 15.00", not "3 PM"; "kl. 9.45".
