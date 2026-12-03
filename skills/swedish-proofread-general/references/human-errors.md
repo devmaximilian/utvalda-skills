@@ -7,8 +7,12 @@ Read when reviewing a text a person wrote. Generated text rarely has these fault
 - **Comparison**: "större än", not "större som"; "bättre", not "mer bättre"; "mer intressant" or "intressantare", not "mer intressantare".
 - **Doubled words**: "anledningen är att", not "anledningen är för att"; "på grund av", not "pga av".
 - **"jag" or "mig"**: "Anna och jag gick", not "Mig och Anna gick". Put yourself last.
-- **Chat words in prose**: no "typ", "asså", "iaf" or "dom" (speech only). Write out "till exempel", "bland annat" and "på grund av" in running text.
+- **Chat words in prose**: no "typ", "asså" or "iaf". "Dom" is speech only; write "de" or "dem", in chat too. Write out "till exempel", "bland annat" and "på grund av" in running text.
 - **Frequent misspellings**: "intressant", "parallell", "definitivt", "rekommendera", "kommunicera", "självklart".
 - **Comma splice**: two main clauses joined by only a comma. Use a full stop, colon or "och": "Nu är det officiellt: från och med 1 mars flyttar vi".
 - **Double consonants**: "inflyttning", "tillbaka", "allmän". Look up when unsure.
 - **Name + noun is not split**: "Azure-workshopen", "Jira-ärendet", not "Azure workshopen".
+- **Sentence ends**: every sentence ends with a full stop, question mark or exclamation mark, also the last one.
+- **"mellan X och Y"**, never "mellan X–Y": "mellan 8 och 16" or "kl. 8–16".
+- **One tense for when things happened**: "I går frågade han", not "I går frågar han".
+- **Repeated words**: no word or root repeated in neighbouring clauses.
