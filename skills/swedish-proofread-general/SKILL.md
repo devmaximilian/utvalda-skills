@@ -5,25 +5,26 @@ description: Proofread Swedish text so it reads as written by a Swede, not trans
 
 # Swedish proofreading (general)
 
-For every sentence, ask: would a Swede writing from scratch, who had never seen an English version, put it this way? The checks below are aids for finding faults, not bans. Do not over-apply any one of them, and do not treat a phrase as wrong just because English has a similar one.
+For every sentence, ask: would a Swede writing from scratch, who had never seen an English version, put it this way? The checks below are aids for finding faults, not bans. Do not over-apply any one of them, and do not treat a phrase as wrong just because English has a similar one. Change a sentence only when you can name what is wrong with it; a rule matching a word is not a fault. A good text may need no changes, and then say so.
 
 ## How to run the pass
 
 1. When writing, draft from the thought, not from an English sentence. When reviewing, start at step 2.
-2. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
-3. Read again for part 2 (sentences), part 3 (grammar and words) and part 4 (conventions). For an email, letter or chat message, also read [references/letters.md](references/letters.md). When the text was written by a person, not generated, also read [references/human-errors.md](references/human-errors.md).
-4. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
-5. Present before and after, with a line on what changed and why.
+2. When a person wrote the text, make a minimal edit: read [references/human-errors.md](references/human-errors.md) first, then check parts 3 and 4 and the compound, capital, apostrophe and English-word items in part 1. Fix errors only. Keep the writer's voice and register, including "kommer att", "sin/sina", exclamation marks and emphasis. Skip part 2, then go to step 5.
+3. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
+4. Read again for part 2 (sentences), part 3 (grammar and words) and part 4 (conventions). For an email, letter or chat message, also read [references/letters.md](references/letters.md).
+5. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
+6. Present before and after, with a line on what changed and why.
 
 ## 1. The usual tells
 
-- **Definite form only where needed.** English "the" does not map to Swedish definite form. Use bare or indefinite nouns for general statements and anything not yet pointed out: "kontrollera uppgifter", not "kontrollera uppgifterna". Keep definite form for a known, specific or unique thing. Test: could the sentence be about such things in general? Then drop it.
-- **No needless prepositions or particles.** Choose the verb that needs none: "Vi försökte förbättra", not "Vi provade att förbättra"; "två av tre fall", not "i två fall av tre". Keep particles an idiom requires, before the object: "lägga undan pengar".
+- **Definite form only where needed.** English "the" does not map to Swedish definite form. Use bare or indefinite nouns for general statements and anything not yet pointed out: "kontrollera uppgifter", not "kontrollera uppgifterna". Keep definite form for a known, specific or unique thing, including what the context has already pointed out, such as a project's own files in instructions: "installera beroendena". Test: could the sentence be about such things in general? Then drop it.
+- **No needless prepositions or particles.** Choose the verb that needs none: "diskutera frågan", not "diskutera om frågan"; "två av tre fall", not "i två fall av tre". Keep particles an idiom requires, before the object: "lägga undan pengar".
 - **"det som", not "vad som"**, for English relative "what": "Vi visar det som står i avtalet." "Vad" is fine in real and indirect questions ("vad som händer sedan").
-- **Swedish register: modest, orderly, plain.** Cut emphasis words that only add weight ("verkligen", "just", "helt", "väldigt", "unik"). No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise ("vi är stolta att presentera": say what is new), no superlatives without a comparison, few exclamation marks.
-- **No stock phrases or empty claims.** Cut filler that says nothing: "Det är viktigt att notera", "Sammanfattningsvis", "Jag vill passa på att", "robust", "sömlös", "innovativ", and adjective triads such as "skalbar, säker och kostnadseffektiv". State what supports a claim, or delete it. "Utmaningar" meaning problems is "problem".
+- **Swedish register: modest, orderly, plain.** Cut emphasis words that only add weight ("verkligen", "just", "helt", "väldigt", "unik"). Keep fixed phrases that contain them ("helt enkelt", "på riktigt", "just nu"), and one warm word in an apology or thanks ("Vi beklagar verkligen"). No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise ("vi är stolta att presentera": say what is new), no superlatives without a comparison, few exclamation marks.
+- **No stock phrases or empty claims.** Cut filler that says nothing: "Det är viktigt att notera", "Sammanfattningsvis", "Jag vill passa på att", "robust", "sömlös", "innovativ", and adjective triads such as "skalbar, säker och kostnadseffektiv". State what supports a claim, or delete it. "Utmaningar" meaning problems is "problem". "Säkerställa" (se till att), "möjliggöra" (göra det möjligt, låta) and "vidta åtgärder" (åtgärda) are overused; keep them only in contracts and offers. No trailing ", vilket ..." clause that comments on the whole sentence: start a new sentence or cut it.
 - **The plain term of the field, not a paraphrase or an everyday stand-in.**
-- **Swedish words, except the field's own terms.** Replace an English word or a Swedish verb made from one ("feedback", "supporta") when Swedish has a word with the same meaning. In technical and professional text, the term the field uses in writing wins: keep "workshop", "pipeline", "release", "tenant", "deploy" and "implementera" where practitioners use them. Check that a Swedish replacement means the same: a deploy to a test environment is not "driftsättning". When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "deadline"). See the lists in part 3.
+- **Swedish words, except the field's own terms.** Replace an English word or a Swedish verb made from one ("feedback", "supporta") when Swedish has a word with the same meaning. In technical and professional text, the term the field uses in writing wins: keep "workshop", "pipeline", "release", "tenant" and "implementera" where practitioners use them. When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "deadline"). See the lists in part 3.
 - **Compounds are one word.** A split compound (särskrivning) changes the meaning and is the error Swedes notice most: "sjuksköterska", not "sjuk sköterska" (a nurse who is ill); "rökfritt", not "rök fritt"; "prishöjning".
 - **No Oxford comma.** Never a comma before "och", "eller" or "samt" in a list: "lån, avgifter och skatter".
 - **Capital letter only where Swedish needs one.** Only the first word of a title or multi-word name: "Sagan om ringen", "Förenta nationerna", "Svenska kyrkan". Product and brand names keep their official form: "Azure DevOps", "SharePoint". Weekdays, months, languages, nationalities and job titles are lower case. No capital after a colon unless a full sentence follows.
@@ -31,20 +32,20 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 
 ## 2. Sentence preferences
 
-These fit reports, documents and web prose. In emails, chat and UI text, keep "jag", "vi" and "du" when they show who does what, and short unlinked sentences are normal.
+These fit reports, documents and informational web pages. In emails, chat, UI text, marketing copy and journalism, keep "jag", "vi" and "du", address the reader directly, and keep short unlinked sentences, fragments and imperative headings when they carry the message.
 
 - **The topic is the subject**, in s-passive if needed: "Priset höjdes med 5 % 2024." Do not add "vi" or an actor just to make a sentence active.
-- **No passive with an "av" agent**: "Vi granskar texten", not "Texten granskas av oss". ("styrs av regler", "beror på" with a thing are fine.)
+- **No passive with an "av" agent**: "Vi granskar texten", not "Texten granskas av oss". ("styrs av regler", "beror på" with a thing are fine.) Keep an av-passive when the thing acted on is the topic carried over from the previous sentence: "Beslutet välkomnas av oppositionen."
 - **"Vi" for what we have done or stand for**, with "har" in a main clause ("Vi har läst ..."); drop "har" in a subordinate clause ("regler som vi skrivit"). Do not repeat "vi" within a sentence.
 - **Shortest wording that is still clear.** Do not repeat a noun the reader already has; no tacked-on clause explaining the process.
 - **One exact verb over a paraphrase or noun phrase**, even a formal one: "kontrollera", not "genomföra en kontroll av"; "tillkommer", "förekommer", "tillgängliggör".
 - **Describe the thing, not the reader**: "Tabellen visar kostnaderna.", not "Här kan du se kostnaderna." Point with a plain definite noun: "Sidan visar ...".
 - **Amounts**: "är" plus signs ("Licensen kostar 450 kr per användare och månad."). A change: "Kostnaden ökade med 2,4 mnkr 2024." Time last when it is not the point.
 - **Comparison**: two sentences with both figures; let the reader compare. **Definition**: "X är Y." **Missing value**: "Uppgift om pris saknas." **Uncertainty**: "Fel kan förekomma."
-- **Say the link between sentences** in running prose: "Därför", "alltså", "däremot", "dessutom", rather than dashes, semicolons or unlinked sentences.
+- **Say the link between sentences** in running prose: "Därför", "alltså", "däremot", "dessutom", rather than semicolons or unlinked sentences.
 - **A request is friendly and comes first**: "Hör gärna av dig om du hittar ett fel." A caveat is a plain imperative: "Kontrollera viktiga uppgifter mot originalet." Swedish has no "please".
 - **Generic statements in indefinite singular**: "Ett företag med lån betalar ränta."
-- **Present tense for the future**; "kommer att" only for prediction.
+- **Present tense for the future**; "kommer att" only for prediction. "Ska" for a plan or decision is not future tense; keep it.
 - **Headings**: a short noun phrase, capital on the first word only, no full stop.
 
 ## 3. Grammar and words where Swedish differs from English
@@ -75,7 +76,7 @@ These fit reports, documents and web prose. In emails, chat and UI text, keep "j
 - "2024" or "under 2024", never "i 2024". "På tio år" for change, "i tio år" for duration. "Med tiden", not "över tid".
 - "öka med 5 procent", "öka till 720 kronor", "en ökning på 5 procent".
 - "orsak till", "skäl till", "brist på", "behov av", "krav på", "ansvar för", "tillgång till", "uppgift om", "jämfört med".
-- English "of" is rarely "av": use a compound, a genitive or the noun's own preposition ("priset på", "kartan över"). Partitive "en av", "två av tre" is correct.
+- English "of" is rarely "av": use a compound, a genitive or the noun's own preposition ("priset på", "kartan över"). Partitive "en av", "två av tre" and verbal nouns ("bygget av", "granskning av") keep "av".
 
 **Borrowed phrases** (tell → usually better)
 - när det kommer till → när det gäller; i termer av → när det gäller, i fråga om
@@ -83,7 +84,6 @@ These fit reports, documents and web prose. In emails, chat and UI text, keep "j
 - över tid → med tiden, genom åren; i slutändan → till slut; i slutet av dagen → när allt kommer omkring
 - baserat på → utifrån, enligt; ha en påverkan på → påverka; göra ett beslut → fatta beslut
 - adressera ett problem → ta itu med; det gör sense → det är rimligt, det stämmer
-- säkerställa → se till att; möjliggöra → göra det möjligt, låta; vidta åtgärder → åtgärda
 - nå ut till → kontakta, höra av sig till; låt mig veta → säg till, hör av dig
 - ta till nästa nivå → say what improves; designad för → gjord för, byggd för
 - vänligen ... → plain imperative or "... gärna"; känn dig fri att ... → du får gärna ..., hör gärna av dig
@@ -93,23 +93,23 @@ These fit reports, documents and web prose. In emails, chat and UI text, keep "j
 - springa ett företag → driva ett företag; vid slutet av → i slutet av
 - jag har bott här sedan tre år → i tre år; så mycket människor → så många människor
 - jobba full tid, part time → jobba heltid, deltid
-- ha en bra dag → ha en trevlig dag, trevlig helg; jag är ledsen (apology) → förlåt, tyvärr, jag beklagar; du är välkommen (reply to thanks) → varsågod, ingen orsak
+- jag är ledsen (apology) → förlåt, tyvärr, jag beklagar; du är välkommen (reply to thanks) → varsågod, ingen orsak
 
 **English words and Swenglish verbs** (tell → usually better, unless the field uses the English term; see part 1)
 - feedback, input → återkoppling, synpunkter; issue → problem, fråga, ärende; case → fall, ärende
 - event → evenemang; meeting, call → möte, samtal
 - outcome → resultat, utfall; key takeaways → slutsatser, det viktigaste; insights → insikter, lärdomar
-- best practice → beprövad metod, god praxis; roadmap → färdplan; onboarding → introduktion
+- best practice → beprövad metod, god praxis; roadmap (non-technical) → färdplan; onboarding → introduktion
 - benchmark → jämförelse, riktmärke; dashboard (non-technical) → översikt; performance → prestanda (technical), resultat
 - community → gemenskap; followers → följare
 - supporta → stödja; briefa → informera, sätta in; pitcha → presentera; launcha → lansera
-- releasa → släppa, ge ut; deploya → driftsätta (to production only)
+- releasa → släppa, ge ut; deploya, deploy → driftsätta
 - forwarda → vidarebefordra; checka av → stämma av, kontrollera; tracka → följa upp, spåra
 - sharea → dela; scrolla → skrolla, bläddra; streama → strömma
 
 Keep an English term when the field has no Swedish one or Swedes in the field write it ("server", "cache", "pipeline"). Check doubtful words in SAOL on svenska.se.
 
-**False friends**: "eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "notera" = anteckna, not märka; "applicera" = stryka på or apply a patch, never söka (apply for); "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi". "Full" also means drunk, so English "full" is usually "hel", "hela", "fullständig" or "fullt ut": "ett helt år", "betala hela beloppet" (not "betala i full"), "fullständigt namn", "läs hela texten". Swedish idioms such as "full fart", "full kontroll" and "fullt ansvar" are fine.
+**False friends**: "eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "applicera" = stryka på or apply a patch, never söka (apply for); "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi". "Full" also means drunk, so English "full" is usually "hel", "hela", "fullständig" or "fullt ut": "ett helt år", "betala hela beloppet" (not "betala i full"), "fullständigt namn", "läs hela texten". Swedish idioms such as "full fart", "full kontroll" and "fullt ansvar" are fine.
 
 **Everyday word over office word**: inte (ej), bara (endast), och (samt), men (dock), om (huruvida, avseende, gällande), få (erhålla), ge (tillhandahålla), eftersom (då), som (vilken).
 
@@ -117,7 +117,7 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 
 - "24 768", "3,5", "50 %", "450 kr/mån", each with a non-breaking space. Write small round numbers as words in running prose ("tre förslag"); digits in UI, tables, prices and with units.
 - "18 november 2026" in text, "2026-11-18" alone, never "November 18, 2026". No ordinal in a date: "20 december" or "den 20 december", not "20:e december". 24-hour clock: "kl. 15.00", not "3 PM"; "kl. 9.45".
-- Ranges with an en dash, no spaces: "2019–2024". No em dash. Minus is "−".
+- Ranges with an en dash, no spaces: "2019–2024". A spaced en dash (tankstreck) for an aside or explanation is correct: "Prova gratis i 30 dagar – inget kort." No em dash. Minus is "−".
 - Quotation marks ”like this”.
 - No comma after a short opening adverbial or before an "att"-clause.
 - "var" position, "vart" direction; "före" + noun, "innan" + clause.

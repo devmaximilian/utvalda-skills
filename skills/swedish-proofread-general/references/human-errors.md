@@ -9,3 +9,6 @@ Read when reviewing a text a person wrote. Generated text rarely has these fault
 - **"jag" or "mig"**: "Anna och jag gick", not "Mig och Anna gick". Put yourself last.
 - **Chat words in prose**: no "typ", "asså", "iaf" or "dom" (speech only). Write out "till exempel", "bland annat" and "på grund av" in running text.
 - **Frequent misspellings**: "intressant", "parallell", "definitivt", "rekommendera", "kommunicera", "självklart".
+- **Comma splice**: two main clauses joined by only a comma. Use a full stop, colon or "och": "Nu är det officiellt: från och med 1 mars flyttar vi".
+- **Double consonants**: "inflyttning", "tillbaka", "allmän". Look up when unsure.
+- **Name + noun is not split**: "Azure-workshopen", "Jira-ärendet", not "Azure workshopen".
