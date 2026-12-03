@@ -28,4 +28,4 @@ Fine as they are: "Tack!", "Tack för hjälpen", "Tack på förhand", "Hör gär
 - "Hälsningar" is short and neutral.
 - "Bästa hälsningar" is newer and accepted; "Varma hälsningar" only for people the writer knows.
 - "Högaktningsfullt" is old and very formal; use it only in an official letter that asks for it.
-- No comma after the closing; the name goes on the next line. Write the closing out in full, not "MVH", at least in first contact.
+- No comma after the closing; the name goes on the next line. Write the closing out in full in first contact; "Mvh" is fine in a reply or internal mail.

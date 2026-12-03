@@ -10,8 +10,8 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 ## How to run the pass
 
 1. When writing, draft from the thought, not from an English sentence. When reviewing, start at step 2.
-2. When a person wrote the text, make a minimal edit: read [references/human-errors.md](references/human-errors.md) first, then check parts 3 and 4 and the compound, capital, apostrophe and English-word items in part 1. For an email, letter or chat message, also read [references/letters.md](references/letters.md). Fix errors only. Keep the writer's voice and register, including "kommer att", "sin/sina", exclamation marks, emphasis and the jargon they chose in chat ("pinga", "failar"). Skip part 2, then go to step 5.
-3. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
+2. When a person wrote the text, make a minimal edit: read [references/human-errors.md](references/human-errors.md) first, then check parts 3 and 4 and the compound, capital, apostrophe and English-word items in part 1. For an email, letter or chat message, also read [references/letters.md](references/letters.md). Fix errors only. Keep the writer's voice and register, including "kommer att", "sin/sina", exclamation marks, emphasis and the jargon they chose in chat ("pinga", "failar"). House rules apply in all text, chat too: "deploy" becomes "driftsätta", "före" + noun (never "innan lunch"), and "de/dem" (never "dom"). Skip part 2, then go to step 5.
+3. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read. Check every sentence; do not stop after the first faults. Change only the faulty words: keep content words, and do not recast a heading just to shorten it.
 4. Read again for part 2 (sentences), part 3 (grammar and words) and part 4 (conventions). For an email, letter or chat message, also read [references/letters.md](references/letters.md).
 5. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
 6. Present before and after, with a line on what changed and why.
@@ -23,6 +23,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - **"det som", not "vad som"**, for English relative "what": "Vi visar det som står i avtalet." "Vad" is fine in real and indirect questions ("vad som händer sedan").
 - **Swedish register: modest, orderly, plain.** Cut emphasis words that only add weight ("verkligen", "just", "helt", "väldigt", "unik"). Keep fixed phrases that contain them ("helt enkelt", "på riktigt", "just nu"), and one warm word in an apology or thanks ("Vi beklagar verkligen"). No two-beat ad fragments ("Enkelt. Snabbt."), no self-praise ("vi är stolta att presentera": say what is new), no superlatives without a comparison, few exclamation marks.
 - **No stock phrases or empty claims.** Cut filler that says nothing: "Det är viktigt att notera", "Sammanfattningsvis", "Jag vill passa på att", "robust", "sömlös", "innovativ", and decorative adjective triads such as "modern, flexibel och framtidssäker". Cut the empty wording, not the content: keep factual claims and content words such as "skalbar", and delete a sentence only when it says nothing. "Utmaningar" meaning problems is "problem". "Säkerställa" (se till att), "möjliggöra" (göra det möjligt, låta) and "vidta åtgärder" (åtgärda) are overused; keep them only in contracts and offers. No trailing ", vilket ..." clause that comments on the whole sentence: start a new sentence or cut it.
+- **No AI openers, sign-offs or moral tags.** Check the first and last sentence of every paragraph and the sign-off: cut "Vi vill börja med att ...", "Vi är här för att hjälpa till!" and "Kom ihåg att X är ett verktyg, inte en ersättning för ...". "Vi ser fram emot att se dig där!" becomes "Välkommen!"; "Teamet på X" becomes the company name.
 - **The plain term of the field, not a paraphrase or an everyday stand-in.**
 - **Swedish words, except the field's own terms.** Replace an English word or a Swedish verb made from one ("feedback", "supporta") when Swedish has a word with the same meaning. In technical and professional text, the term the field uses in writing wins: keep "workshop", "pipeline", "release", "tenant" and "implementera" where practitioners use them. When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "deadline"). See the lists in part 3.
 - **Compounds are one word.** A split compound (särskrivning) changes the meaning and is the error Swedes notice most: "sjuksköterska", not "sjuk sköterska" (a nurse who is ill); "rökfritt", not "rök fritt"; "prishöjning".
@@ -53,6 +54,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 **Articles and possessives**
 - No article for a role after vara/bli/som: "hon är ordförande".
 - Verb and noun forming one activity take a bare noun: "ta lån", "betala avgift".
+- No indefinite article before an abstract or uncountable noun: "misstänkt aktivitet", not "en misstänkt aktivitet".
 - No definite ending after a genitive, a possessive, "samma", "nästa", "följande", "varje", "denna". "Den här" does take it.
 - Adjective before a definite noun needs article and ending: "den stora skulden".
 - English "your/its" is over-translated: "Priset höjdes", not "Företaget höjde sitt pris". "Sin" points to the subject of its own clause; "dess/deras" elsewhere.
@@ -123,7 +125,7 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 - Quotation marks ”like this”.
 - No comma after a short opening adverbial or before an "att"-clause. A comma before "men", "för" and "så" (meaning therefore) when they join two main clauses: "Han är sjuk i dag, så vi löser det själva." A "vilket"-clause about the whole sentence takes a comma.
 - "var" position, "vart" direction; "före" + noun, "innan" + clause.
-- Prefer two words in "i dag", "i morgon", "i går", "i stället", "i gång", and keep one form throughout.
+- Prefer two words in "i dag", "i morgon", "i går", "i stället", "i gång", and keep one form throughout. Chat written by a person may keep "idag".
 - A multi-word expression as the first part of a compound takes a hyphen only before the last part: "hub and spoke-topologi", "change request-process".
 - Give every item in a list the same form and punctuation.
 
