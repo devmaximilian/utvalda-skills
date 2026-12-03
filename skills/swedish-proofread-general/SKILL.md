@@ -58,6 +58,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - "Inte" and other sentence adverbs before the verb in a subordinate clause ("som inte har"), after it in a main clause ("Vi visar också").
 - Keep what stands before the verb short; main point first, condition after.
 - Do not start every sentence with the subject; open with what was just mentioned or with time and place.
+- Do not wedge an adverbial between a verb and its object, even when the object is a long clause. Put the adverbial after the object or before the verb: "Jag har sparat var skillen ligger i minnet" or "Jag har i minnet sparat var skillen ligger", not "Jag har sparat i minnet var skillen ligger". A particle is not an adverbial: "lägga undan pengar".
 
 **Verbs**
 - English "is" spreads over "står" (text), "ligger" (level, place), "finns" (existence), "blir" (result).
