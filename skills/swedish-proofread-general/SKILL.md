@@ -75,7 +75,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 **Prepositions** (they do not translate)
 - "2024" or "under 2024", never "i 2024". "På tio år" for change, "i tio år" for duration. "Med tiden", not "över tid".
 - "öka med 5 procent", "öka till 720 kronor", "en ökning på 5 procent".
-- "orsak till", "skäl till", "brist på", "behov av", "krav på", "ansvar för", "tillgång till", "uppgift om", "jämfört med".
+- "orsak till", "skäl till", "brist på", "behov av", "krav på", "ansvar för", "tillgång till", "uppgift om", "exempel på", "jämfört med".
 - English "of" is rarely "av": use a compound, a genitive or the noun's own preposition ("priset på", "kartan över"). Partitive "en av", "två av tre" and verbal nouns ("bygget av", "granskning av") keep "av".
 
 **Borrowed phrases** (tell → usually better)
