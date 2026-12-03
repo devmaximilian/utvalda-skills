@@ -24,7 +24,7 @@ Fine as they are: "Tack!", "Tack för hjälpen", "Tack på förhand", "Hör gär
 
 ## Closings
 
-- "Med vänlig hälsning" is the traditional closing and is right in any formal or work text. "Vänliga hälsningar" is just as common.
+- "Med vänlig hälsning" is the traditional closing and is right in any formal or work text. "Vänliga hälsningar" and "Med vänliga hälsningar" are just as common and fine.
 - "Hälsningar" is short and neutral.
 - "Bästa hälsningar" is newer and accepted; "Varma hälsningar" only for people the writer knows.
 - "Högaktningsfullt" is old and very formal; use it only in an official letter that asks for it.

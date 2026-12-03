@@ -11,7 +11,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 
 1. When writing, draft from the thought, not from an English sentence. When reviewing, start at step 2.
 2. Go through part 1 noun by noun and small word by small word; these faults pass unnoticed on a normal read.
-3. Read again for part 2 (sentences), part 3 (grammar and words) and part 4 (conventions). For an email, letter or chat message, also read [references/letters.md](references/letters.md).
+3. Read again for part 2 (sentences), part 3 (grammar and words) and part 4 (conventions). For an email, letter or chat message, also read [references/letters.md](references/letters.md). When the text was written by a person, not generated, also read [references/human-errors.md](references/human-errors.md).
 4. When unsure of a preposition, fixed phrase or compound, look it up: svenska.se (SO, SAOL), frageladan.isof.se, Korp (spraakbanken.gu.se/korp).
 5. Present before and after, with a line on what changed and why.
 
@@ -111,15 +111,6 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 
 **False friends**: "eventuellt" = possibly; "aktuell" = current; "konsekvent" = consistent; "realisera" = förverkliga, not inse; "kontrollera" = check, not styra; "sensibel" = känslig, not förnuftig; "sympatisk" = trevlig, not medkännande; "notera" = anteckna, not märka; "applicera" = stryka på or apply a patch, never söka (apply for); "miljard" = billion; "procent" ≠ "procentenheter"; "signifikant" is a statistics term; "teknik", not "teknologi". "Full" also means drunk, so English "full" is usually "hel", "hela", "fullständig" or "fullt ut": "ett helt år", "betala hela beloppet" (not "betala i full"), "fullständigt namn", "läs hela texten". Swedish idioms such as "full fart", "full kontroll" and "fullt ansvar" are fine.
 
-**Errors Swedes make**
-- **"att" or "och"**: "att" before an infinitive, "och" between two verbs in the same form. "Jag försöker att sova", not "Jag försöker och sova"; "Glöm inte att ringa". "Sitter och läser" is correct. Test: English "to" is "att", English "and" is "och".
-- **"de" or "dem"**: "de" is subject, "dem" is object. Test: English "they" is "de", English "them" is "dem".
-- **Comparison**: "större än", not "större som"; "bättre", not "mer bättre"; "mer intressant" or "intressantare", not "mer intressantare".
-- **Doubled words**: "anledningen är att", not "anledningen är för att"; "på grund av", not "pga av".
-- **"jag" or "mig"**: "Anna och jag gick", not "Mig och Anna gick". Put yourself last.
-- **Chat words in prose**: no "typ", "asså", "iaf" or "dom" (speech only). Write out "till exempel", "bland annat" and "på grund av" in running text.
-- **Frequent misspellings**: "intressant", "parallell", "definitivt", "rekommendera", "kommunicera", "självklart".
-
 **Everyday word over office word**: inte (ej), bara (endast), och (samt), men (dock), om (huruvida, avseende, gällande), få (erhålla), ge (tillhandahålla), eftersom (då), som (vilken).
 
 ## 4. Writing conventions (Språkrådet)
@@ -136,4 +127,4 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 
 ## When a native speaker corrects a wording
 
-Their correction outranks everything here. Add it with their fix as the example: to part 1 or 2, or to the matching list in part 3 or references/letters.md. Extend an existing item when one covers the case; add a new item only for a new kind of fault.
+Their correction outranks everything here. Add it with their fix as the example: to part 1 or 2, or to the matching list in part 3, references/letters.md or references/human-errors.md. Extend an existing item when one covers the case; add a new item only for a new kind of fault.
