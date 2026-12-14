@@ -9,6 +9,7 @@ Each skill is a folder with a `SKILL.md` file in the [Agent Skills](https://agen
 | Skill | Description |
 | --- | --- |
 | [swedish-proofread-general](skills/swedish-proofread-general/SKILL.md) | Proofread Swedish text so it reads as written by a Swede, not translated from English. |
+| [swedish-authoring](skills/swedish-authoring/SKILL.md) | Decide what goes into a Swedish document: facts and grounded recommendations only, no internal context or padding. Builds on swedish-proofread-general; install both. |
 
 ## Installation
 
