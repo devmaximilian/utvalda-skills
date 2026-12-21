@@ -86,3 +86,21 @@ warn	temperaturen ligger (runt|på|kring)	Det blir runt 12 grader	nominal; "det 
 error	alla tips uppskattas	Tacksam för tips!	calque of "all tips appreciated"	native
 error	gått igenom något (liknande|sådant)	varit med om något liknande	calque of "gone through"	native
 warn	\b(son|dotter|barn) på [0-9]+ år	Vår fyraåring	calque of "son of 4 years"; use a compound	native
+warn	försenat i (nästan |ungefär )?\w+ (timmar|minuter)	"var nästan fem timmar försenat"	calque of "delayed for"	native
+warn	\bsamt\b	och	office word	native
+warn	utan att (vi|jag) fick någon	"och vi fick ingen information"	calque of "without any"	native
+error	för extra (krisp|krispighet|smak|crunch)	"Med friterad lök på toppen"	calque of "for extra crunch"	native
+error	på begäran	"Finns även glutenfri"	calque of "on request"	native
+warn	\bserverad med\b	"med" alone on menus	menu calque of "served with"	native
+warn	varit med på (\w+ )?(lista|listan|världsarvslista)	står på listan; är världsarv sedan	wrong verb	native
+warn	\ben av (Sveriges|Europas|världens) (bäst|mest|största)	en av de bäst bevarade ... i Sverige	genitive calque	native
+warn	^(För att|När du|Om du|Innan du)[^,.]{3,60}, (kör|klicka|välj|committa|öppna|tryck|skriv|gå|pusha)\b	imperative first: "Kör följande kommando för att skapa en ny gren"	English clause order with comma	native
+warn	krämigt potatismos	krämig potatismos	native speaker's form	native
+warn	\bmatavfallet blir\b	bare form: "Matavfall blir biogas"	unneeded definite for a generic noun	native
+warn	\bfrån och med [0-9]+	"Från den 1 januari"	wordy	native
+warn	hoppas (att )?vi kan ses snart igen	Vi ses snart hoppas jag!	calque of "hope we can meet again soon"	native
+warn	tack så mycket för inbjudan	Tack för inbjudan!	wordy	native
+warn	med normal användning	vid normal användning	wrong preposition	native
+error	(kameran|datorn|telefonen|motorn|appen) presterar	say what it does: "tar bra bilder"	calque of "performs"	native
+warn	har svårt i (mörker|kyla|motljus)	sämre i mörker	calque of "struggles in"	native
+error	för vad (man|du) får	cut: "Priset är högt."	calque of "for what you get"	native

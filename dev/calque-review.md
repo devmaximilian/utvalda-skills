@@ -48,3 +48,14 @@ Inconsistent: "vänligen meddela oss" fine in round 5, "Vänligen kom" wrong her
 ## Round 10: book review, insurance letter, weather forecast, parenting forum (written avoiding logged errors)
 Wrong: känns äkta rakt igenom; har stannat kvar hos mig; Du kommer att bli kontaktad; mestadels molnigt; Temperaturen ligger runt 12 grader; Alla tips uppskattas!; Har någon gått igenom något liknande?; Vår son på 4 år.
 Judged fine: har ett öga för detaljer; En bok som jag gärna rekommenderar; hanteras nu av en av våra handläggare; Vi har mottagit; kvitton på de skadade föremålen; regnskurar under eftermiddagen; årets hittills varmaste dag; på morgonen.
+
+## Round 11: airline complaint, restaurant menu, tourism page, git tutorial
+Wrong: försenat i nästan fem timmar; samt för de kläder; utan att vi fick någon information; Toppad med friterad lök för extra krisp; Kan göras glutenfri på begäran; en rödvinssky; serverad med krämigt potatismos ("KrämiG", asked); har varit med på Unescos världsarvslista; en av Sveriges bäst bevarade; För att skapa en ny gren, kör; När du har gjort dina ändringar, committa.
+Judged fine: Jag skriver angående; utforska de kullerstensbelagda gränderna; Här finns något för alla; committa/pusha/merga; Om allt ser bra ut.
+
+## Round 12: waste sorting, declining an invitation, smartphone review
+Wrong: Matavfallet blir biogas; Från och med 1 januari; ett kärl att ställa under diskbänken; Hoppas vi kan ses snart igen; Tack så mycket för inbjudan; räcker med normal användning; Kameran presterar bra; har svårt i mörker; högt för vad man får.
+Judged fine: Fyll påsen till max två tredjedelar; vi redan har planer med min familj; Jag hoppas att ni får en jättetrevlig kväll.
+Clarified: "krämig potatismos", not "krämigt". Open: check the gender of "potatismos" in SAOL.
+
+User, after round 12: stop asking for a while; look for known issues in published sources instead.
