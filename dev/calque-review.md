@@ -110,3 +110,9 @@ Full-length articles: 16 ClickUp blog posts, 2 Asana guides, a Salesforce small-
 Clean corpus extended to about 96,000 words (Swedish Wikipedia articles, 1177, SATS, Spiris, Börskollen). The only `error` hits there are in texts that quote the calques to discuss them.
 Dropped after testing: "inte bara X utan också Y" (5 hits in clean text, normal Swedish) and "med ett klick".
 What stands out in frequency: "du/dig/din" everywhere, "hjälper dig att", "så att du kan", "se till att", "när det gäller att". Each is fine once; the density is the fault, which check.py does not measure.
+
+## Density check (2026-12-21)
+check.py now also reports phrases repeated too often in one text (references/density.tsv: 10 phrases, minimum count and limit per 1,000 words). It never changes the exit code.
+Limits were set just above the highest rate in the clean texts of 700 words or more, so the clean result is partly by construction. Clean how-to text is only four articles, about 6,000 words.
+Also tested on clean texts cut into 150, 300 and 600 word pieces; "för att" needed a minimum of 8 uses.
+Not usable, because good Swedish how-to text has them just as often: du/din, "du kan", "vilket", "också", "verkligen", spaced dashes, exclamation marks.
