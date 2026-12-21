@@ -94,3 +94,12 @@ Sites that refused automated fetches (Adobe, Cloudflare, Cisco, PayPal, Box) wer
 The user asked Claude to approve the high-confidence candidates itself. 29 moved to calques.tsv with source `claude`, meaning not reviewed one by one by the native speaker.
 Changed on the way: "källa till sanning" now requires "enda"; "en plats att växa på" went from error to warn; "sömlös" removed from the "upplevelse" pattern (it has its own entry).
 33 stay in dev/calque-candidates.tsv because they are also normal Swedish in some contexts, including three of the seven shared ones (är utformad för att, en mängd olika, möjliggör).
+
+## Bad-example corpus: broader (2026-12-21)
+Translated or AI-looking Swedish outside big tech: a blogging guide site (wpbeginner), a writing blog (writingtipsoasis), dive training (divessi, says itself that it is machine translated), travel (truely, momondo, arrivalguides), crypto (securities.io, iocharts), AI blogs (atlascloud, loudavymkrokem), an app store page and robot vacuum manuals. 21 pages, about 46,000 words, read in excerpts. Time Out Stockholm was included but reads like native Swedish. Bad examples only, never a source.
+45 new patterns: 25 clear ones went to calques.tsv with source `claude`, 20 to dev/calque-candidates.tsv.
+No hits in the published Swedish (about 33,000 words).
+Left out because the native speaker has judged them fine: något för alla, utforska, ta en titt.
+Biggest find: headings starting "Hur man ..." for "How to ..." (20 hits on 8 pages); Swedish uses "Så väljer du ...".
+Machine-translated manuals mostly have wrong words rather than calques ("sopmaskinen" for a robot vacuum), which static patterns can't catch well.
+Blocked or empty: withings, textcortex, hostragons, manuals.plus, hotels.com, cryptonews, invezz, volunteerworld, guru99.

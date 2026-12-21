@@ -32,3 +32,23 @@ warn	\bförlita(r)? sig på\b	använda, lita på	calque of "rely on"	candidate
 warn	\boöverträffa(d|t|de)\b	cut, or give a figure	calque of "unmatched"	candidate
 warn	\bdriv(s|et|na|en) av AI\b|\bAI-driv(en|et|na)\b	med AI, som använder AI	calque of "AI-powered"	candidate
 warn	\bför att matcha\b	som passar	calque of "to match"	candidate
+warn	\bdyk(a|er)? djupare i\b	titta närmare på, läsa mer om	calque of "dive deeper into"	candidate
+warn	\bfrån dag ett\b	från början, från första dagen	calque of "from day one"	candidate
+warn	\bopererar (på|inom|i)\b	arbetar, finns, är verksam	calque of "operate on/in"	candidate
+warn	\bi hjärtat av\b	mitt i	calque of "in the heart of"	candidate
+warn	\bfördjupa dig i\b	läs mer om, upptäck	calque of "immerse yourself in"	candidate
+warn	\bhisnande (vy|utsikt|natur)	vacker, or describe it	calque of "breathtaking"	candidate
+warn	\ben (\w+ )?blandning av \w+ \w+ och modern	describe the place	calque of "a blend of historic charm and modern"	candidate
+warn	\bkomplett med\b	med	calque of "complete with"	candidate
+warn	\bbege(r)? dig till\b	gå till, åk till	calque of "head to"	candidate
+warn	\bvilket (säkerställer|garanterar|gör det till)\b	new sentence, or "så att"	calque of ", ensuring / making it"	candidate
+warn	\bproffstips\b	tips	calque of "pro tip"	candidate
+warn	\brevolutionera(r|t|de)?\b	say what changed	calque of "revolutionize"	candidate
+warn	\bsätt(a|er) tonen\b	ge ett första intryck	calque of "set the tone"	candidate
+warn	\b(är|var) nyckeln till\b	det viktigaste för	calque of "is the key to"	candidate
+warn	\bmindre är mer\b	håll det enkelt	calque of "less is more"	candidate
+warn	\bkämpar med\b	har svårt att, har problem med	calque of "struggle with"	candidate
+warn	\b\w*(mat|shopping|musik|konst)scen(en)?\b	name what is there: "många bra restauranger"	calque of "food scene"	candidate
+warn	\bkickstarta\b	komma i gång med	calque of "kickstart"	candidate
+warn	\bföreställ dig\b	tänk dig, or cut	calque of "imagine"	candidate
+warn	\bta(r)? det första steget\b	börja	calque of "take the first step"	candidate

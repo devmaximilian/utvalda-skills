@@ -152,3 +152,28 @@ warn	\b(håll|hålla) (dig|sig) organisera(d|de)\b	hålla ordning	calque of "sta
 warn	\bfå(r)? saker gjorda\b	få något gjort	calque of "get things done"	claude
 warn	\bförbli ansluten\b	ha kontakt, vara uppkopplad	calque of "stay connected"	claude
 warn	\b(detta|dessa|det) inkluderar\b	hit räknas, till exempel	calque of "this includes"	claude
+error	\bmåste-se\b	värd ett besök, "missa inte"	calque of "must-see"	claude
+error	\bväxa (min|din|er|sin|vår|mitt|ditt|ert|sitt|vårt) (webbplats|blogg|företag|verksamhet|kundbas|varumärke|butik)\b	utveckla; få bloggen att växa	calque of transitive "grow your business"	claude
+warn	\blåt oss (dyka|utforska|gå igenom|komma igång|börja)\b	start with the content	opener "let's dive in / explore"	claude
+warn	\bdet är viktigt att (notera|komma ihåg|förstå)\b	cut it, or "Tänk på att ..."	calque of "it is important to note"	claude
+warn	^redo att [^.?!]*\?	cut, or name the action: "Boka en kurs"	calque of "Ready to ...?"	claude
+warn	\bmed det sagt\b	men, samtidigt	calque of "that said"	claude
+warn	\bhär är varför\b	därför	calque of "here's why"	claude
+warn	\bdet är (där|här) [^.,]{1,40} kommer in( i bilden)?\b	say what it does	calque of "that's where X comes in"	claude
+warn	\bär (numera |också |även )?hem (till|för|åt)\b	här finns, rymmer	calque of "is home to"	claude
+warn	\bhöj(a|er)? (din|ditt|er) (\w+ )?\w*(upplevelse|stil|vardag|hem)\b	say what gets better	calque of "elevate your"	claude
+warn	\b(din|min|er) (blogg|tränings|viktminsknings|hälso|karriär|krypto|dyk|lärande)resa\b	cut "resa": "när du bloggar"	calque of "your ... journey"	claude
+warn	\bgör(a)? (det|den|dem) live\b	publicera	calque of "make it live"	claude
+warn	\bkliv(a)? in i en värld\b	cut	calque of "step into a world of"	claude
+warn	\bett nav (av|för aktivitet)\b	här händer det mycket, samlingsplats	calque of "a hub of"	claude
+warn	\b(få|får|ge|ger dig) en smak av\b	prova på, få en bild av	calque of "get a taste of"	claude
+warn	\bbringa(r)? (en )?känsla\b	kännas, ge en känsla	calque of "bring a sense of"	claude
+warn	\bgrabba(r)? [^.]{0,20}uppmärksamhet	fånga uppmärksamheten	calque of "grab attention"	claude
+warn	\b(aktiv|passiv)(a)? röst(er|en)?\b	aktiv form, passiv form (fine about people)	calque of "active/passive voice"	claude
+warn	\bvänligen observera\b	tänk på att, obs!	calque of "please observe / note"	claude
+warn	\b(omfattande|ultimata?|kompletta?) guide(n)?\b	guide, or say what it covers	calque of "comprehensive / ultimate guide"	claude
+warn	\bing(et|en) mer gissning	du slipper gissa	calque of "no more guesswork"	claude
+warn	^(\d+[.)] )?hur man (?!.*\?)	"Så väljer du ..." as a heading	heading "How to ..."	claude
+warn	\bdet bästa av allt\?	cut, state the point	calque of "best of all?"	claude
+warn	\benskild(a)? felpunkt(er)?\b	svag punkt	calque of "single point of failure"	claude
+warn	\bta(r)? (vi )?(dig|er|oss) med på en resa genom\b	visa, berätta om	calque of "take you on a journey through"	claude
