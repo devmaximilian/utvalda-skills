@@ -89,3 +89,8 @@ Added 35 candidates, 62 in all, still not reviewed by the native speaker.
 Seven of the first 27 (picked from Microsoft) also turned up here: få mer gjort, uppnå mer, är utformad för att, en mängd olika, oavsett om du är, sömlös, möjliggör.
 Weakest text: Salesforce, Trello, Wix, Stripe, Google Ads. Google's account help and Apple's support page read much better.
 Sites that refused automated fetches (Adobe, Cloudflare, Cisco, PayPal, Box) were left alone.
+
+## Candidates approved by Claude (2026-12-21)
+The user asked Claude to approve the high-confidence candidates itself. 29 moved to calques.tsv with source `claude`, meaning not reviewed one by one by the native speaker.
+Changed on the way: "källa till sanning" now requires "enda"; "en plats att växa på" went from error to warn; "sömlös" removed from the "upplevelse" pattern (it has its own entry).
+33 stay in dev/calque-candidates.tsv because they are also normal Swedish in some contexts, including three of the seven shared ones (är utformad för att, en mängd olika, möjliggör).

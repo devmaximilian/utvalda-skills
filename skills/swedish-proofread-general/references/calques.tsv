@@ -123,3 +123,32 @@ warn	\bspirituell	andlig ("spirituell" means witty)	false friend	elbrundino
 warn	\bdedikera(t|de|d) (team|medarbetare|personal)	engagerad, särskild	calque of "dedicated"	elbrundino
 warn	\bstart(a|ar|ade|at) upp\b	starta	calque of "start up"	elbrundino
 warn	\binte bara\b[^.]{3,80}\butan (också|även)\b	say the second point directly	overused in AI text	m3
+error	\bkonfigurera(r)? dig för framgång	"ge dig goda förutsättningar", or cut	calque of "set you up for success"	claude
+error	\banrop till åtgärd(er)?\b	uppmaning	calque of "call to action"	claude
+warn	^Viktiga (insikter|lärdomar)$	Sammanfattning, I korthet	calque of heading "Key takeaways"	claude
+warn	\bfå(r)? mer gjort\b	hinna mer	calque of "get more done"	claude
+warn	\buppnå mer\b	hinna mer, or say what	calque of "achieve more"	claude
+warn	\b(säker|säkra) online\b	skydda dig på nätet	calque of "stay safe online"	claude
+warn	\boavsett om du är\b	name the readers, or cut	calque of opener "Whether you're a ..."	claude
+warn	\bsömlös(t|a)?\b	smidig, utan avbrott	calque of "seamless"	claude
+warn	\b(produktiv|skräddarsydd|förbättrad) upplevelse\b	say what works better	calque of "experience" in marketing	claude
+warn	\bagerar? (\w+ )?värd för\b	driva, lagra	calque of "host"	claude
+warn	\bexempel inkluderar\b	till exempel	calque of "examples include"	claude
+warn	\bvärdefulla insikter\b	say what the reader learns	calque of "valuable insights"	claude
+error	\benda källa(n)? till sanning(en)?\b	en samlad källa, "allt finns på ett ställe"	calque of "single source of truth"	claude
+error	\bgör dig redo för affärer\b	börja sälja	calque of "get ready for business"	claude
+warn	\ben plats att växa på\b	cut	calque of "a place to grow"	claude
+warn	\bmed ro i sinnet\b	tryggt, utan att oroa dig	calque of "with peace of mind"	claude
+warn	\btom duk\b	börja från noll	calque of "blank canvas"	claude
+warn	\bfrån scratch\b	från början, från grunden	calque of "from scratch"	claude
+warn	\bfrigör(a)? (din |er |sin )?(potential|möjligheter)	say what becomes possible	calque of "unlock your potential"	claude
+warn	\btill nästa nivå\b	say what improves	calque of "to the next level"	claude
+warn	\bdela (din|er|sin) berättelse\b	berätta om	calque of "share your story"	claude
+warn	\bgör(a)? (du |ni )?anspråk på erbjudande	hämta erbjudandet, använda erbjudandet	calque of "claim the offer"	claude
+warn	\bredo att konvertera\b	redo att köpa	calque of "ready to convert"	claude
+warn	\blevererar? en (\w+ ){0,2}\w*upplevelse\b	say what works well	calque of "deliver an experience"	claude
+warn	\b(betalnings|kassa|boknings|commerce-)upplevelse	betalning, kassa, bokning	calque of "checkout experience"	claude
+warn	\b(håll|hålla) (dig|sig) organisera(d|de)\b	hålla ordning	calque of "stay organized"	claude
+warn	\bfå(r)? saker gjorda\b	få något gjort	calque of "get things done"	claude
+warn	\bförbli ansluten\b	ha kontakt, vara uppkopplad	calque of "stay connected"	claude
+warn	\b(detta|dessa|det) inkluderar\b	hit räknas, till exempel	calque of "this includes"	claude
