@@ -103,3 +103,10 @@ Left out because the native speaker has judged them fine: något för alla, utfo
 Biggest find: headings starting "Hur man ..." for "How to ..." (20 hits on 8 pages); Swedish uses "Så väljer du ...".
 Machine-translated manuals mostly have wrong words rather than calques ("sopmaskinen" for a robot vacuum), which static patterns can't catch well.
 Blocked or empty: withings, textcortex, hostragons, manuals.plus, hotels.com, cryptonews, invezz, volunteerworld, guru99.
+
+## Bad-example corpus: long articles (2026-12-21)
+Full-length articles: 16 ClickUp blog posts, 2 Asana guides, a Salesforce small-business guide, 4 more divessi articles, a Chanty lesson. About 73,000 words. Read in part; the rest was covered by comparing 1 to 4 word phrases on several sites against published Swedish.
+44 new patterns: 27 to calques.tsv (source `claude`), 17 to dev/calque-candidates.tsv.
+Clean corpus extended to about 96,000 words (Swedish Wikipedia articles, 1177, SATS, Spiris, Börskollen). The only `error` hits there are in texts that quote the calques to discuss them.
+Dropped after testing: "inte bara X utan också Y" (5 hits in clean text, normal Swedish) and "med ett klick".
+What stands out in frequency: "du/dig/din" everywhere, "hjälper dig att", "så att du kan", "se till att", "när det gäller att". Each is fine once; the density is the fault, which check.py does not measure.

@@ -52,3 +52,20 @@ warn	\b\w*(mat|shopping|musik|konst)scen(en)?\b	name what is there: "många bra 
 warn	\bkickstarta\b	komma i gång med	calque of "kickstart"	candidate
 warn	\bföreställ dig\b	tänk dig, or cut	calque of "imagine"	candidate
 warn	\bta(r)? det första steget\b	börja	calque of "take the first step"	candidate
+warn	\bkraftfull(t|a)? (verktyg\w*|funktion\w*|sätt|plattform\w*|mall\w*|strategi\w*|princip\w*)\b	bra, effektiv, or say what it does	calque of "powerful tool"	candidate
+warn	\bhandlar inte (bara |enbart )?om [^.]{3,90}(, utan|\. det handlar)	state the positive claim	calque of "it's not about X, it's about Y"	candidate
+warn	\bnavigera (i|genom)\b	klara, hitta rätt i	calque of "navigate" for abstract things	candidate
+warn	\bvilket gör det (enkelt|enklare|lätt|lättare|möjligt)\b	"så att du lätt kan"	calque of ", which makes it easy"	candidate
+warn	\bdetta (hjälper|säkerställer|gör|innebär|förbättrar)\b	det, or join the sentences	calque of "This helps ..."	candidate
+warn	\bär avgörande för\b	behövs för, är viktigt för	calque of "is crucial for"	candidate
+warn	\boavsett om (du|det|ni) (?!är)	cut, or name the cases	calque of "Whether you ..."	candidate
+warn	\beliminera(r|t)?\b	ta bort, slippa	calque of "eliminate"	candidate
+warn	\bimplementera(r|t)?\b	införa, börja med	calque of "implement"	candidate
+warn	\bbanbrytande\b	ny, or say what is new	calque of "groundbreaking"	candidate
+warn	\bkonversationer\b	samtal	calque of "conversations"	candidate
+warn	\buppslukande\b	say what it is like	calque of "immersive"	candidate
+warn	\bpå rätt spår\b	enligt plan	calque of "on track"	candidate
+warn	\bfå (det|arbetet|jobbet) gjort\b	bli klar med	calque of "get it done"	candidate
+warn	\bskala upp\b	växa, utöka	calque of "scale up"	candidate
+warn	\bvem (skulle|vill|gillar) inte\b	cut	calque of "who doesn't want ..."	candidate
+warn	\bunika behov\b	vad du behöver	calque of "unique needs"	candidate

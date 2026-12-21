@@ -177,3 +177,30 @@ warn	^(\d+[.)] )?hur man (?!.*\?)	"Så väljer du ..." as a heading	heading "How
 warn	\bdet bästa av allt\?	cut, state the point	calque of "best of all?"	claude
 warn	\benskild(a)? felpunkt(er)?\b	svag punkt	calque of "single point of failure"	claude
 warn	\bta(r)? (vi )?(dig|er|oss) med på en resa genom\b	visa, berätta om	calque of "take you on a journey through"	claude
+error	\bkontakta försäljning\b	Kontakta oss, Prata med en säljare	calque of "contact sales"	claude
+warn	\b(är|vara|alla|ni|ligger|håller) på samma sida\b(?! (av|som|om|i))	är överens, vet vad som gäller	calque of "on the same page"	claude
+warn	\bövertänk(a|er|t|te)?\b	grubbla, tänka för mycket	calque of "overthink"	claude
+warn	\bgame[- ]?changer\b	gör stor skillnad	calque of "game changer"	claude
+warn	^har du någonsin\b	start with the point	opener "Have you ever ...?"	claude
+warn	\bkänsla av brådska\b	få det att kännas bråttom, or a deadline	calque of "sense of urgency"	claude
+warn	\bvägkarta(n)? (till|för|mot)\b	plan	calque of "roadmap to"	claude
+warn	\bdjupt arbete\b	arbeta ostört	calque of "deep work"	claude
+warn	\bprioritera skoningslöst\b	prioritera hårt	calque of "prioritize ruthlessly"	claude
+warn	\b(stor genomslagskraft|(låg|hög) inverkan|arbete med högt värde)\b	det som gör störst nytta	calque of "high-impact work"	claude
+warn	\bkänn(a|er) (dig|sig|mig|oss) (mer )?fulländad\b	nöjd med vad man fått gjort	calque of "feel accomplished"	claude
+warn	\bsätt(a|er)? [^.]{1,40} på autopilot\b	låta det gå automatiskt	calque of "put on autopilot"	claude
+warn	\bkundframgång\b	kundsupport, kundansvariga	calque of "customer success"	claude
+warn	\bbekväm(a)? med (att|grundläggande)\b	van vid, trygg med	calque of "comfortable with"	claude
+warn	\bkomfortnivå\b	hur trygg du känner dig	calque of "comfort level"	claude
+warn	(^|[,.–-] )(och )?lita på mig,	tro mig	calque of "trust me"	claude
+warn	\bär (den här \w+|detta|det här) (något )?för dig\b	då passar det dig, or cut	calque of "this is for you"	claude
+warn	\bsom ett resultat( av detta)?\b(?! av)	därför	calque of "as a result"	claude
+warn	\bfå(r)? ut det mesta av\b	utnyttja, ha mest nytta av	calque of "get the most out of"	claude
+warn	\bta(r)? kontroll över (din|ditt|dina|er)\b	få ordning på	calque of "take control of your"	claude
+warn	\b(och|men) det är inte allt\b	dessutom	calque of "and that's not all"	claude
+warn	\bdefinitiv(a)? guide(n)?\b	guide	calque of "the definitive guide"	claude
+warn	\b(personliga|privata) och professionella\b	privat och i jobbet	calque of "personal and professional"	claude
+warn	\bgenomförbar(a|t)? (steg|plan\w*|insikter|uppgifter|råd)\b	konkreta steg	calque of "actionable"	claude
+warn	\bhanterbar(a|t)? (del\w*|steg|uppgifter|bitar)\b	mindre delar	calque of "manageable chunks"	claude
+warn	\bsom verkligen (betyder något|räknas|spelar roll)\b	det viktigaste	calque of "what really matters"	claude
+warn	\bkänn(a|er|t|de)? (dig|sig|oss|mig) överväldiga(d|de)\b	"det blir för mycket", stressad	calque of "feel overwhelmed"	claude
