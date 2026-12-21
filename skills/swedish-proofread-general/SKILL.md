@@ -81,7 +81,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - "orsak till", "skäl till", "brist på", "behov av", "krav på", "ansvar för", "vägledning för" (not "till"), "tillgång till", "uppgift om", "exempel på", "jämfört med", "på mötet", "kopplad till".
 - English "of" is rarely "av": use a compound, a genitive or the noun's own preposition ("priset på", "kartan över"). Partitive "en av", "två av tre" and verbal nouns ("bygget av", "granskning av") keep "av".
 
-**Borrowed phrases** (tell → usually better). These are examples, not the whole set: translate each verb phrase back into English, and rewrite it when it is a word-for-word English idiom.
+**Borrowed phrases** (tell → usually better). These are examples, not the whole set; a phrase missing from the list can still be a calque. Run the back-translation test on every verb + preposition and every comparative phrase ("så ... som", "så ... jag kan"), not only on obvious anglicisms: translate it word for word into English, and rewrite it when it is an English idiom or the Swedish preposition only fits the English one.
 - när det kommer till → när det gäller; i termer av → när det gäller, i fråga om
 - ta plats (happen) → äga rum, ske; spendera tid → ägna tid åt
 - över tid → med tiden, genom åren; i slutändan → till slut; i slutet av dagen → när allt kommer omkring
@@ -98,6 +98,8 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - springa ett företag → driva ett företag; vid slutet av → i slutet av
 - jag har bott här sedan tre år → i tre år; så mycket människor → så många människor
 - jobba full tid, part time → jobba heltid, deltid
+- så kort jag kan (as short as I can) → i korthet, kortfattat, så kort som möjligt; "så kort jag kan" is not a correct clause in Swedish
+- betala efter X (pay according to X) → make the cause the subject: "Temperaturen påverkar inte vad någon betalar", not "Ingen betalar efter sin temperatur"
 - jag är ledsen (apology; means sad, or very formal) → förlåt, tyvärr, jag beklagar, "Ledsen att jag inte svarade" (casual); du är välkommen (reply to thanks) → varsågod, ingen orsak
 
 Native-speaker corrections and calques from published sources are collected in references/calques.tsv (see the source column); run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context). A clean run does not mean the text is clean.
