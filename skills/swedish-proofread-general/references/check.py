@@ -8,34 +8,48 @@ at least min_count uses and more per 1,000 words than max_per_1000.
 Exit 1 if any error-level hit; density never changes the exit code.
 """
 import csv, re, sys
+from collections import namedtuple
 from pathlib import Path
 
+Rule = namedtuple("Rule", "severity pattern regex fix")
+Hit = namedtuple("Hit", "line col text rule")
+Limit = namedtuple("Limit", "name regex least per_1000 fix")
+
+def rows(name):
+    with open(Path(__file__).with_name(name), encoding="utf-8") as fh:
+        yield from csv.DictReader(fh, delimiter="\t")
+
 def load():
-    rows = csv.DictReader(open(Path(__file__).with_name("calques.tsv"), encoding="utf-8"), delimiter="\t")
-    return [(r["severity"], re.compile(r["pattern"], re.I), r["fix"]) for r in rows]
+    return [Rule(r["severity"], r["pattern"], re.compile(r["pattern"], re.I), r["fix"]) for r in rows("calques.tsv")]
 
 def load_density():
-    rows = csv.DictReader(open(Path(__file__).with_name("density.tsv"), encoding="utf-8"), delimiter="\t")
-    return [(r["name"], re.compile(r["pattern"], re.I), int(r["min_count"]), float(r["max_per_1000"]), r["fix"]) for r in rows]
+    return [Limit(r["name"], re.compile(r["pattern"], re.I), int(r["min_count"]), float(r["max_per_1000"]), r["fix"])
+            for r in rows("density.tsv")]
 
-def density(name, text, rules):
+def scan(text, rules):
+    """Yield a Hit for every pattern match, line by line."""
+    for n, line in enumerate(text.splitlines(), 1):
+        for rule in rules:
+            for m in rule.regex.finditer(line):
+                yield Hit(n, m.start() + 1, m.group(0), rule)
+
+def scan_density(text, limits):
+    """Yield (Limit, count, uses per 1,000 words) for every phrase over its limit."""
     words = len(text.split())
-    for label, rx, least, limit, fix in rules:
-        n = len(rx.findall(text))
-        if n >= least and 1000 * n / words > limit:
-            print(f"{name}  density  \"{label}\" {n} times, {1000 * n / words:.1f} per 1,000 words (limit {limit:g})  ->  {fix}")
+    for lim in limits:
+        n = len(lim.regex.findall(text))
+        if n >= lim.least and 1000 * n / words > lim.per_1000:
+            yield lim, n, 1000 * n / words
 
 def main():
-    rules, dense, bad = load(), load_density(), False
-    srcs = [(p, open(p, encoding="utf-8")) for p in sys.argv[1:]] or [("-", sys.stdin)]
-    for name, fh in srcs:
-        lines = fh.read().splitlines()
-        for n, line in enumerate(lines, 1):
-            for sev, rx, fix in rules:
-                for m in rx.finditer(line):
-                    bad |= sev == "error"
-                    print(f"{name}:{n}:{m.start()+1}  {sev}  {m.group(0)}  ->  {fix}")
-        density(name, "\n".join(lines), dense)
+    rules, limits, bad = load(), load_density(), False
+    for name in sys.argv[1:] or ["-"]:
+        text = sys.stdin.read() if name == "-" else Path(name).read_text(encoding="utf-8")
+        for h in scan(text, rules):
+            bad |= h.rule.severity == "error"
+            print(f"{name}:{h.line}:{h.col}  {h.rule.severity}  {h.text}  ->  {h.rule.fix}")
+        for lim, n, rate in scan_density(text, limits):
+            print(f'{name}  density  "{lim.name}" {n} times, {rate:.1f} per 1,000 words (limit {lim.per_1000:g})  ->  {lim.fix}')
     sys.exit(1 if bad else 0)
 
 if __name__ == "__main__":

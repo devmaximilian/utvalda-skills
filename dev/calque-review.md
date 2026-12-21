@@ -116,3 +116,9 @@ check.py now also reports phrases repeated too often in one text (references/den
 Limits were set just above the highest rate in the clean texts of 700 words or more, so the clean result is partly by construction. Clean how-to text is only four articles, about 6,000 words.
 Also tested on clean texts cut into 150, 300 and 600 word pieces; "för att" needed a minimum of 8 uses.
 Not usable, because good Swedish how-to text has them just as often: du/din, "du kan", "vilket", "också", "verkligen", spaced dashes, exclamation marks.
+
+## Benchmark (2026-12-21)
+dev/bench measures the checker against the verdicts from the rounds and 69 articles, 21 of them held out. See dev/bench/README.md.
+First result: 103 of 108 wrong phrases caught, no errors and 4 warnings on 77 fine ones. Held-out texts: 4.83 hits per 1,000 words in translated, 2.55 in native, separation 0.76.
+In the seen split, ", och" gives 160 of the hits in native text and "samt" 66. Without those two rules seen separation goes from 0.69 to 0.90.
+Left out of the cases: "serverad med krämigt potatismos" (judged wrong in round 11, but potatismos is a neuter noun, so "krämigt" is correct).

@@ -1,0 +1,1372 @@
+{
+ "cases": {
+  "Alla tips uppskattas!": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Bussarna på linje 4 och 7": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Börja med att förvärma ugnen till": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "De bor på samma sida av vägen": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Dekorationen består av djurmotiv": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Den bästa tiden att plantera tulpaner är under hösten": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Det låter som att": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Du kommer att arbeta i": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Du kommer att bli kontaktad": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "En bok som jag gärna rekommenderar": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Ett avsnitt du inte vill missa!": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Ett stort tack till alla fantastiska kollegor": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Från och med 1 januari": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Fyll påsen till max två tredjedelar": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "För att skapa en ny gren, kör": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Gång- och cykeltrafiken leds om": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Handlingen lämnas ut på begäran": {
+   "level": "warn",
+   "verdict": "fine"
+  },
+  "Har någon gått igenom något liknande?": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Hej grabbar, kom hit": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Hon är ärlig rakt igenom": {
+   "level": "warn",
+   "verdict": "fine"
+  },
+  "Hoppas allt är bra med dig": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Hoppas vi kan ses snart igen": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Här finns något för alla": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "I den här artikeln tittar vi närmare på": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "I det här avsnittet pratar vi med": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "I min nuvarande roll är jag ansvarig för": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Ingen betalar efter sin temperatur": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Jag hoppas att ni får en jättetrevlig kväll": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Jag kommer att vara på semester": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Jag skriver angående": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Jag skriver för att ansöka om": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Jag är fri efter fyra": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Jag är glad att kunna dela att": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Jag är ledsen att jag inte svarade": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Kameran presterar bra": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Kan göras glutenfri på begäran": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Kommer i tre färger": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Läkaren opererar på fredag": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Låt mig veta hur det går": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Låt oss höja våra glas": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Matavfallet blir biogas": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Nu fokuserar vi på nästa match": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "När du har gjort dina ändringar, committa": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Om allt ser bra ut": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Om ditt barn har några allergier": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Om du har tillgång till": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Plantera lökarna": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Rapporten blir klar till 2030": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Rekommenderas starkt!": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Saldot på ditt konto är nu": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Sara täcker upp för mig": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Som ett resultat av": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Tack så mycket för inbjudan": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Temperaturen ligger runt 12 grader": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Toppad med friterad lök för extra krisp": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Totalkostnaden landar på": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Under det senaste året": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Vi arbetar aktivt för att": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Vi har gjort det enklare att dela": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Vi har mottagit": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Vi kommer att lämna": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Vi rekommenderar också att byta": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Vi ses där!": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "Vi tar det här på största allvar": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Vi vet inte hur man gör": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Vänligen kom": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "Växer ditt företag?": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "Vår son på 4 år": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "arbetar nära utvecklarna": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "baseras på": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "behöver inte vara ett problem i sig": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "belåning på 6 200 kr/kvm": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "börjat ett nytt kapitel som": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "committa": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "de störningar som arbetet medför": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "debiteras du för besöket": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "delta i olika aktiviteter": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "den aktuella situationen": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "den här transaktionen": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "det visar sig att": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "du är verkligen en av": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "en av Sveriges bäst bevarade": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "en bra passform för ert team": {
+   "level": "none",
+   "verdict": "wrong"
+  },
+  "en bärbar dator upp till 15 tum": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "en central del av allt vi gör": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "en flexibel arbetsplats": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "en galen dag på jobbet": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "en rödvinssky": {
+   "level": "none",
+   "verdict": "wrong"
+  },
+  "en så komplett bild som möjligt": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "en tid hos tandläkaren": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "ett gott bröd": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "ett kärl att ställa under diskbänken": {
+   "level": "none",
+   "verdict": "wrong"
+  },
+  "exakt det jag vill se": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "feber i mer än tre dagar": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "fixat ett fel": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "frågor eller funderingar": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "följa upp kring mötet": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "försenat i nästan fem timmar": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "gick utöver det vanliga": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "går vidare med jobbet": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "hanteras nu av en av våra handläggare": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "har ett öga för detaljer": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "har genomförts": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "har stannat kvar hos mig": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "har svårt i mörker": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "har utvecklats sedan 2019": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "har varit med på Unescos världsarvslista": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "har vidtagit åtgärder": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "hittades år 1923 av en bonde": {
+   "level": "none",
+   "verdict": "wrong"
+  },
+  "hur sömnen påverkar minnet": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "håller dina saker torra": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "högt för vad man får": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "höjts med 8 % jämfört med förra året": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "i samma storlek": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "innan din bokade tid": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "inte har hängt med i samma takt": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "jag ska svara så kort jag kan": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "jorden har bra dränering": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kan du ladda upp den här": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "kan hjälpa till att lindra": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "klarade det med marginal": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "klimatneutrala till 2030": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "kom tillbaka från ett 0–2-underläge": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "kommer Storgatan att vara avstängd": {
+   "level": "none",
+   "verdict": "wrong"
+  },
+  "kommer att återbetalas": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kommer du att belönas med": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kommer klassen att åka": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "kontakta din vårdcentral": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kontakta oss omedelbart": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "korsade mållinjen": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kraschade vid uppstart": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "kvitton på de skadade föremålen": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "känns äkta rakt igenom": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "kör felsökaren": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "lagt till loggarna": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "lite på den lilla sidan": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "lära mig massor på vägen": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "läser av siffrorna": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "låt det puttra": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "med det i åtanke": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "merga": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "mestadels molnigt": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "människorna jag vet": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "möjligheten att växa tillsammans med oss": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "när filen skulle laddas upp": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "om problemet kvarstår": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "perfekt för både vardag och äventyr": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "planera för rätt antal personer": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "pusha": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "på morgonen": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "regnskurar under eftermiddagen": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "räcker med normal användning": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "saknades i vårt underlag": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "samt för de kläder": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "satt ett mål på under två timmar": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "se den i relation till": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "se om det hjälper": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "sedan releasen i morse": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "sedan vi var sju år gamla": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "skapat en ticket": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "små steg kan göra stor skillnad": {
+   "level": "warn",
+   "verdict": "fine"
+  },
+  "spenderade det mesta av tiden ute": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "symptomen": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "ta en titt": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "tills den blir mjuk": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "tillverkades i Gotland": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "träna mot nästa lopp": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "tveka inte att höra av er": {
+   "level": "error",
+   "verdict": "wrong"
+  },
+  "utan att vi fick någon information": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "utforska de kullerstensbelagda gränderna": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "vad man faktiskt kan göra åt det": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "vanliga under perioden": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "vanligtvis": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "vara med och bygga framtidens": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "vara tillbaka runt 14": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "vi redan har planer med min familj": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "vilket främst beror på": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "visade stor karaktär": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "vänligen meddela oss i förväg": {
+   "level": "warn",
+   "verdict": "fine"
+  },
+  "Är du intresserad i dag?": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "äger rum lördagen den 14 juni": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "är finansierade med": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "är vanligt för bostadsrättsföreningar": {
+   "level": "warn",
+   "verdict": "wrong"
+  },
+  "årets hittills varmaste dag": {
+   "level": "none",
+   "verdict": "fine"
+  },
+  "över tid": {
+   "level": "none",
+   "verdict": "fine"
+  }
+ },
+ "files": {
+  "1177-somn": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "3717ffd8fe8a29b6",
+   "split": "seen",
+   "warn": 3,
+   "words": 1272
+  },
+  "arbetsformedlingen": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "c46f9cb2c8c27cc7",
+   "split": "held-out",
+   "warn": 0,
+   "words": 783
+  },
+  "asana-1": {
+   "density": 5,
+   "error": 0,
+   "origin": "translated",
+   "sha": "5991c64ec7dff5be",
+   "split": "seen",
+   "warn": 18,
+   "words": 3857
+  },
+  "asana-2": {
+   "density": 5,
+   "error": 0,
+   "origin": "translated",
+   "sha": "28909c6ca59dc95f",
+   "split": "seen",
+   "warn": 26,
+   "words": 3998
+  },
+  "asana-3": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "ebf33cf31156ab6e",
+   "split": "held-out",
+   "warn": 13,
+   "words": 1767
+  },
+  "atlascloud": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "d650f0a86d1db104",
+   "split": "seen",
+   "warn": 11,
+   "words": 2185
+  },
+  "biltema": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "06c58d2d09ac06f0",
+   "split": "held-out",
+   "warn": 3,
+   "words": 437
+  },
+  "bitwarden-1": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "f0cc168ef4663039",
+   "split": "held-out",
+   "warn": 10,
+   "words": 1709
+  },
+  "bitwarden-2": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "52f88e5f07ecf849",
+   "split": "held-out",
+   "warn": 4,
+   "words": 1312
+  },
+  "borskollen": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "3bbc988056673241",
+   "split": "seen",
+   "warn": 11,
+   "words": 1823
+  },
+  "bygghemma-1": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "b7c9b9d0eb993044",
+   "split": "held-out",
+   "warn": 4,
+   "words": 984
+  },
+  "bygghemma-2": {
+   "density": 1,
+   "error": 0,
+   "origin": "native",
+   "sha": "dfab82e8e684fb4c",
+   "split": "held-out",
+   "warn": 2,
+   "words": 891
+  },
+  "bygghemma-3": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "bfeb6be8c0bdce7d",
+   "split": "held-out",
+   "warn": 2,
+   "words": 772
+  },
+  "chanty": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "1cbdc34393f27cd3",
+   "split": "seen",
+   "warn": 5,
+   "words": 510
+  },
+  "clickup-10": {
+   "density": 6,
+   "error": 0,
+   "origin": "translated",
+   "sha": "45f9a574015bbe1a",
+   "split": "seen",
+   "warn": 20,
+   "words": 3798
+  },
+  "clickup-11": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "a59829888dadb6e1",
+   "split": "seen",
+   "warn": 17,
+   "words": 3801
+  },
+  "clickup-12": {
+   "density": 5,
+   "error": 0,
+   "origin": "translated",
+   "sha": "88868f10f2055e64",
+   "split": "seen",
+   "warn": 18,
+   "words": 4136
+  },
+  "clickup-13": {
+   "density": 4,
+   "error": 1,
+   "origin": "translated",
+   "sha": "c2d145e2d00fa1d2",
+   "split": "seen",
+   "warn": 20,
+   "words": 2912
+  },
+  "clickup-14": {
+   "density": 4,
+   "error": 0,
+   "origin": "translated",
+   "sha": "b1045475dfc9be68",
+   "split": "seen",
+   "warn": 10,
+   "words": 3708
+  },
+  "clickup-15": {
+   "density": 5,
+   "error": 1,
+   "origin": "translated",
+   "sha": "0b9bf89700955f90",
+   "split": "seen",
+   "warn": 10,
+   "words": 4050
+  },
+  "clickup-16": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "3c13255ed21a62f3",
+   "split": "seen",
+   "warn": 7,
+   "words": 1755
+  },
+  "clickup-17": {
+   "density": 6,
+   "error": 0,
+   "origin": "translated",
+   "sha": "47e91904e0eee76e",
+   "split": "seen",
+   "warn": 17,
+   "words": 2823
+  },
+  "clickup-2": {
+   "density": 5,
+   "error": 0,
+   "origin": "translated",
+   "sha": "44febfe65ee30562",
+   "split": "seen",
+   "warn": 17,
+   "words": 2538
+  },
+  "clickup-3": {
+   "density": 5,
+   "error": 1,
+   "origin": "translated",
+   "sha": "632f0e09003ec5f7",
+   "split": "seen",
+   "warn": 22,
+   "words": 3239
+  },
+  "clickup-4": {
+   "density": 5,
+   "error": 1,
+   "origin": "translated",
+   "sha": "f7f4a49c9f418ea2",
+   "split": "seen",
+   "warn": 15,
+   "words": 3007
+  },
+  "clickup-5": {
+   "density": 7,
+   "error": 0,
+   "origin": "translated",
+   "sha": "21556871df9dcccc",
+   "split": "seen",
+   "warn": 47,
+   "words": 3419
+  },
+  "clickup-6": {
+   "density": 7,
+   "error": 0,
+   "origin": "translated",
+   "sha": "9ecff1a124f5e923",
+   "split": "seen",
+   "warn": 15,
+   "words": 3202
+  },
+  "clickup-7": {
+   "density": 6,
+   "error": 1,
+   "origin": "translated",
+   "sha": "0c58e1c5195e1cba",
+   "split": "seen",
+   "warn": 23,
+   "words": 3756
+  },
+  "clickup-8": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "5dde0fa8a722cd69",
+   "split": "seen",
+   "warn": 13,
+   "words": 2758
+  },
+  "clickup-9": {
+   "density": 4,
+   "error": 0,
+   "origin": "translated",
+   "sha": "e75a361c14abf24a",
+   "split": "seen",
+   "warn": 27,
+   "words": 3832
+  },
+  "clickup-cv": {
+   "density": 5,
+   "error": 0,
+   "origin": "translated",
+   "sha": "5a5a004d7685ec5a",
+   "split": "held-out",
+   "warn": 12,
+   "words": 3340
+  },
+  "divessi-1": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "27f213afc52d1a2a",
+   "split": "seen",
+   "warn": 8,
+   "words": 1246
+  },
+  "divessi-2": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "f15c8a30ae36c203",
+   "split": "seen",
+   "warn": 12,
+   "words": 1499
+  },
+  "divessi-3": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "43e62feaa57e4a85",
+   "split": "seen",
+   "warn": 21,
+   "words": 2037
+  },
+  "divessi-4": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "3ef6a05055f196ea",
+   "split": "seen",
+   "warn": 3,
+   "words": 1604
+  },
+  "divessi-5": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "6ae2eadf54438361",
+   "split": "seen",
+   "warn": 8,
+   "words": 1865
+  },
+  "divessi-6": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "48bb2bd454b5375b",
+   "split": "seen",
+   "warn": 6,
+   "words": 1633
+  },
+  "divessi-7": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "de6cd5f1c21820e3",
+   "split": "seen",
+   "warn": 24,
+   "words": 2022
+  },
+  "eures": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "d724264dc715680b",
+   "split": "held-out",
+   "warn": 2,
+   "words": 538
+  },
+  "hastnet": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "4dc9eed591b32780",
+   "split": "held-out",
+   "warn": 2,
+   "words": 745
+  },
+  "informatecdigital": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "fcf7e219a3d35420",
+   "split": "held-out",
+   "warn": 17,
+   "words": 2168
+  },
+  "jobseeker": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "cdbcea955d727177",
+   "split": "held-out",
+   "warn": 5,
+   "words": 3639
+  },
+  "loudavymkrokem": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "a0bed56d373a5cf7",
+   "split": "seen",
+   "warn": 10,
+   "words": 2460
+  },
+  "plantagen": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "d36f200903eb1d2b",
+   "split": "held-out",
+   "warn": 3,
+   "words": 2185
+  },
+  "proton-1": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "3165cf1061134b9a",
+   "split": "held-out",
+   "warn": 8,
+   "words": 2760
+  },
+  "proton-2": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "9fea9dfbee70812f",
+   "split": "held-out",
+   "warn": 5,
+   "words": 1407
+  },
+  "salesforce": {
+   "density": 3,
+   "error": 0,
+   "origin": "translated",
+   "sha": "7bbfa4c65d246a74",
+   "split": "seen",
+   "warn": 26,
+   "words": 4781
+  },
+  "sats-1": {
+   "density": 0,
+   "error": 1,
+   "origin": "native",
+   "sha": "2debb07341658fc0",
+   "split": "held-out",
+   "warn": 5,
+   "words": 713
+  },
+  "sats-2": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "52ed6a5f8b48d865",
+   "split": "held-out",
+   "warn": 0,
+   "words": 509
+  },
+  "sats-somn": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "5788d284b48c7c72",
+   "split": "seen",
+   "warn": 2,
+   "words": 761
+  },
+  "securities": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "1d304e8674a0e118",
+   "split": "seen",
+   "warn": 2,
+   "words": 834
+  },
+  "spiris": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "4c15000f484f462d",
+   "split": "seen",
+   "warn": 10,
+   "words": 2476
+  },
+  "svt": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "e6e1c04788ef8a69",
+   "split": "held-out",
+   "warn": 0,
+   "words": 443
+  },
+  "truely": {
+   "density": 1,
+   "error": 1,
+   "origin": "translated",
+   "sha": "5eb2e3e8ef7f7a93",
+   "split": "seen",
+   "warn": 35,
+   "words": 5427
+  },
+  "tv4": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "6415b77a20169d5c",
+   "split": "held-out",
+   "warn": 1,
+   "words": 556
+  },
+  "wikipedia-bronsaldern": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "2bf9c1e6c00939b6",
+   "split": "seen",
+   "warn": 4,
+   "words": 1724
+  },
+  "wikipedia-fotboll": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "5dc4d77176df6e8a",
+   "split": "seen",
+   "warn": 13,
+   "words": 4177
+  },
+  "wikipedia-goteborg": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "c9d67155bdd9dcd6",
+   "split": "seen",
+   "warn": 67,
+   "words": 12237
+  },
+  "wikipedia-kaffe": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "4986f3ed27c582fd",
+   "split": "seen",
+   "warn": 15,
+   "words": 3305
+  },
+  "wikipedia-karl_xii": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "800db0ca7d00b85f",
+   "split": "seen",
+   "warn": 31,
+   "words": 14620
+  },
+  "wikipedia-selma_lagerlof": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "db2d5bfbd0446bce",
+   "split": "seen",
+   "warn": 12,
+   "words": 3358
+  },
+  "wikipedia-somn": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "009f98bc92357a27",
+   "split": "seen",
+   "warn": 15,
+   "words": 1769
+  },
+  "wikipedia-stockholm": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "45f0c7ea07cc44af",
+   "split": "seen",
+   "warn": 26,
+   "words": 6517
+  },
+  "wikipedia-varg": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "120f90660e81bd61",
+   "split": "seen",
+   "warn": 43,
+   "words": 5823
+  },
+  "wikipedia-vasaloppet": {
+   "density": 0,
+   "error": 0,
+   "origin": "native",
+   "sha": "a5373f699711182e",
+   "split": "seen",
+   "warn": 17,
+   "words": 2924
+  },
+  "wpbeginner-1": {
+   "density": 4,
+   "error": 3,
+   "origin": "translated",
+   "sha": "c3a8df4a727e4f5f",
+   "split": "seen",
+   "warn": 69,
+   "words": 8957
+  },
+  "wpbeginner-2": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "fa914cfec497afa1",
+   "split": "seen",
+   "warn": 26,
+   "words": 6179
+  },
+  "wpbeginner-3": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "6fc2b99c11d4e223",
+   "split": "held-out",
+   "warn": 30,
+   "words": 3288
+  },
+  "writingtips": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "5bb7e15186e4dd7c",
+   "split": "seen",
+   "warn": 14,
+   "words": 1309
+  }
+ },
+ "ms_per_1000_words": 21.24,
+ "rules": {
+  "error": 40,
+  "warn": 165
+ }
+}

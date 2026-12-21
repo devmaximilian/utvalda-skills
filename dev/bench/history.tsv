@@ -1,0 +1,2 @@
+date	parent_commit	error_rules	warn_rules	wrong_caught	fine_error	fine_warn	heldout_translated_rate	heldout_native_rate	heldout_separation	ms_per_1000_words
+2026-12-21	5960030	40	165	103/108	0	4	4.83	2.55	0.76	21.24
