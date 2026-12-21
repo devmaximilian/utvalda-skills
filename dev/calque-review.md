@@ -62,7 +62,6 @@ User, after round 12: stop asking for a while; look for known issues in publishe
 
 ## Published sources (2026-12-21)
 - uu: thesis on anglicisms, Uppsala University, https://uu.diva-portal.org/smash/get/diva2:1066267/FULLTEXT01.pdf
-- microsoft: Swedish localization style guide, https://aka.ms/swedish-styleguide
 - spraktidningen: https://spraktidningen.se/artiklar/2009/04/hjalp-ett-lanord and https://spraktidningen.se/artiklar/2020/03/slaget-om-ratt-och-fel-i-spraket
 - ulingo: https://ulingo.se/2023/04-28-anglicismer-l%C3%A5nord-och-falska-v%C3%A4nner-46397104 (translator's blog)
 - elbrundino: https://elbrundino.com/tag/anglicismer/ (translator's blog)
@@ -72,6 +71,7 @@ Not added: "ha en bra dag" (Språkbruk calls it idiomatic, https://sprakbruk.fi/
 Conflicts with native review:
 - "krämig potatismos": NE has potatismos as neuter, so "krämigt" is correct. Entry removed.
 - "spendera tid": accepted by SAOL and Språktidningen. Error changed to warn.
-- "baserat på": Microsoft recommends it. Still warn.
 - ", och": 92 hits in about 33,000 words of published Swedish. House style, not an error. Still warn.
 False-positive check: ran check.py over five human-written texts and some correct test sentences; errors that hit correct Swedish were changed to warn or narrowed.
+
+Rule (user): never use Microsoft as a source for Swedish. All entries taken from its style guide were removed.

@@ -122,11 +122,4 @@ error	\bfå huvudet runt\b	förstå, begripa	calque of "get your head around"	ul
 warn	\bspirituell	andlig ("spirituell" means witty)	false friend	elbrundino
 warn	\bdedikera(t|de|d) (team|medarbetare|personal)	engagerad, särskild	calque of "dedicated"	elbrundino
 warn	\bstart(a|ar|ade|at) upp\b	starta	calque of "start up"	elbrundino
-warn	\berh(ålla|åller|öll|ållit)\b	få	office word	microsoft
-warn	\btillhandahåll(a|er|it)\b	ge, förse med	office word	microsoft
-warn	\bemellertid\b	men	office word	microsoft
-warn	\bi enlighet med\b	enligt, utifrån	office word	microsoft
-warn	\bgör det möjligt (för \w+ )?att\b	"Med X kan du ..."	calque of "X enables"	microsoft
-warn	\bha(r)? möjlighet(en)? att\b	kan	calque of "have an opportunity to"	microsoft
-warn	^Kunde inte\b	Det gick inte att ...	calque of "Could not ..." in error messages	microsoft
 warn	\binte bara\b[^.]{3,80}\butan (också|även)\b	say the second point directly	overused in AI text	m3
