@@ -100,7 +100,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - jobba full tid, part time → jobba heltid, deltid
 - jag är ledsen (apology; means sad, or very formal) → förlåt, tyvärr, jag beklagar, "Ledsen att jag inte svarade" (casual); du är välkommen (reply to thanks) → varsågod, ingen orsak
 
-Native-speaker corrections are also collected in references/calques.tsv; run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context). A clean run does not mean the text is clean.
+Native-speaker corrections and calques from published sources are collected in references/calques.tsv (see the source column); run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context). A clean run does not mean the text is clean.
 
 **English words and Swenglish verbs** (tell → usually better, unless the field uses the English term; see part 1)
 - feedback, input → återkoppling, synpunkter; issue → problem, fråga, ärende; case → fall, ärende

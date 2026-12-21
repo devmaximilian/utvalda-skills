@@ -1,7 +1,7 @@
 severity	pattern	fix	reason	source
 error	så (kort|snabbt|enkelt|tydligt) (jag|vi) kan	så kort som möjligt, i korthet, kortfattat	not a correct clause; needs "som möjligt"	native
 warn	betala[rs]? efter	make the cause the subject: "Temperaturen påverkar inte vad någon betalar"	preposition misused ("betala efter förbrukning" is fine)	native
-error	\bi (samma|en annan|liknande) storlek	av samma storlek, lika stora	wrong preposition	native
+warn	\bi (samma|en annan|liknande) storlek	av samma storlek, lika stora	wrong preposition	native
 warn	\bbaser(as|ad|at|ade) på	kommer från, utifrån, enligt	calque of "based on"	native
 warn	den aktuella situationen	läget i dag	nominal office style	native
 warn	belåning på	(ask: preferred wording)	flagged by native speaker	native
@@ -32,15 +32,14 @@ error	\bjag är fri (efter|på|i)	Jag är tillgänglig efter fyra	calque of "I'm
 warn	kom tillbaka från (ett )?[0-9]+–[0-9]+(-underläge)?	vände 0–2 till 3–2	calque of "came back from"	native
 warn	\bexakt (det|så|vad)\b	precis det, precis så	calque of "exactly"	native
 warn	\bkommer (\w+ )?att (åka|lämna|resa|börja|komma)\b	present tense for scheduled events: "Nästa vecka åker klassen"	overuse of "kommer att"	native
-error	\bkommer i (\w+ )?(färger|storlekar|modeller|varianter)	Finns i tre färger	calque of "comes in"	native
+warn	\bkommer i (\w+ )?(färger|storlekar|modeller|varianter)	Finns i tre färger	calque of "comes in"	native
 warn	\b(dator|skärm|tv) upp till [0-9]+ tum	på upp till 15 tum	missing "på" before a measure	native
 error	låt mig veta	hör av dig, berätta	calque of "let me know"	native
 warn	det låter som att	det låter som om	"som att" after "låter"	native
 error	hjälpa till att (lindra|minska|förbättra|förebygga)	verb alone: "kan lindra symtomen"	calque of "help to"	native
-error	\bsymptom	symtom	medical Swedish spelling	native
+warn	\bsymptom	symtom	medical Swedish spelling	native
 error	på den (lilla|stora|dyra|billiga) sidan	ganska litet, lite för dyrt	calque of "on the small side"	native
 error	gick utöver det vanliga	gjorde allt för att	calque of "went above and beyond"	native
-error	\bspender(a|ar|ade|at) (\w+ )*(tid|tiden|dagar|timmar)	vara, ägna tid åt	calque of "spend time"	native
 error	rekommenderas starkt	rekommenderas varmt	calque of "highly recommended"	native
 error	som ett resultat av	på grund av	calque of "as a result of"	native
 warn	på största allvar	ser allvarligt på	calque of "take this very seriously"	native
@@ -52,20 +51,20 @@ warn	\bbussarna på linje	"Buss 4 och 7 får tillfällig hållplats"	wordy defin
 warn	\bhur sömnen påverkar	bare form: "hur sömn påverkar minnet"	unneeded definite for a generic noun	native
 warn	\bi det här avsnittet (pratar|går|tittar)	start with the content: "Forskaren Lena Ek berättar ..."	stock opener	native
 warn	\bfaktiskt\b	cut	filler from English "actually"	native
-error	tränar? mot (nästa|ett|sitt) (lopp|mål|tävling)	träna inför nästa lopp	wrong preposition	native
+error	\bträna(r|de)? mot (nästa|ett|sitt) (lopp|tävling)	träna inför nästa lopp	wrong preposition	native
 warn	saldot på ditt konto	Ditt saldo är nu, Nytt saldo:	wordy	native
 warn	den här transaktionen	betalningen	stiff; name the thing	native
 warn	\bskapa(t|de|r)? (en|ett) ticket	skapa ett ärende	English word (keep if the team says ticket)	native
 warn	\blagt till (loggarna|filerna|skärmdumparna)	bifogat loggar	calque of "added" + unneeded definite	native
-error	(en )?bra passform	passa bra i	calque of "a good fit"	native
+error	\b(vara|är|blir) en bra passform	passa bra i	calque of "a good fit"	native
 error	jag skriver för att (ansöka|söka|fråga|informera)	"Jag söker tjänsten som ..."	calque of "I'm writing to apply"	native
 warn	i min nuvarande roll	"I dag ansvarar jag för"	calque of "in my current role"	native
 warn	den bästa tiden att	imperative with time: "Plantera tulpanlökar på hösten"	calque of "the best time to"	native
-error	\bi (Gotland|Öland|Orust|Tjörn|Ven|Visingsö)\b	på Gotland	islands take "på"	native
+error	\bi (Gotland|Öland|Orust|Tjörn|Visingsö)\b	på Gotland	islands take "på"	native
 warn	under perioden\b	på den tiden	calque of "the period"	native
 warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
 warn	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
-error	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
+warn	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
 error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
 warn	\bunder det senaste (året|halvåret|kvartalet)	Det senaste året	calque of "over the past year"	native
 warn	\barbetar aktivt för att	verb alone: "Vi minskar ..."	filler	native
@@ -76,9 +75,9 @@ error	höja (våra|era) glas	Skål för brudparet!	calque of "raise our glasses"
 warn	\b[0-9a-zåäö]+ år gamla?\b	cut "år gamla": "sedan vi var sju"	wordy	native
 warn	\bverkligen\b	cut	filler from English "really"	native
 error	rekommenderar (också |även )?att (byta|köpa|använda|göra|testa)	att du byter	missing subject; calque of "recommend replacing"	native
-error	gå(r)? vidare med (jobbet|arbetet|reparationen|beställningen)	Ska vi göra jobbet?	calque of "go ahead with"	native
+warn	gå(r)? vidare med (jobbet|arbetet|reparationen|beställningen)	Ska vi göra jobbet?	calque of "go ahead with"	native
 warn	\blandar på\b	Det kostar totalt	colloquial	native
-error	\brakt igenom\b	hela vägen, genomgående	calque of "throughout"	native
+warn	\brakt igenom\b	hela vägen, genomgående	calque of "throughout"	native
 error	stannat kvar hos mig	"slutet har jag tänkt på i flera dagar"	calque of "stayed with me"	native
 error	kommer att bli (kontaktad|kontaktade|uppringd|informerad)	Vi kontaktar dig	passive + "kommer att"; make the actor the subject	native
 warn	\bmestadels\b	mest	stiff	native
@@ -89,13 +88,12 @@ warn	\b(son|dotter|barn) på [0-9]+ år	Vår fyraåring	calque of "son of 4 year
 warn	försenat i (nästan |ungefär )?\w+ (timmar|minuter)	"var nästan fem timmar försenat"	calque of "delayed for"	native
 warn	\bsamt\b	och	office word	native
 warn	utan att (vi|jag) fick någon	"och vi fick ingen information"	calque of "without any"	native
-error	för extra (krisp|krispighet|smak|crunch)	"Med friterad lök på toppen"	calque of "for extra crunch"	native
-error	på begäran	"Finns även glutenfri"	calque of "on request"	native
+warn	för extra (krisp|krispighet|smak|crunch)	"Med friterad lök på toppen"	calque of "for extra crunch"	native
+warn	på begäran	"Finns även glutenfri"	calque of "on request"	native
 warn	\bserverad med\b	"med" alone on menus	menu calque of "served with"	native
 warn	varit med på (\w+ )?(lista|listan|världsarvslista)	står på listan; är världsarv sedan	wrong verb	native
 warn	\ben av (Sveriges|Europas|världens) (bäst|mest|största)	en av de bäst bevarade ... i Sverige	genitive calque	native
 warn	^(För att|När du|Om du|Innan du)[^,.]{3,60}, (kör|klicka|välj|committa|öppna|tryck|skriv|gå|pusha)\b	imperative first: "Kör följande kommando för att skapa en ny gren"	English clause order with comma	native
-warn	krämigt potatismos	krämig potatismos	native speaker's form	native
 warn	\bmatavfallet blir\b	bare form: "Matavfall blir biogas"	unneeded definite for a generic noun	native
 warn	\bfrån och med [0-9]+	"Från den 1 januari"	wordy	native
 warn	hoppas (att )?vi kan ses snart igen	Vi ses snart hoppas jag!	calque of "hope we can meet again soon"	native
@@ -104,3 +102,31 @@ warn	med normal användning	vid normal användning	wrong preposition	native
 error	(kameran|datorn|telefonen|motorn|appen) presterar	say what it does: "tar bra bilder"	calque of "performs"	native
 warn	har svårt i (mörker|kyla|motljus)	sämre i mörker	calque of "struggles in"	native
 error	för vad (man|du) får	cut: "Priset är högt."	calque of "for what you get"	native
+warn	\bspender(a|ar|ade|at) (\w+ )*(tid|tiden|dagar|timmar|veckor)	tillbringa, vara, ägna tid åt	rejected by native reviewer, but accepted by SAOL and Språktidningen	native+uu
+warn	\bmöt(a|er|te|t) upp (honom|henne|dem|dig|mig|er|oss)\b	möta, träffa	calque of "meet up with"	uu
+warn	\bta(r|git)? plats\b	äga rum, ske (when it means "happen")	calque of "take place"	uu
+warn	\bför en anledning\b	av en anledning, det finns ett skäl	calque of "for a reason"	uu
+warn	\bkollektion av\b	samling (except clothes)	calque of "collection of"	uu
+warn	\bför exempel\b(?! på)	till exempel	calque of "for example"	uu
+error	\bför din information\b	drop, or "bara så att du vet"	calque of "for your information"	uu
+warn	\bför en stund\b(?! sedan| sen)	en stund	calque of "for a while"	uu
+warn	\bgör(a|)? (en )?(stor )?skillnad\b(?! på| mellan| i )	spela roll, ha betydelse	calque of "make a difference"	uu
+error	\bfå det över med\b	få det överstökat	calque of "get it over with"	uu
+warn	\berkän(na|ner|de|t) till\b	erkänna + object: "erkänna brottet"	calque of "confess to"	uu
+error	\bintresserade? i\b(?! (dag|går|morgon|natt|kväll|år|så fall|stället))	intresserad av	calque of "interested in"	uu
+warn	\bden senaste teknologin\b	den senaste tekniken	calque of "technology"	uu
+error	\bigen och igen\b	om och om igen, gång på gång	calque of "again and again"	uu
+error	\bdet var allt för nu\b	det var allt för den här gången	calque of "that's all for now"	spraktidningen
+warn	\b(inte bekväm|obekväm) med\b	"Det känns inte bra", trivs inte med	calque of "not comfortable with"	spraktidningen
+error	\bfå huvudet runt\b	förstå, begripa	calque of "get your head around"	ulingo
+warn	\bspirituell	andlig ("spirituell" means witty)	false friend	elbrundino
+warn	\bdedikera(t|de|d) (team|medarbetare|personal)	engagerad, särskild	calque of "dedicated"	elbrundino
+warn	\bstart(a|ar|ade|at) upp\b	starta	calque of "start up"	elbrundino
+warn	\berh(ålla|åller|öll|ållit)\b	få	office word	microsoft
+warn	\btillhandahåll(a|er|it)\b	ge, förse med	office word	microsoft
+warn	\bemellertid\b	men	office word	microsoft
+warn	\bi enlighet med\b	enligt, utifrån	office word	microsoft
+warn	\bgör det möjligt (för \w+ )?att\b	"Med X kan du ..."	calque of "X enables"	microsoft
+warn	\bha(r)? möjlighet(en)? att\b	kan	calque of "have an opportunity to"	microsoft
+warn	^Kunde inte\b	Det gick inte att ...	calque of "Could not ..." in error messages	microsoft
+warn	\binte bara\b[^.]{3,80}\butan (också|även)\b	say the second point directly	overused in AI text	m3
