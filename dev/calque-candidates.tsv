@@ -1,0 +1,28 @@
+severity	pattern	fix	reason	source
+error	\bkonfigurera(r)? dig för framgång	"ge dig goda förutsättningar", or cut	calque of "set you up for success"	candidate
+error	\banrop till åtgärd(er)?\b	uppmaning	calque of "call to action"	candidate
+warn	^\S+( \S+)? har definierats$	Vad är nätfiske?	mistranslated heading "Phishing defined"	candidate
+warn	^Viktiga (insikter|lärdomar)$	Sammanfattning, I korthet	calque of heading "Key takeaways"	candidate
+warn	\bfå(r)? mer gjort\b	hinna mer	calque of "get more done"	candidate
+warn	\buppnå mer\b	hinna mer, or say what	calque of "achieve more"	candidate
+warn	\b(säker|säkra) online\b	skydda dig på nätet	calque of "stay safe online"	candidate
+warn	\bhåll(a|er)? (dig|sig|er) informera(d|de)\b	följa, hålla sig uppdaterad	calque of "stay informed"	candidate
+warn	\bär utforma(d|t|de) för att\b	ska, or the verb alone	calque of "is designed to"	candidate
+warn	\bbrett spektrum av\b	många, många olika	calque of "a wide range of"	candidate
+warn	\bbred uppsättning\b	många	calque of "a broad set of"	candidate
+warn	\ben mängd olika\b	många olika	calque of "a variety of"	candidate
+warn	\boavsett om du är\b	name the readers, or cut	calque of opener "Whether you're a ..."	candidate
+warn	\bsömlös(t|a)?\b	smidig, utan avbrott	calque of "seamless"	candidate
+warn	\b(sömlös|produktiv|skräddarsydd|förbättrad) upplevelse\b	say what works better	calque of "experience" in marketing	candidate
+warn	\bindivider\b	personer, människor	calque of "individuals"	candidate
+warn	\bagerar? (\w+ )?värd för\b	driva, lagra	calque of "host"	candidate
+warn	\bi ett försök att\b	för att	calque of "in an attempt to"	candidate
+warn	\bnegativ inverkan på\b	skada, försämra	calque of "negative impact on"	candidate
+warn	\bexempel inkluderar\b	till exempel	calque of "examples include"	candidate
+warn	\blär dig mer om\b	läs mer om	calque of "learn more about"	candidate
+warn	\bvärdefulla insikter\b	say what the reader learns	calque of "valuable insights"	candidate
+warn	\bpassar dina (\w+ )?(behov|mål)\b	som passar dig	calque of "fits your needs"	candidate
+warn	\butför(a|de)? (\w+ ){0,2}forskning om\b	ta reda på, undersöka	calque of "do research on" outside science	candidate
+warn	\btill hjälp\?	Hade du nytta av sidan?	calque of "Was this page helpful?"	candidate
+warn	\bmöjliggör(a|s)?\b	"gör att", "så att ... kan"	calque of "enables"	candidate
+warn	\brobust(a)?\b	tillförlitlig, stabil	calque of "robust" for abstract things	candidate

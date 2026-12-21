@@ -75,3 +75,10 @@ Conflicts with native review:
 False-positive check: ran check.py over five human-written texts and some correct test sentences; errors that hit correct Swedish were changed to warn or narrowed.
 
 Rule (user): never use Microsoft as a source for Swedish. All entries taken from its style guide were removed.
+
+## Bad-example corpus: Microsoft's Swedish pages (2026-12-21)
+Used as an example of bad Swedish, never as a source. 12 pages fetched (learn, support, www, azure), 10 with usable text, about 14,700 words.
+check.py gave 53 warn hits and no error hits, so it missed most of the bad phrasing.
+Claude's picks are in dev/calque-candidates.tsv (27 patterns, not reviewed by the native speaker, not used by check.py). Test them with dev/try-candidates.py.
+Against five published Swedish texts (about 33,000 words) the candidates hit once: "individer".
+Move a candidate to references/calques.tsv once the native speaker has approved it.
