@@ -120,5 +120,5 @@ Not usable, because good Swedish how-to text has them just as often: du/din, "du
 ## Benchmark (2026-12-21)
 dev/bench measures the checker against the verdicts from the rounds and 69 articles, 21 of them held out. See dev/bench/README.md.
 First result: 103 of 108 wrong phrases caught, no errors and 4 warnings on 77 fine ones. Held-out texts: 4.83 hits per 1,000 words in translated, 2.55 in native, separation 0.76.
-In the seen split, ", och" gives 160 of the hits in native text and "samt" 66. Without those two rules seen separation goes from 0.69 to 0.90.
+In the seen split, ", och" gives 150 of the hits in native text and "samt" 60. Without those two rules seen separation goes from 0.69 to 0.90.
 Left out of the cases: "serverad med krämigt potatismos" (judged wrong in round 11, but potatismos is a neuter noun, so "krämigt" is correct).
