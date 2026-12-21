@@ -1,0 +1,57 @@
+severity	pattern	fix	reason	source
+error	så (kort|snabbt|enkelt|tydligt) (jag|vi) kan	så kort som möjligt, i korthet, kortfattat	not a correct clause; needs "som möjligt"	native
+warn	betala[rs]? efter	make the cause the subject: "Temperaturen påverkar inte vad någon betalar"	preposition misused ("betala efter förbrukning" is fine)	native
+error	\bi (samma|en annan|liknande) storlek	av samma storlek, lika stora	wrong preposition	native
+warn	\bbaser(as|ad|at|ade) på	kommer från, utifrån, enligt	calque of "based on"	native
+warn	den aktuella situationen	läget i dag	nominal office style	native
+warn	belåning på	(ask: preferred wording)	flagged by native speaker	native
+warn	vilket (främst |huvudsakligen )?beror på	new sentence: "Det beror främst på ..."	flagged by native speaker	native
+warn	läser av (siffrorna|uppgifterna|värdena)	hämtar, läser in	"läsa av" is for meters	native
+warn	\bvanligtvis\b	brukar + verb: "Det brukar ta några minuter"	stiff	native
+warn	\bi den här (artikeln|texten|guiden) (tittar|går|ser) vi	start with the finding	stock English opener ("In this article we take a closer look")	native
+warn	hängt med i samma takt	inte ökat lika mycket	flagged by native speaker	native
+warn	\bha[r]? tillgång till	ha: "Om du har föreningens årsredovisning"	calque of "have access to" when it means possess	native
+warn	ladda upp (den|det|dem) här\b	"på den här sidan" or a link label	ambiguous: "here" or "this one"	native
+warn	\bär (finansierade|baserade|beräknade) (med|på)	-s passive: "finansieras med"	stative participle where Swedish uses -s passive	native
+warn	\bi relation till	i förhållande till, jämföra med	calque of "in relation to"	native
+warn	\bvanligt? för [a-zåäö]+(er|ar|or|na)\b	vanligt i, vanligt bland	wrong preposition	native
+error	följa upp kring	följa upp + object: "följa upp mötet"	wrong preposition	native
+error	tveka inte att	hör gärna av dig/er	calque of "don't hesitate to"	native
+warn	\bkommer att vara (på|ledig|borta|hemma)	present tense: "Jag är på semester nästa vecka"	overuse of "kommer att" for planned events	native
+warn	\bfixa(t|de|r)? (ett|en|felet|buggen|problemet)	rätta, åtgärda	Swenglish "fixa" in written copy	native
+error	\bvi ses där\b	Vi ses! (not "Väl mött", which is disliked)	calque of "See you there"	native
+warn	planera för rätt antal	så att vi vet hur många som kommer	stiff	native
+warn	börja med att förvärma	"Sätt ugnen på 200 grader."	calque of "start by preheating"	native
+warn	låt (det|den) puttra	fräs, steka (puttra is for liquids)	wrong verb for the dish	native
+warn	växa tillsammans med oss	goda möjligheter att utvecklas	calque of "grow with us"	native
+warn	\b(du|vi|ni) kommer att (arbeta|jobba|ha|få)\b	present tense: "Du arbetar i"	overuse of "kommer att"	native
+warn	flexibel arbetsplats	flexibla arbetstider, möjlighet att jobba hemifrån	calque of "flexible workplace"	native
+warn	vara med och bygga framtidens	say what they build	empty ad phrase	native
+error	\bjag är ledsen (att|för att|över att)	Ledsen att ... (casual), Förlåt att ...; "jag är ledsen" means sad or is very formal	calque of "I'm sorry"	native
+error	\bjag är fri (efter|på|i)	Jag är tillgänglig efter fyra	calque of "I'm free"	native
+warn	kom tillbaka från (ett )?[0-9]+–[0-9]+(-underläge)?	vände 0–2 till 3–2	calque of "came back from"	native
+warn	\bexakt (det|så|vad)\b	precis det, precis så	calque of "exactly"	native
+warn	\bkommer (\w+ )?att (åka|lämna|resa|börja|komma)\b	present tense for scheduled events: "Nästa vecka åker klassen"	overuse of "kommer att"	native
+error	\bkommer i (\w+ )?(färger|storlekar|modeller|varianter)	Finns i tre färger	calque of "comes in"	native
+warn	\b(dator|skärm|tv) upp till [0-9]+ tum	på upp till 15 tum	missing "på" before a measure	native
+error	låt mig veta	hör av dig, berätta	calque of "let me know"	native
+warn	det låter som att	det låter som om	"som att" after "låter"	native
+error	hjälpa till att (lindra|minska|förbättra|förebygga)	verb alone: "kan lindra symtomen"	calque of "help to"	native
+error	\bsymptom	symtom	medical Swedish spelling	native
+error	på den (lilla|stora|dyra|billiga) sidan	ganska litet, lite för dyrt	calque of "on the small side"	native
+error	gick utöver det vanliga	gjorde allt för att	calque of "went above and beyond"	native
+error	\bspender(a|ar|ade|at) (\w+ )*(tid|tiden|dagar|timmar)	vara, ägna tid åt	calque of "spend time"	native
+error	rekommenderas starkt	rekommenderas varmt	calque of "highly recommended"	native
+error	som ett resultat av	på grund av	calque of "as a result of"	native
+warn	på största allvar	ser allvarligt på	calque of "take this very seriously"	native
+error	glad att (kunna )?dela att	glad att berätta att	calque of "happy to share"	native
+warn	på vägen\b	cut, or "under tiden"	calque of "along the way" (literal road is fine)	native
+warn	nytt kapitel som	"börjat som produktchef på"	calque of "new chapter"	native
+warn	\b\w+trafiken leds om	bare form: "Gång- och cykeltrafik leds om"	unneeded definite	native
+warn	\bbussarna på linje	"Buss 4 och 7 får tillfällig hållplats"	wordy definite; drop the article too	native
+warn	\bhur sömnen påverkar	bare form: "hur sömn påverkar minnet"	unneeded definite for a generic noun	native
+warn	\bi det här avsnittet (pratar|går|tittar)	start with the content: "Forskaren Lena Ek berättar ..."	stock opener	native
+warn	\bfaktiskt\b	cut	filler from English "actually"	native
+error	tränar? mot (nästa|ett|sitt) (lopp|mål|tävling)	träna inför nästa lopp	wrong preposition	native
+warn	saldot på ditt konto	Ditt saldo är nu, Nytt saldo:	wordy	native
+warn	den här transaktionen	betalningen	stiff; name the thing	native

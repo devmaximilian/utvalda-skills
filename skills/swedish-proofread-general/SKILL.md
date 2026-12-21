@@ -46,6 +46,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - **Say the link between sentences** in running prose: "Därför", "alltså", "däremot", "dessutom", rather than semicolons or unlinked sentences.
 - **A request is friendly and comes first**: "Hör gärna av dig om du hittar ett fel." A caveat is a plain imperative: "Kontrollera viktiga uppgifter mot originalet." Swedish has no "please".
 - **Generic statements in indefinite singular**: "Ett företag med lån betalar ränta."
+- **Definite form only when the noun must be specific.** English "the" does not map to Swedish "-en/-et": check every definite noun and use the bare or indefinite form unless the text points at one known thing. "Utredning pågår", not "Utredningen pågår"; "Gång- och cykeltrafik leds om". Cut the noun entirely when the reader already has it.
 - **Present tense for the future**; "kommer att" only for prediction. "Ska" for a plan or decision is not future tense; keep it.
 - **Headings**: a short noun phrase, capital on the first word only, no full stop.
 
@@ -97,7 +98,9 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - springa ett företag → driva ett företag; vid slutet av → i slutet av
 - jag har bott här sedan tre år → i tre år; så mycket människor → så många människor
 - jobba full tid, part time → jobba heltid, deltid
-- jag är ledsen (apology) → förlåt, tyvärr, jag beklagar; du är välkommen (reply to thanks) → varsågod, ingen orsak
+- jag är ledsen (apology; means sad, or very formal) → förlåt, tyvärr, jag beklagar, "Ledsen att jag inte svarade" (casual); du är välkommen (reply to thanks) → varsågod, ingen orsak
+
+Native-speaker corrections are also collected in references/calques.tsv; run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context). A clean run does not mean the text is clean.
 
 **English words and Swenglish verbs** (tell → usually better, unless the field uses the English term; see part 1)
 - feedback, input → återkoppling, synpunkter; issue → problem, fråga, ärende; case → fall, ärende
