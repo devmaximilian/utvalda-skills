@@ -26,3 +26,38 @@ warn	\butför(a|de)? (\w+ ){0,2}forskning om\b	ta reda på, undersöka	calque of
 warn	\btill hjälp\?	Hade du nytta av sidan?	calque of "Was this page helpful?"	candidate
 warn	\bmöjliggör(a|s)?\b	"gör att", "så att ... kan"	calque of "enables"	candidate
 warn	\brobust(a)?\b	tillförlitlig, stabil	calque of "robust" for abstract things	candidate
+error	\b(enda )?källa till sanning\b	en samlad källa, "allt finns på ett ställe"	calque of "single source of truth"	candidate
+error	\bgör dig redo för affärer\b	börja sälja	calque of "get ready for business"	candidate
+error	\ben plats att växa på\b	cut	calque of "a place to grow"	candidate
+warn	\bmed ro i sinnet\b	tryggt, utan att oroa dig	calque of "with peace of mind"	candidate
+warn	\bmed självförtroende\b	tryggt, or cut (fine about people)	calque of "with confidence"	candidate
+warn	\bväck(a|er)? (\w+ ){0,3}till liv\b	förverkliga dina idéer	calque of "bring ... to life"	candidate
+warn	\bmed (?!det |detta )(\w+ ){1,3}i åtanke\b	byggt för, anpassat för	calque of "with ... in mind"	candidate
+warn	\btom duk\b	börja från noll	calque of "blank canvas"	candidate
+warn	\bfrån scratch\b	från början, från grunden	calque of "from scratch"	candidate
+warn	\bfrigör(a)? (din |er |sin )?(potential|möjligheter)	say what becomes possible	calque of "unlock your potential"	candidate
+warn	\b(utnyttja|kombinera|använd|med) (\w+ ){0,3}kraften i\b	use the thing directly: "Använd AI för att ..."	calque of "the power of"	candidate
+warn	\btill nästa nivå\b	say what improves	calque of "to the next level"	candidate
+warn	\bdela (din|er|sin) berättelse\b	berätta om	calque of "share your story"	candidate
+warn	\bgör(a)? (du |ni )?anspråk på erbjudande	hämta erbjudandet, använda erbjudandet	calque of "claim the offer"	candidate
+warn	\bredo att konvertera\b	redo att köpa	calque of "ready to convert"	candidate
+warn	\bengagerande\b	say why it holds attention	calque of "engaging"	candidate
+warn	\bdriva tillväxt\b	växa, öka försäljningen	calque of "drive growth"	candidate
+warn	\blevererar? en (\w+ ){0,2}\w*upplevelse\b	say what works well	calque of "deliver an experience"	candidate
+warn	\b(betalnings|kassa|boknings|commerce-)upplevelse	betalning, kassa, bokning	calque of "checkout experience"	candidate
+warn	^Upplev\b	Prova, Testa	calque of "Experience [product]"	candidate
+warn	\b(ligga|hålla dig|håll dig) på topp\b	ha koll, hinna med	calque of "stay on top"	candidate
+warn	\b(håll|hålla) (dig|sig) organisera(d|de)\b	hålla ordning	calque of "stay organized"	candidate
+warn	\bfå(r)? saker gjorda\b	få något gjort	calque of "get things done"	candidate
+warn	\bförbli ansluten\b	ha kontakt, vara uppkopplad	calque of "stay connected"	candidate
+warn	\bvar som helst, när som helst\b	var och när du vill	calque of "anywhere, anytime"	candidate
+warn	\ballt på ett (och samma )?ställe\b	cut, or say what is collected	calque of "all in one place"	candidate
+warn	\bfinns här för dig\b	hör av dig om du behöver hjälp	calque of "here for you"	candidate
+warn	\b(online|global |digital |stark )närvaro\b	finnas på nätet, finnas i flera länder	calque of "presence"	candidate
+warn	\bhjälper (dig|er|oss|företag|till|teamet) att\b	the verb alone: "X skyddar", "med X kan du"	calque of "helps you to"	candidate
+warn	\b(detta|dessa|det) inkluderar\b	hit räknas, till exempel	calque of "this includes"	candidate
+warn	\bföremål för\b	omfattas av, gäller	calque of "is subject to"	candidate
+warn	\bförlita(r)? sig på\b	använda, lita på	calque of "rely on"	candidate
+warn	\boöverträffa(d|t|de)\b	cut, or give a figure	calque of "unmatched"	candidate
+warn	\bdriv(s|et|na|en) av AI\b|\bAI-driv(en|et|na)\b	med AI, som använder AI	calque of "AI-powered"	candidate
+warn	\bför att matcha\b	som passar	calque of "to match"	candidate

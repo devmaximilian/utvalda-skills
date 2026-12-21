@@ -82,3 +82,10 @@ check.py gave 53 warn hits and no error hits, so it missed most of the bad phras
 Claude's picks are in dev/calque-candidates.tsv (27 patterns, not reviewed by the native speaker, not used by check.py). Test them with dev/try-candidates.py.
 Against five published Swedish texts (about 33,000 words) the candidates hit once: "individer".
 Move a candidate to references/calques.tsv once the native speaker has approved it.
+
+## Bad-example corpus: other American companies (2026-12-21)
+Salesforce, Google (Ads and account help), Dropbox, Airbnb, Apple, Wix (Israeli, checked as the same kind of text), Trello (Atlassian, Australian), Stripe, Netflix, Notion. About 11,300 words. Bad examples only, never a source.
+Added 35 candidates, 62 in all, still not reviewed by the native speaker.
+Seven of the first 27 (picked from Microsoft) also turned up here: få mer gjort, uppnå mer, är utformad för att, en mängd olika, oavsett om du är, sömlös, möjliggör.
+Weakest text: Salesforce, Trello, Wix, Stripe, Google Ads. Google's account help and Apple's support page read much better.
+Sites that refused automated fetches (Adobe, Cloudflare, Cisco, PayPal, Box) were left alone.
