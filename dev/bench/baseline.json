@@ -477,7 +477,7 @@
    "verdict": "wrong"
   },
   "kan hjälpa till att lindra": {
-   "level": "error",
+   "level": "warn",
    "verdict": "wrong"
   },
   "klarade det med marginal": {
@@ -613,7 +613,7 @@
    "verdict": "fine"
   },
   "samt för de kläder": {
-   "level": "warn",
+   "level": "none",
    "verdict": "wrong"
   },
   "satt ett mål på under två timmar": {
@@ -748,7 +748,8 @@
    "origin": "native",
    "sha": "3717ffd8fe8a29b6",
    "split": "seen",
-   "warn": 3,
+   "style": 1,
+   "warn": 2,
    "words": 1272
   },
   "arbetsformedlingen": {
@@ -757,6 +758,7 @@
    "origin": "native",
    "sha": "c46f9cb2c8c27cc7",
    "split": "held-out",
+   "style": 0,
    "warn": 0,
    "words": 783
   },
@@ -766,7 +768,8 @@
    "origin": "translated",
    "sha": "5991c64ec7dff5be",
    "split": "seen",
-   "warn": 18,
+   "style": 2,
+   "warn": 16,
    "words": 3857
   },
   "asana-2": {
@@ -775,7 +778,8 @@
    "origin": "translated",
    "sha": "28909c6ca59dc95f",
    "split": "seen",
-   "warn": 26,
+   "style": 3,
+   "warn": 23,
    "words": 3998
   },
   "asana-3": {
@@ -784,7 +788,8 @@
    "origin": "translated",
    "sha": "ebf33cf31156ab6e",
    "split": "held-out",
-   "warn": 13,
+   "style": 1,
+   "warn": 12,
    "words": 1767
   },
   "atlascloud": {
@@ -793,7 +798,8 @@
    "origin": "translated",
    "sha": "d650f0a86d1db104",
    "split": "seen",
-   "warn": 11,
+   "style": 7,
+   "warn": 4,
    "words": 2185
   },
   "biltema": {
@@ -802,7 +808,8 @@
    "origin": "native",
    "sha": "06c58d2d09ac06f0",
    "split": "held-out",
-   "warn": 3,
+   "style": 3,
+   "warn": 0,
    "words": 437
   },
   "bitwarden-1": {
@@ -811,7 +818,8 @@
    "origin": "translated",
    "sha": "f0cc168ef4663039",
    "split": "held-out",
-   "warn": 10,
+   "style": 2,
+   "warn": 8,
    "words": 1709
   },
   "bitwarden-2": {
@@ -820,7 +828,8 @@
    "origin": "translated",
    "sha": "52f88e5f07ecf849",
    "split": "held-out",
-   "warn": 4,
+   "style": 2,
+   "warn": 2,
    "words": 1312
   },
   "borskollen": {
@@ -829,7 +838,8 @@
    "origin": "native",
    "sha": "3bbc988056673241",
    "split": "seen",
-   "warn": 11,
+   "style": 3,
+   "warn": 7,
    "words": 1823
   },
   "bygghemma-1": {
@@ -838,7 +848,8 @@
    "origin": "native",
    "sha": "b7c9b9d0eb993044",
    "split": "held-out",
-   "warn": 4,
+   "style": 3,
+   "warn": 0,
    "words": 984
   },
   "bygghemma-2": {
@@ -847,7 +858,8 @@
    "origin": "native",
    "sha": "dfab82e8e684fb4c",
    "split": "held-out",
-   "warn": 2,
+   "style": 0,
+   "warn": 1,
    "words": 891
   },
   "bygghemma-3": {
@@ -856,7 +868,8 @@
    "origin": "native",
    "sha": "bfeb6be8c0bdce7d",
    "split": "held-out",
-   "warn": 2,
+   "style": 0,
+   "warn": 0,
    "words": 772
   },
   "chanty": {
@@ -865,7 +878,8 @@
    "origin": "translated",
    "sha": "1cbdc34393f27cd3",
    "split": "seen",
-   "warn": 5,
+   "style": 1,
+   "warn": 3,
    "words": 510
   },
   "clickup-10": {
@@ -874,7 +888,8 @@
    "origin": "translated",
    "sha": "45f9a574015bbe1a",
    "split": "seen",
-   "warn": 20,
+   "style": 6,
+   "warn": 12,
    "words": 3798
   },
   "clickup-11": {
@@ -883,7 +898,8 @@
    "origin": "translated",
    "sha": "a59829888dadb6e1",
    "split": "seen",
-   "warn": 17,
+   "style": 4,
+   "warn": 13,
    "words": 3801
   },
   "clickup-12": {
@@ -892,7 +908,8 @@
    "origin": "translated",
    "sha": "88868f10f2055e64",
    "split": "seen",
-   "warn": 18,
+   "style": 1,
+   "warn": 17,
    "words": 4136
   },
   "clickup-13": {
@@ -901,7 +918,8 @@
    "origin": "translated",
    "sha": "c2d145e2d00fa1d2",
    "split": "seen",
-   "warn": 20,
+   "style": 7,
+   "warn": 12,
    "words": 2912
   },
   "clickup-14": {
@@ -910,7 +928,8 @@
    "origin": "translated",
    "sha": "b1045475dfc9be68",
    "split": "seen",
-   "warn": 10,
+   "style": 1,
+   "warn": 9,
    "words": 3708
   },
   "clickup-15": {
@@ -919,7 +938,8 @@
    "origin": "translated",
    "sha": "0b9bf89700955f90",
    "split": "seen",
-   "warn": 10,
+   "style": 3,
+   "warn": 7,
    "words": 4050
   },
   "clickup-16": {
@@ -928,7 +948,8 @@
    "origin": "translated",
    "sha": "3c13255ed21a62f3",
    "split": "seen",
-   "warn": 7,
+   "style": 3,
+   "warn": 3,
    "words": 1755
   },
   "clickup-17": {
@@ -937,7 +958,8 @@
    "origin": "translated",
    "sha": "47e91904e0eee76e",
    "split": "seen",
-   "warn": 17,
+   "style": 4,
+   "warn": 13,
    "words": 2823
   },
   "clickup-2": {
@@ -946,6 +968,7 @@
    "origin": "translated",
    "sha": "44febfe65ee30562",
    "split": "seen",
+   "style": 0,
    "warn": 17,
    "words": 2538
   },
@@ -955,7 +978,8 @@
    "origin": "translated",
    "sha": "632f0e09003ec5f7",
    "split": "seen",
-   "warn": 22,
+   "style": 2,
+   "warn": 20,
    "words": 3239
   },
   "clickup-4": {
@@ -964,7 +988,8 @@
    "origin": "translated",
    "sha": "f7f4a49c9f418ea2",
    "split": "seen",
-   "warn": 15,
+   "style": 3,
+   "warn": 11,
    "words": 3007
   },
   "clickup-5": {
@@ -973,7 +998,8 @@
    "origin": "translated",
    "sha": "21556871df9dcccc",
    "split": "seen",
-   "warn": 47,
+   "style": 9,
+   "warn": 36,
    "words": 3419
   },
   "clickup-6": {
@@ -982,7 +1008,8 @@
    "origin": "translated",
    "sha": "9ecff1a124f5e923",
    "split": "seen",
-   "warn": 15,
+   "style": 2,
+   "warn": 13,
    "words": 3202
   },
   "clickup-7": {
@@ -991,7 +1018,8 @@
    "origin": "translated",
    "sha": "0c58e1c5195e1cba",
    "split": "seen",
-   "warn": 23,
+   "style": 2,
+   "warn": 21,
    "words": 3756
   },
   "clickup-8": {
@@ -1000,7 +1028,8 @@
    "origin": "translated",
    "sha": "5dde0fa8a722cd69",
    "split": "seen",
-   "warn": 13,
+   "style": 1,
+   "warn": 12,
    "words": 2758
   },
   "clickup-9": {
@@ -1009,7 +1038,8 @@
    "origin": "translated",
    "sha": "e75a361c14abf24a",
    "split": "seen",
-   "warn": 27,
+   "style": 3,
+   "warn": 22,
    "words": 3832
   },
   "clickup-cv": {
@@ -1018,7 +1048,8 @@
    "origin": "translated",
    "sha": "5a5a004d7685ec5a",
    "split": "held-out",
-   "warn": 12,
+   "style": 2,
+   "warn": 10,
    "words": 3340
   },
   "divessi-1": {
@@ -1027,7 +1058,8 @@
    "origin": "translated",
    "sha": "27f213afc52d1a2a",
    "split": "seen",
-   "warn": 8,
+   "style": 2,
+   "warn": 6,
    "words": 1246
   },
   "divessi-2": {
@@ -1036,6 +1068,7 @@
    "origin": "translated",
    "sha": "f15c8a30ae36c203",
    "split": "seen",
+   "style": 0,
    "warn": 12,
    "words": 1499
   },
@@ -1045,7 +1078,8 @@
    "origin": "translated",
    "sha": "43e62feaa57e4a85",
    "split": "seen",
-   "warn": 21,
+   "style": 10,
+   "warn": 11,
    "words": 2037
   },
   "divessi-4": {
@@ -1054,6 +1088,7 @@
    "origin": "translated",
    "sha": "3ef6a05055f196ea",
    "split": "seen",
+   "style": 0,
    "warn": 3,
    "words": 1604
   },
@@ -1063,7 +1098,8 @@
    "origin": "translated",
    "sha": "6ae2eadf54438361",
    "split": "seen",
-   "warn": 8,
+   "style": 3,
+   "warn": 3,
    "words": 1865
   },
   "divessi-6": {
@@ -1072,7 +1108,8 @@
    "origin": "translated",
    "sha": "48bb2bd454b5375b",
    "split": "seen",
-   "warn": 6,
+   "style": 4,
+   "warn": 2,
    "words": 1633
   },
   "divessi-7": {
@@ -1081,7 +1118,8 @@
    "origin": "translated",
    "sha": "de6cd5f1c21820e3",
    "split": "seen",
-   "warn": 24,
+   "style": 11,
+   "warn": 13,
    "words": 2022
   },
   "eures": {
@@ -1090,7 +1128,8 @@
    "origin": "translated",
    "sha": "d724264dc715680b",
    "split": "held-out",
-   "warn": 2,
+   "style": 1,
+   "warn": 1,
    "words": 538
   },
   "hastnet": {
@@ -1099,7 +1138,8 @@
    "origin": "native",
    "sha": "4dc9eed591b32780",
    "split": "held-out",
-   "warn": 2,
+   "style": 1,
+   "warn": 1,
    "words": 745
   },
   "informatecdigital": {
@@ -1108,7 +1148,8 @@
    "origin": "translated",
    "sha": "fcf7e219a3d35420",
    "split": "held-out",
-   "warn": 17,
+   "style": 8,
+   "warn": 9,
    "words": 2168
   },
   "jobseeker": {
@@ -1117,7 +1158,8 @@
    "origin": "translated",
    "sha": "cdbcea955d727177",
    "split": "held-out",
-   "warn": 5,
+   "style": 2,
+   "warn": 3,
    "words": 3639
   },
   "loudavymkrokem": {
@@ -1126,7 +1168,8 @@
    "origin": "translated",
    "sha": "a0bed56d373a5cf7",
    "split": "seen",
-   "warn": 10,
+   "style": 4,
+   "warn": 5,
    "words": 2460
   },
   "plantagen": {
@@ -1135,7 +1178,8 @@
    "origin": "native",
    "sha": "d36f200903eb1d2b",
    "split": "held-out",
-   "warn": 3,
+   "style": 1,
+   "warn": 2,
    "words": 2185
   },
   "proton-1": {
@@ -1144,7 +1188,8 @@
    "origin": "translated",
    "sha": "3165cf1061134b9a",
    "split": "held-out",
-   "warn": 8,
+   "style": 1,
+   "warn": 7,
    "words": 2760
   },
   "proton-2": {
@@ -1153,7 +1198,8 @@
    "origin": "translated",
    "sha": "9fea9dfbee70812f",
    "split": "held-out",
-   "warn": 5,
+   "style": 0,
+   "warn": 4,
    "words": 1407
   },
   "salesforce": {
@@ -1162,16 +1208,18 @@
    "origin": "translated",
    "sha": "7bbfa4c65d246a74",
    "split": "seen",
-   "warn": 26,
+   "style": 11,
+   "warn": 14,
    "words": 4781
   },
   "sats-1": {
    "density": 0,
-   "error": 1,
+   "error": 0,
    "origin": "native",
    "sha": "2debb07341658fc0",
    "split": "held-out",
-   "warn": 5,
+   "style": 2,
+   "warn": 3,
    "words": 713
   },
   "sats-2": {
@@ -1180,6 +1228,7 @@
    "origin": "native",
    "sha": "52ed6a5f8b48d865",
    "split": "held-out",
+   "style": 0,
    "warn": 0,
    "words": 509
   },
@@ -1189,6 +1238,7 @@
    "origin": "native",
    "sha": "5788d284b48c7c72",
    "split": "seen",
+   "style": 0,
    "warn": 2,
    "words": 761
   },
@@ -1198,6 +1248,7 @@
    "origin": "translated",
    "sha": "1d304e8674a0e118",
    "split": "seen",
+   "style": 0,
    "warn": 2,
    "words": 834
   },
@@ -1207,7 +1258,8 @@
    "origin": "native",
    "sha": "4c15000f484f462d",
    "split": "seen",
-   "warn": 10,
+   "style": 1,
+   "warn": 8,
    "words": 2476
   },
   "svt": {
@@ -1216,6 +1268,7 @@
    "origin": "native",
    "sha": "e6e1c04788ef8a69",
    "split": "held-out",
+   "style": 0,
    "warn": 0,
    "words": 443
   },
@@ -1225,7 +1278,8 @@
    "origin": "translated",
    "sha": "5eb2e3e8ef7f7a93",
    "split": "seen",
-   "warn": 35,
+   "style": 8,
+   "warn": 27,
    "words": 5427
   },
   "tv4": {
@@ -1234,7 +1288,8 @@
    "origin": "native",
    "sha": "6415b77a20169d5c",
    "split": "held-out",
-   "warn": 1,
+   "style": 0,
+   "warn": 0,
    "words": 556
   },
   "wikipedia-bronsaldern": {
@@ -1243,7 +1298,8 @@
    "origin": "native",
    "sha": "2bf9c1e6c00939b6",
    "split": "seen",
-   "warn": 4,
+   "style": 3,
+   "warn": 1,
    "words": 1724
   },
   "wikipedia-fotboll": {
@@ -1252,7 +1308,8 @@
    "origin": "native",
    "sha": "5dc4d77176df6e8a",
    "split": "seen",
-   "warn": 13,
+   "style": 3,
+   "warn": 3,
    "words": 4177
   },
   "wikipedia-goteborg": {
@@ -1261,7 +1318,8 @@
    "origin": "native",
    "sha": "c9d67155bdd9dcd6",
    "split": "seen",
-   "warn": 67,
+   "style": 43,
+   "warn": 9,
    "words": 12237
   },
   "wikipedia-kaffe": {
@@ -1270,7 +1328,8 @@
    "origin": "native",
    "sha": "4986f3ed27c582fd",
    "split": "seen",
-   "warn": 15,
+   "style": 10,
+   "warn": 4,
    "words": 3305
   },
   "wikipedia-karl_xii": {
@@ -1279,7 +1338,8 @@
    "origin": "native",
    "sha": "800db0ca7d00b85f",
    "split": "seen",
-   "warn": 31,
+   "style": 16,
+   "warn": 6,
    "words": 14620
   },
   "wikipedia-selma_lagerlof": {
@@ -1288,7 +1348,8 @@
    "origin": "native",
    "sha": "db2d5bfbd0446bce",
    "split": "seen",
-   "warn": 12,
+   "style": 10,
+   "warn": 0,
    "words": 3358
   },
   "wikipedia-somn": {
@@ -1297,7 +1358,8 @@
    "origin": "native",
    "sha": "009f98bc92357a27",
    "split": "seen",
-   "warn": 15,
+   "style": 8,
+   "warn": 6,
    "words": 1769
   },
   "wikipedia-stockholm": {
@@ -1306,7 +1368,8 @@
    "origin": "native",
    "sha": "45f0c7ea07cc44af",
    "split": "seen",
-   "warn": 26,
+   "style": 13,
+   "warn": 3,
    "words": 6517
   },
   "wikipedia-varg": {
@@ -1315,7 +1378,8 @@
    "origin": "native",
    "sha": "120f90660e81bd61",
    "split": "seen",
-   "warn": 43,
+   "style": 27,
+   "warn": 5,
    "words": 5823
   },
   "wikipedia-vasaloppet": {
@@ -1324,7 +1388,8 @@
    "origin": "native",
    "sha": "a5373f699711182e",
    "split": "seen",
-   "warn": 17,
+   "style": 12,
+   "warn": 3,
    "words": 2924
   },
   "wpbeginner-1": {
@@ -1333,7 +1398,8 @@
    "origin": "translated",
    "sha": "c3a8df4a727e4f5f",
    "split": "seen",
-   "warn": 69,
+   "style": 21,
+   "warn": 45,
    "words": 8957
   },
   "wpbeginner-2": {
@@ -1342,7 +1408,8 @@
    "origin": "translated",
    "sha": "fa914cfec497afa1",
    "split": "seen",
-   "warn": 26,
+   "style": 6,
+   "warn": 19,
    "words": 6179
   },
   "wpbeginner-3": {
@@ -1351,7 +1418,8 @@
    "origin": "translated",
    "sha": "6fc2b99c11d4e223",
    "split": "held-out",
-   "warn": 30,
+   "style": 13,
+   "warn": 17,
    "words": 3288
   },
   "writingtips": {
@@ -1360,13 +1428,15 @@
    "origin": "translated",
    "sha": "5bb7e15186e4dd7c",
    "split": "seen",
-   "warn": 14,
+   "style": 7,
+   "warn": 7,
    "words": 1309
   }
  },
- "ms_per_1000_words": 21.24,
+ "ms_per_1000_words": 21.26,
  "rules": {
-  "error": 40,
-  "warn": 165
+  "error": 39,
+  "style": 1,
+  "warn": 164
  }
 }

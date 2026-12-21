@@ -122,3 +122,10 @@ dev/bench measures the checker against the verdicts from the rounds and 69 artic
 First result: 103 of 108 wrong phrases caught, no errors and 4 warnings on 77 fine ones. Held-out texts: 4.83 hits per 1,000 words in translated, 2.55 in native, separation 0.76.
 In the seen split, ", och" gives 150 of the hits in native text and "samt" 60. Without those two rules seen separation goes from 0.69 to 0.90.
 Left out of the cases: "serverad med krämigt potatismos" (judged wrong in round 11, but potatismos is a neuter noun, so "krämigt" is correct).
+
+## Noisy rules (2026-12-22)
+Approved by the native speaker after the first benchmark:
+- ", och" went from warn to a new level, `style`: still shown, kept out of the benchmark's hit rate.
+- "samt" moved to density.tsv (at least 3 uses and more than 2 per 1,000 words; the highest clean text has 1.9). A single "samt" is no longer flagged, so "samt för de kläder" from round 11 is now missed.
+- "hjälpa till att lindra/minska/förbättra/förebygga" went from error to warn: it occurs in a native text (SATS).
+Hit rates from before and after this change are not comparable. Held-out separation went from 0.76 to 0.91.

@@ -5,7 +5,8 @@ Usage: check.py FILE...   (or text on stdin)
 Prints: file:line:col  severity  match  ->  fix
 Then phrases that are fine once but repeated too often (density.tsv):
 at least min_count uses and more per 1,000 words than max_per_1000.
-Exit 1 if any error-level hit; density never changes the exit code.
+Severity is error (always wrong), warn (check in context) or style (minor, common in native text too).
+Exit 1 if any error-level hit; nothing else changes the exit code.
 """
 import csv, re, sys
 from collections import namedtuple

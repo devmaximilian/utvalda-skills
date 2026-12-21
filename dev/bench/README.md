@@ -14,6 +14,7 @@ Run it after every change to `calques.tsv`, `density.tsv` or `check.py`. Commit 
 - **Cases** guard against regressions. The rules were written from these phrases, so a high share caught says nothing about new text.
 - **held-out** is the fair measure: those articles were not used to write rules. Don't read them for new patterns. If one has been used, change its split to `seen` and add a new one.
 - **Origin is not a verdict.** A translated text can be good and a native one can have mistakes, so separation 1.00 is not the goal.
+- **hits/1000** counts errors and warnings. `style` hits have their own column and don't affect separation or regressions in articles.
 - 21 held-out texts is a small set. One text moves separation by several hundredths.
 
 ## What counts as a regression

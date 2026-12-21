@@ -36,7 +36,7 @@ warn	\bkommer i (\w+ )?(färger|storlekar|modeller|varianter)	Finns i tre färge
 warn	\b(dator|skärm|tv) upp till [0-9]+ tum	på upp till 15 tum	missing "på" before a measure	native
 error	låt mig veta	hör av dig, berätta	calque of "let me know"	native
 warn	det låter som att	det låter som om	"som att" after "låter"	native
-error	hjälpa till att (lindra|minska|förbättra|förebygga)	verb alone: "kan lindra symtomen"	calque of "help to"	native
+warn	hjälpa till att (lindra|minska|förbättra|förebygga)	verb alone: "kan lindra symtomen"	calque of "help to"	native
 warn	\bsymptom	symtom	medical Swedish spelling	native
 error	på den (lilla|stora|dyra|billiga) sidan	ganska litet, lite för dyrt	calque of "on the small side"	native
 error	gick utöver det vanliga	gjorde allt för att	calque of "went above and beyond"	native
@@ -63,7 +63,7 @@ warn	den bästa tiden att	imperative with time: "Plantera tulpanlökar på höst
 error	\bi (Gotland|Öland|Orust|Tjörn|Visingsö)\b	på Gotland	islands take "på"	native
 warn	under perioden\b	på den tiden	calque of "the period"	native
 warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
-warn	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
+style	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
 warn	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
 error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
 warn	\bunder det senaste (året|halvåret|kvartalet)	Det senaste året	calque of "over the past year"	native
@@ -86,7 +86,6 @@ error	alla tips uppskattas	Tacksam för tips!	calque of "all tips appreciated"	n
 error	gått igenom något (liknande|sådant)	varit med om något liknande	calque of "gone through"	native
 warn	\b(son|dotter|barn) på [0-9]+ år	Vår fyraåring	calque of "son of 4 years"; use a compound	native
 warn	försenat i (nästan |ungefär )?\w+ (timmar|minuter)	"var nästan fem timmar försenat"	calque of "delayed for"	native
-warn	\bsamt\b	och	office word	native
 warn	utan att (vi|jag) fick någon	"och vi fick ingen information"	calque of "without any"	native
 warn	för extra (krisp|krispighet|smak|crunch)	"Med friterad lök på toppen"	calque of "for extra crunch"	native
 warn	på begäran	"Finns även glutenfri"	calque of "on request"	native

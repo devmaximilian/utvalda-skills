@@ -9,3 +9,4 @@ gör det möjligt/enkelt	\b(gör|göra) det (\w+ )?(möjligt|enkelt|enklare|lät
 genom att	\bgenom att\b	3	2	start with what the reader does; split the sentence
 för att	\bför att\b	8	9	plain infinitive or a new sentence
 effektiv	\beffektiv\w*	3	2	say what gets faster, cheaper or simpler
+samt	\bsamt\b	3	2	"och"

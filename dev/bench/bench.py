@@ -24,7 +24,7 @@ import check
 
 CACHE = Path(os.environ.get("CALQUE_BENCH_DIR", Path.home() / ".cache/calque-bench"))
 BASELINE, HISTORY = HERE / "baseline.json", HERE / "history.tsv"
-RANK = {"none": 0, "warn": 1, "error": 2}
+RANK = {"none": 0, "style": 1, "warn": 2, "error": 3}   # style hits are counted but kept out of the hit rate
 TOLERANCE = 0.10   # how much a rate may move the wrong way before it counts as a regression
 COMMON = set("och att det som är en på för av med den till inte".split())
 SLOWER = 1.5       # only reported: speed depends on the machine
@@ -96,8 +96,9 @@ def measure():
             "sha": hashlib.sha256(text.encode()).hexdigest()[:16],
             "error": sum(h.rule.severity == "error" for h in found),
             "warn": sum(h.rule.severity == "warn" for h in found),
+            "style": sum(h.rule.severity == "style" for h in found),
             "density": len(dense)}
-    result = {"rules": {s: sum(r.severity == s for r in rules) for s in ("error", "warn")},
+    result = {"rules": {s: sum(r.severity == s for r in rules) for s in ("error", "warn", "style")},
               "ms_per_1000_words": round(1e6 * spent / words, 2) if words else None,
               "cases": cases, "files": files}
     return result, rules, hits
@@ -117,6 +118,7 @@ def group(files, split, origin):
         return None
     return {"files": len(g), "words": words, "errors": sum(f["error"] for f in g),
             "rate": 1000 * sum(f["error"] + f["warn"] for f in g) / words,
+            "style": 1000 * sum(f.get("style", 0) for f in g) / words,
             "dense": sum(f["density"] > 0 for f in g)}
 
 def separation(files, split):
@@ -129,18 +131,18 @@ def separation(files, split):
 
 def report(res):
     c = case_stats(res["cases"])
-    print(f"Rules: {res['rules']['error']} error, {res['rules']['warn']} warn")
+    print(f"Rules: {res['rules']['error']} error, {res['rules']['warn']} warn, {res['rules']['style']} style")
     print(f"Cases: {c['caught']}/{c['wrong']} wrong phrases caught; "
           f"{c['fine_error']} errors and {c['fine_warn']} warnings on {c['fine']} fine ones")
     if not res["files"]:
         print(f"Corpus: nothing in {CACHE}, run: bench.py fetch")
         return
-    print(f"\n{'split':9} {'origin':11} {'files':>5} {'words':>7} {'errors':>6} {'hits/1000':>9} {'density':>8}")
+    print(f"\n{'split':9} {'origin':11} {'files':>5} {'words':>7} {'errors':>6} {'hits/1000':>9} {'style/1000':>10} {'density':>8}")
     for split in ("seen", "held-out"):
         for origin in ("translated", "native"):
             g = group(res["files"], split, origin)
             if g:
-                print(f"{split:9} {origin:11} {g['files']:5} {g['words']:7} {g['errors']:6} {g['rate']:9.2f} {g['dense']:4}/{g['files']}")
+                print(f"{split:9} {origin:11} {g['files']:5} {g['words']:7} {g['errors']:6} {g['rate']:9.2f} {g['style']:10.2f} {g['dense']:4}/{g['files']}")
         s = separation(res["files"], split)
         if s is not None:
             print(f"{split:9} separation {s:.2f}  (1 = every translated text scores above every native one, 0.5 = chance)")
@@ -154,7 +156,7 @@ def compare(new, old):
             continue
         a, b = o["level"], c["level"]
         if c["verdict"] == "wrong" and RANK[b] < RANK[a]:
-            (bad if b == "none" else notes).append(f"wrong phrase went from {a} to {b}: {text}")
+            (bad if RANK[b] < RANK["warn"] else notes).append(f"wrong phrase went from {a} to {b}: {text}")
         elif c["verdict"] == "wrong" and a == "none" != b:
             notes.append(f"now caught: {text}")
         elif c["verdict"] == "fine" and RANK[b] > RANK[a]:
