@@ -55,3 +55,34 @@ warn	\bfaktiskt\b	cut	filler from English "actually"	native
 error	tränar? mot (nästa|ett|sitt) (lopp|mål|tävling)	träna inför nästa lopp	wrong preposition	native
 warn	saldot på ditt konto	Ditt saldo är nu, Nytt saldo:	wordy	native
 warn	den här transaktionen	betalningen	stiff; name the thing	native
+warn	\bskapa(t|de|r)? (en|ett) ticket	skapa ett ärende	English word (keep if the team says ticket)	native
+warn	\blagt till (loggarna|filerna|skärmdumparna)	bifogat loggar	calque of "added" + unneeded definite	native
+error	(en )?bra passform	passa bra i	calque of "a good fit"	native
+error	jag skriver för att (ansöka|söka|fråga|informera)	"Jag söker tjänsten som ..."	calque of "I'm writing to apply"	native
+warn	i min nuvarande roll	"I dag ansvarar jag för"	calque of "in my current role"	native
+warn	den bästa tiden att	imperative with time: "Plantera tulpanlökar på hösten"	calque of "the best time to"	native
+error	\bi (Gotland|Öland|Orust|Tjörn|Ven|Visingsö)\b	på Gotland	islands take "på"	native
+warn	under perioden\b	på den tiden	calque of "the period"	native
+warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
+warn	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
+error	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
+error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
+warn	\bunder det senaste (året|halvåret|kvartalet)	Det senaste året	calque of "over the past year"	native
+warn	\barbetar aktivt för att	verb alone: "Vi minskar ..."	filler	native
+warn	\bvänligen\b	plain imperative, "... gärna"	stiff "please"	native
+warn	en tid hos (tandläkaren|läkaren|frisören)	en tandläkartid	wordy; use a compound	native
+error	(människor|människorna|personer|personerna|folk) (jag|vi|du) vet\b	människor jag känner	"veta" is for facts, "känna" for people	native
+error	höja (våra|era) glas	Skål för brudparet!	calque of "raise our glasses"	native
+warn	\b[0-9a-zåäö]+ år gamla?\b	cut "år gamla": "sedan vi var sju"	wordy	native
+warn	\bverkligen\b	cut	filler from English "really"	native
+error	rekommenderar (också |även )?att (byta|köpa|använda|göra|testa)	att du byter	missing subject; calque of "recommend replacing"	native
+error	gå(r)? vidare med (jobbet|arbetet|reparationen|beställningen)	Ska vi göra jobbet?	calque of "go ahead with"	native
+warn	\blandar på\b	Det kostar totalt	colloquial	native
+error	\brakt igenom\b	hela vägen, genomgående	calque of "throughout"	native
+error	stannat kvar hos mig	"slutet har jag tänkt på i flera dagar"	calque of "stayed with me"	native
+error	kommer att bli (kontaktad|kontaktade|uppringd|informerad)	Vi kontaktar dig	passive + "kommer att"; make the actor the subject	native
+warn	\bmestadels\b	mest	stiff	native
+warn	temperaturen ligger (runt|på|kring)	Det blir runt 12 grader	nominal; "det blir"	native
+error	alla tips uppskattas	Tacksam för tips!	calque of "all tips appreciated"	native
+error	gått igenom något (liknande|sådant)	varit med om något liknande	calque of "gone through"	native
+warn	\b(son|dotter|barn) på [0-9]+ år	Vår fyraåring	calque of "son of 4 years"; use a compound	native

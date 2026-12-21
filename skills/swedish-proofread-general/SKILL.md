@@ -87,7 +87,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - över tid → med tiden, genom åren; i slutändan → till slut; i slutet av dagen → när allt kommer omkring
 - baserat på → utifrån, enligt; ha en påverkan på → påverka; göra ett beslut → fatta beslut
 - adressera ett problem → ta itu med; det gör sense → det är rimligt, det stämmer
-- fixat ett problem där → rättat ett fel som; vi strävar efter → vi vill, vi försöker; arbeta nära → arbeta tätt med
+- fixat ett problem där → rättat ett fel som; vi strävar efter → vi vill, vi försöker
 - i vila, under överföring (at rest, in transit) → när de lagras, när de skickas
 - nå ut till → kontakta, höra av sig till; låt mig veta → säg till, hör av dig
 - ta till nästa nivå → say what improves; designad för → gjord för, byggd för
@@ -127,7 +127,7 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 - "18 november 2026" in text, "2026-11-18" alone, never "November 18, 2026". No ordinal in a date: "20 december" or "den 20 december", not "20:e december". 24-hour clock: "kl. 15.00", not "3 PM"; "kl. 9.45".
 - Ranges with an en dash, no spaces: "2019–2024". A spaced en dash (tankstreck) for an aside or explanation is correct: "Prova gratis i 30 dagar – inget kort." No em dash. Minus is "−".
 - Quotation marks ”like this”.
-- No comma after a short opening adverbial or before an "att"-clause. A comma before "men", "för", "så" (meaning therefore) and "annars" when they join two main clauses, also in chat and notes: "Han är sjuk i dag, så vi löser det själva." A "vilket"-clause about the whole sentence takes a comma. A comma after a name used to address someone: "Kalle och Sara, kan ni ...".
+- No comma after a short opening adverbial or before an "att"-clause. A comma before "men", "för", "så" (meaning therefore) and "annars" when they join two main clauses, also in chat and notes: "Han är sjuk i dag, så vi löser det själva." No comma before "och", not even between two main clauses or before the last list item: join with a bare "och" or end the sentence and start a new one. A "vilket"-clause about the whole sentence takes a comma. A comma after a name used to address someone: "Kalle och Sara, kan ni ...".
 - "var" position, "vart" direction; "före" + noun, "innan" + clause.
 - Prefer two words in "i dag", "i morgon", "i går", "i stället", "i gång", and keep one form throughout. Chat written by a person may keep "idag".
 - A multi-word expression as the first part of a compound takes a hyphen only before the last part: "hub and spoke-topologi", "change request-process".

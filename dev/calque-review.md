@@ -34,3 +34,17 @@ New rule (native): "Utredning pågår", not "Utredningen pågår". Definite form
 Wrong: kommer Storgatan att vara avstängd; Gång- och cykeltrafiken leds om; Bussarna på linje 4 och 7 (→ "Buss 4 och 7 får tillfällig hållplats", no "en"); hur sömnen påverkar minnet; I det här avsnittet pratar vi med; vad man faktiskt kan göra åt det; träna mot nästa lopp; Saldot på ditt konto är nu; den här transaktionen.
 Judged fine: de störningar som arbetet medför; Ett avsnitt du inte vill missa!; korsade mållinjen; satt ett mål på under två timmar; klarade det med marginal; kontakta oss omedelbart; har genomförts.
 Pattern so far: native speaker accepts most idioms/clichés, rejects calqued prepositions, "kommer att" for plans, unneeded definites and filler.
+
+## Round 8: Slack bug message, cover letter, gardening, museum label
+Wrong: skapat en ticket; lagt till loggarna; en bra passform för ert team; Jag skriver för att ansöka om; I min nuvarande roll är jag ansvarig för; Den bästa tiden att plantera ... är under hösten; tillverkades i Gotland; vanliga under perioden; hittades år 1923 av en bonde; Dekorationen består av djurmotiv.
+Judged fine: ta en titt; sedan releasen i morse; arbetar nära utvecklarna (removed "arbeta nära → arbeta tätt med" from SKILL.md); kommer du att belönas med; jorden har bra dränering; Plantera lökarna.
+
+## Round 9: sustainability page, dentist reminder, wedding speech, car repair shop
+Wrong: klimatneutrala till 2030; en central del av allt vi gör; Under det senaste året; Vi arbetar aktivt för att; Vänligen kom; en tid hos tandläkaren; människorna jag vet; Låt oss höja våra glas; sedan vi var sju år gamla; du är verkligen en av; Vi rekommenderar också att byta; går vidare med jobbet; Totalkostnaden landar på.
+Judged fine: innan din bokade tid (conflicts with SKILL.md "före + noun"; left as is, open); debiteras du för besöket; små steg kan göra stor skillnad.
+New rule (native): no ", och": bare "och" or full stop. Added to SKILL.md part 4.
+Inconsistent: "vänligen meddela oss" fine in round 5, "Vänligen kom" wrong here. Kept as warn.
+
+## Round 10: book review, insurance letter, weather forecast, parenting forum (written avoiding logged errors)
+Wrong: känns äkta rakt igenom; har stannat kvar hos mig; Du kommer att bli kontaktad; mestadels molnigt; Temperaturen ligger runt 12 grader; Alla tips uppskattas!; Har någon gått igenom något liknande?; Vår son på 4 år.
+Judged fine: har ett öga för detaljer; En bok som jag gärna rekommenderar; hanteras nu av en av våra handläggare; Vi har mottagit; kvitton på de skadade föremålen; regnskurar under eftermiddagen; årets hittills varmaste dag; på morgonen.
