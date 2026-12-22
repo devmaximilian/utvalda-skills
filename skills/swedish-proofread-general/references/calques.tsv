@@ -235,3 +235,36 @@ warn	\binkluderar:\s*$	är, till exempel	calque of "include:" before a list	clau
 warn	\bkrypter\w+ (\w+ ){0,3}i vila\b|\bdata i vila\b	lagrade data, när de lagras	calque of "encrypted at rest"	claude
 warn	\bmöjliggör för \w+ att\b	låter, gör att X kan	calque of "enables X to"	claude
 error	\bhandtag (på|i) (dina )?sociala medier	användarnamn	calque of "social media handles"	claude
+error	\bbollen (är |ligger )?i (din|er|vår|min|deras|hans|hennes) domstol\b	bollen ligger hos dig	calque of "the ball is in your court"	liu
+error	\bgör (ingen|inte någon) mening\b	är inte begripligt, är inte vettigt	calque of "makes no sense"	claude
+error	\bta(r|git)? (stor |full )?fördel av\b	dra nytta av, utnyttja	calque of "take advantage of"	claude
+warn	\bkommer (till|med) ett pris\b	har sitt pris, kostar	calque of "comes at a price"	liu
+warn	\blåt oss (börja|titta|se|gå|prata|utforska|dyka)\b	nu ska vi, vi börjar med, or leave out	calque of "let's"; none in 1 million words of Swedish agency text	liu+opus
+warn	\bkapab(el|elt|la) (till )?att\b	kan, klarar att	calque of "capable of"	opus
+warn	\bslut(a|ar|ade|at) upp (som|med|i|på)\b	hamnar till slut, blir till slut	calque of "end up"	opus
+warn	\bi frånvaro av\b	utan, om det inte finns	calque of "in the absence of"	eu
+warn	\bsom svar på\b	med anledning av, efter	calque of "in response to"; fine for a literal answer	opus
+warn	\bpå området för\b	inom, i fråga om	calque of "in the area of"	eu+opus
+warn	\bnivå(n|er|erna) av\b	nivån på, halten av, mängden	calque of "level of"	opus
+warn	\b(föreslå|föreslår|föreslog|föreslagit) att (godkänna|ta|ändra|införa|använda|minska|öka|inrätta|bevilja|anta|göra|ge|lägga|stryka)\b	föreslog att X skulle godkännas, föreslog att vi skulle	calque of "propose to" + infinitive	eu
+warn	\bdet (bör|ska|skall|måste) (noteras|påpekas|understrykas) att\b	observera att, or leave out	calque of "it should be noted that"	eu+opus
+warn	\btillhandahåll(en|et|na) av\b	från	calque of "provided by"	eu
+style	\bdet faktum att\b	att, eftersom	"the fact that"; much more common in translated text	eu+opus
+style	\b(erlägg(a|er|s))\b	betala	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(inkom(ma|mer|mit) med)\b	lämna in, skicka in	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(erfordra(s|r|des)?|erforderlig(a|t)?)\b	behövs, krävs, nödvändig	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(föreligg(a|er))\b	finnas	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(föranled(a|er|s|de|tt))\b	leda till, orsaka	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bjämlikt (\d|§|lag|förordning|artikel|kap)	enligt	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(tillställ(a|er|s|ts))\b	skicka till	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(hemställ(a|er|t|an))\b	begära, begäran	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(åtnjut(a|er|it))\b	få, ha	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(utrön(a|er|t))\b	ta reda på	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(anmoda(r|s|t|d|de|n)?)\b	uppmana	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bdärvid\b	då	officialese, on the Swedish government's list of words to replace	regeringen
+style	\beljest\b	annars	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(efterkomma|hörsamma)(r|s|t|de)?\b	följa	officialese, on the Swedish government's list of words to replace	regeringen
+style	\butan hinder av\b	trots	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(tillskapa(r|s|t|ts|de)?)\b	skapa	officialese, on the Swedish government's list of words to replace	regeringen
+style	\butom riket\b	utomlands	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bsåvitt avser\b	när det gäller	officialese, on the Swedish government's list of words to replace	regeringen

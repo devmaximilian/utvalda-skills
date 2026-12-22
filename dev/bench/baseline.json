@@ -857,7 +857,7 @@
    "sha": "3bbc988056673241",
    "split": "seen",
    "style": 4,
-   "warn": 7,
+   "warn": 8,
    "words": 1823
   },
   "bygghemma-1": {
@@ -917,7 +917,7 @@
    "sha": "a59829888dadb6e1",
    "split": "seen",
    "style": 4,
-   "warn": 13,
+   "warn": 15,
    "words": 3801
   },
   "clickup-12": {
@@ -927,7 +927,7 @@
    "sha": "88868f10f2055e64",
    "split": "seen",
    "style": 2,
-   "warn": 17,
+   "warn": 20,
    "words": 4136
   },
   "clickup-13": {
@@ -937,7 +937,7 @@
    "sha": "c2d145e2d00fa1d2",
    "split": "seen",
    "style": 7,
-   "warn": 12,
+   "warn": 13,
    "words": 2912
   },
   "clickup-14": {
@@ -947,7 +947,7 @@
    "sha": "b1045475dfc9be68",
    "split": "seen",
    "style": 1,
-   "warn": 9,
+   "warn": 10,
    "words": 3708
   },
   "clickup-15": {
@@ -957,7 +957,7 @@
    "sha": "0b9bf89700955f90",
    "split": "seen",
    "style": 3,
-   "warn": 7,
+   "warn": 9,
    "words": 4050
   },
   "clickup-16": {
@@ -977,7 +977,7 @@
    "sha": "47e91904e0eee76e",
    "split": "seen",
    "style": 6,
-   "warn": 14,
+   "warn": 15,
    "words": 2823
   },
   "clickup-2": {
@@ -1027,7 +1027,7 @@
    "sha": "9ecff1a124f5e923",
    "split": "seen",
    "style": 2,
-   "warn": 13,
+   "warn": 14,
    "words": 3202
   },
   "clickup-7": {
@@ -1037,7 +1037,7 @@
    "sha": "0c58e1c5195e1cba",
    "split": "seen",
    "style": 3,
-   "warn": 22,
+   "warn": 24,
    "words": 3756
   },
   "clickup-8": {
@@ -1057,7 +1057,7 @@
    "sha": "e75a361c14abf24a",
    "split": "seen",
    "style": 4,
-   "warn": 23,
+   "warn": 26,
    "words": 3832
   },
   "clickup-cv": {
@@ -1067,7 +1067,7 @@
    "sha": "5a5a004d7685ec5a",
    "split": "held-out",
    "style": 2,
-   "warn": 10,
+   "warn": 11,
    "words": 3340
   },
   "divessi-1": {
@@ -1167,7 +1167,7 @@
    "sha": "0c31114aa7c3cb42",
    "split": "seen",
    "style": 6,
-   "warn": 5,
+   "warn": 6,
    "words": 4514
   },
   "encryptionconsulting-2": {
@@ -1237,7 +1237,7 @@
    "sha": "cdbcea955d727177",
    "split": "held-out",
    "style": 3,
-   "warn": 5,
+   "warn": 7,
    "words": 3639
   },
   "loudavymkrokem": {
@@ -1257,7 +1257,7 @@
    "sha": "812d406d47fe3c43",
    "split": "seen",
    "style": 2,
-   "warn": 3,
+   "warn": 4,
    "words": 1052
   },
   "pandasecurity-2": {
@@ -1417,7 +1417,7 @@
    "sha": "5eb2e3e8ef7f7a93",
    "split": "seen",
    "style": 12,
-   "warn": 27,
+   "warn": 29,
    "words": 5427
   },
   "tv4": {
@@ -1456,7 +1456,7 @@
    "origin": "native",
    "sha": "c9d67155bdd9dcd6",
    "split": "seen",
-   "style": 51,
+   "style": 52,
    "warn": 9,
    "words": 12237
   },
@@ -1476,7 +1476,7 @@
    "origin": "native",
    "sha": "800db0ca7d00b85f",
    "split": "seen",
-   "style": 22,
+   "style": 23,
    "warn": 6,
    "words": 14620
   },
@@ -1496,7 +1496,7 @@
    "origin": "native",
    "sha": "009f98bc92357a27",
    "split": "seen",
-   "style": 9,
+   "style": 10,
    "warn": 6,
    "words": 1769
   },
@@ -1516,7 +1516,7 @@
    "origin": "native",
    "sha": "120f90660e81bd61",
    "split": "seen",
-   "style": 30,
+   "style": 31,
    "warn": 5,
    "words": 5823
   },
@@ -1566,7 +1566,7 @@
    "origin": "translated",
    "sha": "5bb7e15186e4dd7c",
    "split": "seen",
-   "style": 7,
+   "style": 8,
    "warn": 7,
    "words": 1309
   },
@@ -1581,10 +1581,10 @@
    "words": 3007
   }
  },
- "ms_per_1000_words": 24.09,
+ "ms_per_1000_words": 27.73,
  "rules": {
-  "error": 40,
-  "style": 2,
-  "warn": 194
+  "error": 43,
+  "style": 21,
+  "warn": 205
  }
 }

@@ -79,3 +79,8 @@ warn	\bett övertygande argument för\b	talar för	calque of "a compelling case 
 warn	\b(öka|ökar|minskar?) oddsen att\b	risken, chansen	calque of "increase the odds"	candidate
 warn	\bspendera(r|t|de)?\b	lägga, använda, tillbringa	"spend"; established but loan-like	candidate
 warn	\bkritiska? (funktion|beslut|teknik|lucka|luckor)\w*	viktig, avgörande	"critical" in the sense of important	candidate
+warn	\bta(r|git)? itu med\b	åtgärda, lösa	good Swedish, but 23 to 142 per million words in translations against 1 in agency text	candidate
+warn	\bspela(r|t|de)? en (\w+ )?roll\b	har betydelse för	correct, but 2 to 14 times as common in translated text	candidate
+warn	\bi (våra|deras|era) liv\b	i livet	calque of "in our lives"; can be right	candidate
+warn	\b(tog|tar) plats (i|på|under|den)\b	ägde rum	calque of "take place"; right about sitting down	candidate
+warn	\ben uppsättning\b	flera, ett antal	calque of "a set of"; right about a set	candidate

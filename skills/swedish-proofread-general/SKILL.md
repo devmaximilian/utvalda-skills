@@ -103,7 +103,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - betala efter X (pay according to X) → make the cause the subject: "Temperaturen påverkar inte vad någon betalar", not "Ingen betalar efter sin temperatur"
 - jag är ledsen (apology; means sad, or very formal) → förlåt, tyvärr, jag beklagar, "Ledsen att jag inte svarade" (casual); du är välkommen (reply to thanks) → varsågod, ingen orsak
 
-Native-speaker corrections and calques from published sources are collected in references/calques.tsv (see the source column); run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context, style = minor and common in native text too, density = fine once but repeated too often in this text; limits in references/density.tsv). A clean run does not mean the text is clean.
+Native-speaker corrections and calques from published sources are collected in references/calques.tsv (see the source column); run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context, style = minor and common in native text too, including officialese, density = fine once but repeated too often in this text; limits in references/density.tsv). A clean run does not mean the text is clean.
 
 **English words and Swenglish verbs** (tell → usually better, unless the field uses the English term; see part 1)
 - feedback, input → återkoppling, synpunkter; issue → problem, fråga, ärende; case → fall, ärende

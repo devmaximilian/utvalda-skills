@@ -138,3 +138,14 @@ Two patterns, both only when no second comma follows before the sentence ends: `
 30 new patterns in calques.tsv (source `claude`), 10 in dev/calque-candidates.tsv. None of the 30 hits the native texts in the seen split.
 The participle version of ", med ..." now also covers "riktad mot".
 Blocked or empty: Naked Nutrition, BoConcept, Gelato, People Managing People, Zavvy, The Portugal News, vpnoverview, SteelSeries.
+
+## Government texts and parallel corpora (2026-12-22)
+Sources:
+- Svarta listan, the Swedish government's list of words to replace (SB PM 2011:1): 18 `style` patterns, source `regeringen`. Officialese, not calques. Some, such as "föreligga" and "inkomma med", are still common in agency text.
+- The EU's Swedish style guide (March 2023), appendix on interference from English and French: source `eu`.
+- OPUS, English and Swedish line by line: source `opus`. Phrase rates in Swedish agency text (about 1 million words) against text translated into Swedish: EU Court of Auditors, EMEA, TED talks, EU press releases (0.15 to 0.6 million words each). Which side is the original is assumed from the publisher.
+- LiU translationese dataset (600 sentences, arXiv 2603.08450, Apache-2.0): source `liu`. Film subtitles; most of its errors depend on context, so few fit a static rule.
+
+33 new patterns: 3 errors, 11 warnings, 19 style. Two of the errors ("gör ingen mening", "ta fördel av") come from Claude and had no hits in any of the corpora.
+Per million words, agency text against translations: "det faktum att" 23 against up to 143, "som svar på" 0 against up to 88, "på området för" 2 against up to 40, "låt oss titta/börja ..." 0 against 120 (TED; agency text has little direct address, so part of this is genre).
+Conflict: "som ett resultat av" is an error by native verdict (round 6), but agency text has it 16 times per million words. Left as it is.
