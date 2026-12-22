@@ -209,7 +209,7 @@
    "verdict": "fine"
   },
   "Som ett resultat av": {
-   "level": "error",
+   "level": "warn",
    "verdict": "wrong"
   },
   "Tack så mycket för inbjudan": {
@@ -932,12 +932,12 @@
   },
   "clickup-13": {
    "density": 4,
-   "error": 1,
+   "error": 0,
    "origin": "translated",
    "sha": "c2d145e2d00fa1d2",
    "split": "seen",
    "style": 7,
-   "warn": 13,
+   "warn": 14,
    "words": 2912
   },
   "clickup-14": {
@@ -1581,10 +1581,10 @@
    "words": 3007
   }
  },
- "ms_per_1000_words": 27.73,
+ "ms_per_1000_words": 27.67,
  "rules": {
-  "error": 43,
+  "error": 42,
   "style": 21,
-  "warn": 205
+  "warn": 206
  }
 }

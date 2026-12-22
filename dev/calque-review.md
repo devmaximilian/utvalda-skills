@@ -148,4 +148,4 @@ Sources:
 
 33 new patterns: 3 errors, 11 warnings, 19 style. Two of the errors ("gör ingen mening", "ta fördel av") come from Claude and had no hits in any of the corpora.
 Per million words, agency text against translations: "det faktum att" 23 against up to 143, "som svar på" 0 against up to 88, "på området för" 2 against up to 40, "låt oss titta/börja ..." 0 against 120 (TED; agency text has little direct address, so part of this is genre).
-Conflict: "som ett resultat av" is an error by native verdict (round 6), but agency text has it 16 times per million words. Left as it is.
+"som ett resultat av" went from error to warn, approved by the native speaker: judged wrong in round 6, but agency text has it 16 times per million words.

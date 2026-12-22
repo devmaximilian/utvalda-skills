@@ -41,7 +41,7 @@ warn	\bsymptom	symtom	medical Swedish spelling	native
 error	på den (lilla|stora|dyra|billiga) sidan	ganska litet, lite för dyrt	calque of "on the small side"	native
 error	gick utöver det vanliga	gjorde allt för att	calque of "went above and beyond"	native
 error	rekommenderas starkt	rekommenderas varmt	calque of "highly recommended"	native
-error	som ett resultat av	på grund av	calque of "as a result of"	native
+warn	som ett resultat av	på grund av	calque of "as a result of"	native
 warn	på största allvar	ser allvarligt på	calque of "take this very seriously"	native
 error	glad att (kunna )?dela att	glad att berätta att	calque of "happy to share"	native
 warn	på vägen\b	cut, or "under tiden"	calque of "along the way" (literal road is fine)	native
