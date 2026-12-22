@@ -84,3 +84,10 @@ warn	\bspela(r|t|de)? en (\w+ )?roll\b	har betydelse för	correct, but 2 to 14 t
 warn	\bi (våra|deras|era) liv\b	i livet	calque of "in our lives"; can be right	candidate
 warn	\b(tog|tar) plats (i|på|under|den)\b	ägde rum	calque of "take place"; right about sitting down	candidate
 warn	\ben uppsättning\b	flera, ett antal	calque of "a set of"; right about a set	candidate
+warn	\ben integrerad del av\b	en naturlig del av, en viktig del av	calque of "an integral part of"	candidate
+warn	\bom du letar efter\b|\bletar du efter\b	söker du, vill du ha	"are you looking for"; ad language, 38 against 1 per million words	candidate
+warn	\b(brett|stort) (utbud|urval|sortiment) av\b	många, mycket att välja på	"a wide range of"; correct, but 20 times as common in translated text	candidate
+warn	\blätt(a)? att använda\b|\benke(l|lt|la) att använda\b	lättanvänd	"easy to use"; correct, but 18 times as common in translated text	candidate
+warn	\bfrån tid till annan\b	då och då	"from time to time"; an established Swedish phrase, but 8 against 0.2 per million words	candidate
+warn	\bett team av\b	flera, en grupp	"a team of"; 9 against 0.3 per million words	candidate
+warn	\bi förenta staterna\b	i USA	"the United States"; formal Swedish	candidate

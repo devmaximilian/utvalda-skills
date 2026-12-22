@@ -149,3 +149,14 @@ Sources:
 33 new patterns: 3 errors, 11 warnings, 19 style. Two of the errors ("gör ingen mening", "ta fördel av") come from Claude and had no hits in any of the corpora.
 Per million words, agency text against translations: "det faktum att" 23 against up to 143, "som svar på" 0 against up to 88, "på området för" 2 against up to 40, "låt oss titta/börja ..." 0 against 120 (TED; agency text has little direct address, so part of this is genre).
 "som ett resultat av" went from error to warn, approved by the native speaker: judged wrong in round 6, but agency text has it 16 times per million words.
+
+## Web-crawled translations against native Swedish (2026-12-22)
+Compared 1 to 4-word phrase rates in two sets, then read examples with the English line beside them:
+- Native: Språkbanken's `svt-2022` (news) and `bloggmix2015` (blogs), 5 million words each for the final rates.
+- Translated: CCAligned from OPUS (web pages paired with their English version), 5 million words after dropping near-duplicate sentences. Some pairs were written in Swedish first, so the translated rates are if anything too low.
+31 new patterns, source `opus`: 4 errors, 24 warnings, 3 style. Every warning is at most 2 per million words in either native set except "idealisk för" (blogs 4.2); most are 0 to 1, against 2 to 29 in the translated set. 7 more in dev/calque-candidates.tsv.
+Examples per million words, news / blogs / translated: "tillåter dig att" 0 / 0.8 / 19, "baserad i" 1.0 / 0.4 / 25, "du kommer att kunna/se ..." 0 / 1.2 / 29, "din lokala" 0.4 / 0.6 / 21.
+Benchmark: one more hit in the held-out native texts (0.78 to 0.89 per 1,000 words, about 9,000 words). Not looked up, so the held-out set stays unread. Accepted in the new baseline.
+
+The same rates for the existing rules (1.5 million words per set) show warnings that native text triggers as often as translated text, or more. Not changed, most come from native verdicts:
+"landar på" 12 / 0 / 0.7, "X år gammal" 31 / 5 / 6, "symptom" 39 / 12 / 36, "på vägen" 34 / 73 / 41, "faktiskt" 128 / 824 / 158, "verkligen" 164 / 952 / 337, "exakt det/så/vad" 25 / 25 / 17, "en av världens mest" 23 / 6 / 16, "under perioden" 19 / 1 / 17, "från och med 1" 11 / 1 / 6, "startar upp" 12 / 9 / 5, "rakt igenom" 6 / 6 / 2, "kommer att åka/börja" 29 / 25 / 37, "tar plats" 17 / 9 / 10.

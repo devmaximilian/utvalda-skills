@@ -268,3 +268,34 @@ style	\butan hinder av\b	trots	officialese, on the Swedish government's list of 
 style	\b(tillskapa(r|s|t|ts|de)?)\b	skapa	officialese, on the Swedish government's list of words to replace	regeringen
 style	\butom riket\b	utomlands	officialese, on the Swedish government's list of words to replace	regeringen
 style	\bsåvitt avser\b	när det gäller	officialese, on the Swedish government's list of words to replace	regeringen
+error	\brättigheter reserverade\b	med ensamrätt, alla rättigheter förbehållna	calque of "all rights reserved"	opus
+error	\bvid dina fingertoppar\b	nära till hands, direkt	calque of "at your fingertips"	opus
+error	\ben av ett slag\b	unik	calque of "one of a kind"	opus
+error	\bhögt rekommendera(d|t|de)\b	varmt rekommenderad	calque of "highly recommended"	opus
+warn	\btillåter (dig|er|oss|användare\w*) att\b	låter dig, gör att du kan	calque of "allows you to"	opus
+warn	\bger (dig|er) möjlighet(en)? att\b	du kan	calque of "gives you the opportunity to"	opus
+warn	\bfrån det ögonblick\b	så fort, från det att	calque of "from the moment"	opus
+warn	\bi världen av\b	inom, bland	calque of "in the world of"	opus
+style	\bi hjärtat av\b	mitt i, i centrala	calque of "in the heart of"	opus
+warn	\bligger i centrum av\b	ligger i centrala	calque of "in the center of"	opus
+warn	\bdra(r|git)? fördel av\b	dra nytta av, utnyttja	calque of "take advantage of"	opus
+warn	\bdedikera(d|de|t) (till|åt)\b	ägnad åt, för, engagerad i	calque of "dedicated to"	opus
+warn	\binte begränsa(t|d|de) till\b	bland annat, till exempel	calque of "including but not limited to"	opus
+warn	\balla av (dem|oss|er|dessa)\b	alla, alla dessa	calque of "all of them"	opus
+warn	\b(varje|alla) aspekt(er)? av\b	allt som rör, hela	calque of "every aspect of"	opus
+warn	\bför (din|er) bekvämlighet\b	leave out, or say what the reader gains	calque of "for your convenience"	opus
+warn	\b(volymen|längden|antalet|priset|färgen|kvaliteten|storleken) av (den|det|de|din|ditt|dina|en|ett)\b	längden på, priset på	calque of "the length of"	opus
+warn	\bi tillägg\b	dessutom, utöver	calque of "in addition"	opus
+warn	\b(med|genom) användning av\b	med, med hjälp av	calque of "using", "with the use of"	opus
+warn	\bbasera(d|t|de) i\b	med säte i, som finns i	calque of "based in"	opus
+warn	\bkolla in (vår|våra|vårt)\b	se, läs, titta på	calque of "check out our"	opus
+warn	\bdu kommer att (kunna|se|hitta|upptäcka|älska|märka|behöva)\b	present tense: du kan, du ser, du behöver	calque of "you will"	opus
+warn	\bkommer att (hjälpa|ge) (dig|er)\b	present tense: hjälper dig, ger dig	calque of "will help you"	opus
+warn	\b(brett|stort) spektr(um|a) av\b	många olika	calque of "a wide spectrum of"	opus
+warn	\bäven känd som\b	även kallad	calque of "also known as"	opus
+warn	\bhöra från (dig|er)\b	höra av dig	calque of "hear from you"	opus
+warn	\bidealisk(t|a)? för\b	passar, perfekt till	calque of "ideal for"	opus
+warn	\b(din|ditt|er|ert) lokala\b	närmaste, där du bor	calque of "your local"	opus
+warn	\bi avsaknad av\b	utan	calque of "in the absence of"	opus
+style	\bpå (grundval|basis) av\b	utifrån, efter	calque of "on the basis of"	opus
+style	\boch mycket mer\b	med mera	"and much more"; far more common in translated text	opus
