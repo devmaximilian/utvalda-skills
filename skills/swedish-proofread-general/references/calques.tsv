@@ -64,6 +64,7 @@ error	\bi (Gotland|Öland|Orust|Tjörn|Visingsö)\b	på Gotland	islands take "p�
 warn	under perioden\b	på den tiden	calque of "the period"	native
 warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
 style	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
+style	, med\b	bare "med"; keep the comma only around an inserted phrase: "Hotellet, med anor från 1899, är"	no comma before "med"	native
 warn	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
 error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
 warn	\bunder det senaste (året|halvåret|kvartalet)	Det senaste året	calque of "over the past year"	native

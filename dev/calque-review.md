@@ -129,3 +129,5 @@ Approved by the native speaker after the first benchmark:
 - "samt" moved to density.tsv (at least 3 uses and more than 2 per 1,000 words; the highest clean text has 1.9). A single "samt" is no longer flagged, so "samt för de kläder" from round 11 is now missed.
 - "hjälpa till att lindra/minska/förbättra/förebygga" went from error to warn: it occurs in a native text (SATS).
 Hit rates from before and after this change are not comparable. Held-out separation went from 0.76 to 0.91.
+
+Same day, native speaker: no comma before "med". Added as `style`, since native texts have it more often than translated ones (0.68 against 0.29 per 1,000 words, seen split) and it is correct around an inserted phrase, which a static pattern can't tell apart.
