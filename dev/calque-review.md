@@ -130,4 +130,5 @@ Approved by the native speaker after the first benchmark:
 - "hjälpa till att lindra/minska/förbättra/förebygga" went from error to warn: it occurs in a native text (SATS).
 Hit rates from before and after this change are not comparable. Held-out separation went from 0.76 to 0.91.
 
-Same day, native speaker: no comma before "med". Added as `style`, since native texts have it more often than translated ones (0.68 against 0.29 per 1,000 words, seen split) and it is correct around an inserted phrase, which a static pattern can't tell apart.
+Same day, native speaker: ", med ..." must not tack on extra information at the end of a sentence ("filer lagras krypterade, med nycklar hanterade av Microsoft"). An inserted phrase between two commas is correct.
+Two patterns, both only when no second comma follows before the sentence ends: `warn` when the phrase has a participle ("nycklar hanterade av"), `style` for the rest, because native texts, mostly Wikipedia, have that more often than translated ones (0.46 against 0.15 per 1,000 words, seen split). A tacked-on phrase that itself contains a comma is missed.

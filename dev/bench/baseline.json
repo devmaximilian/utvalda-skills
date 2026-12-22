@@ -88,6 +88,10 @@
    "level": "warn",
    "verdict": "wrong"
   },
+  "Hotellet, med anor från 1899, är öppet hela året.": {
+   "level": "none",
+   "verdict": "fine"
+  },
   "Här finns något för alla": {
    "level": "none",
    "verdict": "fine"
@@ -375,6 +379,10 @@
   "feber i mer än tre dagar": {
    "level": "none",
    "verdict": "fine"
+  },
+  "filer lagras krypterade, med nycklar hanterade av Microsoft.": {
+   "level": "warn",
+   "verdict": "wrong"
   },
   "fixat ett fel": {
    "level": "warn",
@@ -788,7 +796,7 @@
    "origin": "translated",
    "sha": "ebf33cf31156ab6e",
    "split": "held-out",
-   "style": 3,
+   "style": 2,
    "warn": 12,
    "words": 1767
   },
@@ -798,8 +806,8 @@
    "origin": "translated",
    "sha": "d650f0a86d1db104",
    "split": "seen",
-   "style": 10,
-   "warn": 4,
+   "style": 8,
+   "warn": 5,
    "words": 2185
   },
   "biltema": {
@@ -908,7 +916,7 @@
    "origin": "translated",
    "sha": "88868f10f2055e64",
    "split": "seen",
-   "style": 3,
+   "style": 2,
    "warn": 17,
    "words": 4136
   },
@@ -958,8 +966,8 @@
    "origin": "translated",
    "sha": "47e91904e0eee76e",
    "split": "seen",
-   "style": 7,
-   "warn": 13,
+   "style": 6,
+   "warn": 14,
    "words": 2823
   },
   "clickup-2": {
@@ -998,7 +1006,7 @@
    "origin": "translated",
    "sha": "21556871df9dcccc",
    "split": "seen",
-   "style": 10,
+   "style": 9,
    "warn": 36,
    "words": 3419
   },
@@ -1018,7 +1026,7 @@
    "origin": "translated",
    "sha": "0c58e1c5195e1cba",
    "split": "seen",
-   "style": 4,
+   "style": 3,
    "warn": 21,
    "words": 3756
   },
@@ -1078,7 +1086,7 @@
    "origin": "translated",
    "sha": "43e62feaa57e4a85",
    "split": "seen",
-   "style": 11,
+   "style": 10,
    "warn": 11,
    "words": 2037
   },
@@ -1088,7 +1096,7 @@
    "origin": "translated",
    "sha": "3ef6a05055f196ea",
    "split": "seen",
-   "style": 3,
+   "style": 2,
    "warn": 3,
    "words": 1604
   },
@@ -1098,7 +1106,7 @@
    "origin": "translated",
    "sha": "6ae2eadf54438361",
    "split": "seen",
-   "style": 5,
+   "style": 4,
    "warn": 3,
    "words": 1865
   },
@@ -1108,7 +1116,7 @@
    "origin": "translated",
    "sha": "48bb2bd454b5375b",
    "split": "seen",
-   "style": 6,
+   "style": 5,
    "warn": 2,
    "words": 1633
   },
@@ -1148,7 +1156,7 @@
    "origin": "translated",
    "sha": "fcf7e219a3d35420",
    "split": "held-out",
-   "style": 9,
+   "style": 8,
    "warn": 9,
    "words": 2168
   },
@@ -1278,7 +1286,7 @@
    "origin": "translated",
    "sha": "5eb2e3e8ef7f7a93",
    "split": "seen",
-   "style": 17,
+   "style": 12,
    "warn": 27,
    "words": 5427
   },
@@ -1318,7 +1326,7 @@
    "origin": "native",
    "sha": "c9d67155bdd9dcd6",
    "split": "seen",
-   "style": 55,
+   "style": 51,
    "warn": 9,
    "words": 12237
   },
@@ -1328,7 +1336,7 @@
    "origin": "native",
    "sha": "4986f3ed27c582fd",
    "split": "seen",
-   "style": 12,
+   "style": 11,
    "warn": 4,
    "words": 3305
   },
@@ -1338,7 +1346,7 @@
    "origin": "native",
    "sha": "800db0ca7d00b85f",
    "split": "seen",
-   "style": 26,
+   "style": 22,
    "warn": 6,
    "words": 14620
   },
@@ -1358,7 +1366,7 @@
    "origin": "native",
    "sha": "009f98bc92357a27",
    "split": "seen",
-   "style": 10,
+   "style": 9,
    "warn": 6,
    "words": 1769
   },
@@ -1368,7 +1376,7 @@
    "origin": "native",
    "sha": "45f0c7ea07cc44af",
    "split": "seen",
-   "style": 18,
+   "style": 16,
    "warn": 3,
    "words": 6517
   },
@@ -1378,7 +1386,7 @@
    "origin": "native",
    "sha": "120f90660e81bd61",
    "split": "seen",
-   "style": 31,
+   "style": 30,
    "warn": 5,
    "words": 5823
   },
@@ -1388,7 +1396,7 @@
    "origin": "native",
    "sha": "a5373f699711182e",
    "split": "seen",
-   "style": 16,
+   "style": 15,
    "warn": 3,
    "words": 2924
   },
@@ -1418,7 +1426,7 @@
    "origin": "translated",
    "sha": "6fc2b99c11d4e223",
    "split": "held-out",
-   "style": 15,
+   "style": 13,
    "warn": 17,
    "words": 3288
   },
@@ -1433,10 +1441,10 @@
    "words": 1309
   }
  },
- "ms_per_1000_words": 20.83,
+ "ms_per_1000_words": 20.61,
  "rules": {
   "error": 39,
   "style": 2,
-  "warn": 164
+  "warn": 165
  }
 }
