@@ -132,3 +132,9 @@ Hit rates from before and after this change are not comparable. Held-out separat
 
 Same day, native speaker: ", med ..." must not tack on extra information at the end of a sentence ("filer lagras krypterade, med nycklar hanterade av Microsoft"). An inserted phrase between two commas is correct.
 Two patterns, both only when no second comma follows before the sentence ends: `warn` when the phrase has a participle ("nycklar hanterade av"), `style` for the rest, because native texts, mostly Wikipedia, have that more often than translated ones (0.46 against 0.15 per 1,000 words, seen split). A tacked-on phrase that itself contains a comma is missed.
+
+## Bad-example corpus: security, e-commerce, HR, pets (2026-12-22)
+14 articles, about 30,000 words: Encryption Consulting, Yotpo, Shopify, Dropbox, Bitdefender, Panda Security, Tractive, Gaming.net, Rituals. Read in large part. Bad examples only, never a source. Rituals and Gaming.net read much better than the rest; Encryption Consulting and Yotpo are the weakest.
+30 new patterns in calques.tsv (source `claude`), 10 in dev/calque-candidates.tsv. None of the 30 hits the native texts in the seen split.
+The participle version of ", med ..." now also covers "riktad mot".
+Blocked or empty: Naked Nutrition, BoConcept, Gelato, People Managing People, Zavvy, The Portugal News, vpnoverview, SteelSeries.

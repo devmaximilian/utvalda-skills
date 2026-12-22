@@ -69,3 +69,13 @@ warn	\bfå (det|arbetet|jobbet) gjort\b	bli klar med	calque of "get it done"	can
 warn	\bskala upp\b	växa, utöka	calque of "scale up"	candidate
 warn	\bvem (skulle|vill|gillar) inte\b	cut	calque of "who doesn't want ..."	candidate
 warn	\bunika behov\b	vad du behöver	calque of "unique needs"	candidate
+warn	\b(går|gå|gick|är|blir) live\b	öppnar, lanseras	"go live"	candidate
+warn	\bfaktum är att\b	cut it	overuse of "in fact"; also normal Swedish	candidate
+warn	\barbetsbelastningar(na)?\b	system, laster	"workloads" in IT; vendors use it as a term	candidate
+warn	\bsom ett proffs\b	cut it	calque of "like a pro"	candidate
+warn	\bförutsättningar(na)? för framgång\b	goda förutsättningar	calque of "set up for success"	candidate
+warn	\bdramatiskt (påverka|öka|förbättra|minska)\w*	kraftigt	calque of "dramatically"	candidate
+warn	\bett övertygande argument för\b	talar för	calque of "a compelling case for"	candidate
+warn	\b(öka|ökar|minskar?) oddsen att\b	risken, chansen	calque of "increase the odds"	candidate
+warn	\bspendera(r|t|de)?\b	lägga, använda, tillbringa	"spend"; established but loan-like	candidate
+warn	\bkritiska? (funktion|beslut|teknik|lucka|luckor)\w*	viktig, avgörande	"critical" in the sense of important	candidate

@@ -64,7 +64,7 @@ error	\bi (Gotland|Öland|Orust|Tjörn|Visingsö)\b	på Gotland	islands take "p�
 warn	under perioden\b	på den tiden	calque of "the period"	native
 warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
 style	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
-warn	, med\b(?:(?!\b(?:som|vilk\w+)\b)[^,;:.!?])*\b(?:\w+(?:ad|ade|erat|rd|rda|lld|llda|iven|ivet|ivna|gna|gda|kta) av\b[^,;:.!?]*|\w+(?:ade|slagen|slaget|slagna))(?=[.!?]|\s*$)	new sentence with a verb: "Filerna lagras krypterade. Microsoft hanterar nycklarna."	calque of "with X managed by Y" tacked on at the end	native
+warn	, med\b(?:(?!\b(?:som|vilk\w+)\b)[^,;:.!?])*\b(?:\w+(?:(?:ad|ade|erat|rd|rda|lld|llda|iven|ivet|ivna|gna|gda|kta) av|(?:ad|ade) mot)\b[^,;:.!?]*|\w+(?:ade|slagen|slaget|slagna))(?=[.!?]|\s*$)	new sentence with a verb: "Filerna lagras krypterade. Microsoft hanterar nycklarna."	calque of "with X managed by Y" tacked on at the end	native
 style	, med\b(?! (?:undantag|hänvisning|reservation)\b)[^,;:.!?]*(?=[.!?]|\s*$)	bare "med", or a new sentence	extra information tacked on after a comma	native
 warn	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
 error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
@@ -205,3 +205,33 @@ warn	\bgenomförbar(a|t)? (steg|plan\w*|insikter|uppgifter|råd)\b	konkreta steg
 warn	\bhanterbar(a|t)? (del\w*|steg|uppgifter|bitar)\b	mindre delar	calque of "manageable chunks"	claude
 warn	\bsom verkligen (betyder något|räknas|spelar roll)\b	det viktigaste	calque of "what really matters"	claude
 warn	\bkänn(a|er|t|de)? (dig|sig|oss|mig) överväldiga(d|de)\b	"det blir för mycket", stressad	calque of "feel overwhelmed"	claude
+warn	\binte (är )?förhandlingsbar(a|t)?\b|\bicke[- ]förhandlingsbar	ett måste, ett krav	calque of "non-negotiable"; fine about prices and contracts	claude
+warn	(?<!slag )(?<!slå )\bunder bältet\b	har gjort, har bakom sig	calque of "under your belt"	claude
+warn	\bsociala? bevis(et|en)?\b	kundomdömen, andras omdömen	calque of "social proof"	claude
+warn	\bsmärtpunkt(er|erna)?\b	problem, det som är krångligt	calque of "pain point"	claude
+warn	\bdriv(a|er) (\w+ )?trafik\b	få fler besökare	calque of "drive traffic"	claude
+warn	\bpassionera(d|de|t) för\b	brinner för	calque of "passionate about"	claude
+warn	^(\d+[.)] )?hur du (?!.*(\?|\.$))	"Så startar du ..." as a heading	heading "How you ..."	claude
+warn	\bexplosionsradie	vad som drabbas, hur stor skadan blir	calque of "blast radius"; fine about explosions	claude
+warn	\ben (djupare|närmare) titt på\b	mer om	calque of "a deeper look at"	claude
+warn	\bvad du står emot\b	vad du har att möta, vilka du konkurrerar med	calque of "what you are up against"	claude
+warn	\bsociala? ingenjör(skonst|s)	social manipulation	calque of "social engineering"	claude
+warn	\bkasta (ut )?ett brett nät\b	rikta sig brett	calque of "cast a wide net"	claude
+warn	\butseendet och känslan\b|\butseende och känsla\b	utseendet	calque of "look and feel"	claude
+warn	\bgö(r|ra|rde) hela skillnaden\b	är avgörande, betyder mycket	calque of "make all the difference"	claude
+warn	\bi aktion\b	när de används, i arbete	calque of "in action"	claude
+warn	\bgånger mer sannolikt\b	så stor chans, så stor risk	calque of "times more likely"	claude
+warn	\binnan du hoppar in\b	innan du sätter i gång	calque of "before you jump in"	claude
+warn	\bsäkerhetsställning	säkerhetsnivå	calque of "security posture"	claude
+warn	\bnollförtroende	zero trust, nolltillit	calque of "zero trust"	claude
+warn	\bresa(n)? (\w+ ){0,3}(har bara börjat|börjar (nu|här)|tar inte slut)	cut it	calque of "your journey has just begun"; fine about travel	claude
+warn	\bleta längre än\b	välj, X räcker	calque of "look no further than"	claude
+warn	\bi kommentarerna (nedan|här)\b	skriv en kommentar	calque of "in the comments below"	claude
+warn	\bvarumärkesröst	tonläge, tilltal	calque of "brand voice"	claude
+warn	\btvingande (produktbeskrivning|innehåll|text|berättelse|erbjudande)	övertygande, som säljer	wrong sense of "compelling"	claude
+warn	\b(hot|konkurrens|cyberbrotts|cyberhots|e-handels|affärs|marknadsförings)landskap(et)?\b	hotbild, konkurrens, marknad	calque of "landscape"	claude
+warn	\baccepter(a|ar) (\w+ )?betalning(ar)?\b	ta emot betalningar	calque of "accept payments"	claude
+warn	\binkluderar:\s*$	är, till exempel	calque of "include:" before a list	claude
+warn	\bkrypter\w+ (\w+ ){0,3}i vila\b|\bdata i vila\b	lagrade data, när de lagras	calque of "encrypted at rest"	claude
+warn	\bmöjliggör för \w+ att\b	låter, gör att X kan	calque of "enables X to"	claude
+error	\bhandtag (på|i) (dina )?sociala medier	användarnamn	calque of "social media handles"	claude

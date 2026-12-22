@@ -787,7 +787,7 @@
    "sha": "28909c6ca59dc95f",
    "split": "seen",
    "style": 3,
-   "warn": 23,
+   "warn": 24,
    "words": 3998
   },
   "asana-3": {
@@ -819,6 +819,16 @@
    "style": 3,
    "warn": 0,
    "words": 437
+  },
+  "bitdefender": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "c99f24e06d1ba5da",
+   "split": "seen",
+   "style": 0,
+   "warn": 9,
+   "words": 2030
   },
   "bitwarden-1": {
    "density": 2,
@@ -1027,7 +1037,7 @@
    "sha": "0c58e1c5195e1cba",
    "split": "seen",
    "style": 3,
-   "warn": 21,
+   "warn": 22,
    "words": 3756
   },
   "clickup-8": {
@@ -1047,7 +1057,7 @@
    "sha": "e75a361c14abf24a",
    "split": "seen",
    "style": 4,
-   "warn": 22,
+   "warn": 23,
    "words": 3832
   },
   "clickup-cv": {
@@ -1087,7 +1097,7 @@
    "sha": "43e62feaa57e4a85",
    "split": "seen",
    "style": 10,
-   "warn": 11,
+   "warn": 12,
    "words": 2037
   },
   "divessi-4": {
@@ -1117,7 +1127,7 @@
    "sha": "48bb2bd454b5375b",
    "split": "seen",
    "style": 5,
-   "warn": 2,
+   "warn": 3,
    "words": 1633
   },
   "divessi-7": {
@@ -1130,6 +1140,56 @@
    "warn": 13,
    "words": 2022
   },
+  "dropbox-1": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "d75cb5f5a33c00c4",
+   "split": "seen",
+   "style": 5,
+   "warn": 7,
+   "words": 1971
+  },
+  "dropbox-2": {
+   "density": 4,
+   "error": 0,
+   "origin": "translated",
+   "sha": "dffb376033b800bd",
+   "split": "seen",
+   "style": 4,
+   "warn": 4,
+   "words": 1437
+  },
+  "encryptionconsulting-1": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "0c31114aa7c3cb42",
+   "split": "seen",
+   "style": 6,
+   "warn": 5,
+   "words": 4514
+  },
+  "encryptionconsulting-2": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "ac6c59d9624d4341",
+   "split": "seen",
+   "style": 10,
+   "warn": 14,
+   "words": 4386
+  },
+  "encryptionconsulting-3": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "8ba3eb26af2a5a29",
+   "split": "seen",
+   "style": 5,
+   "warn": 7,
+   "words": 1636
+  },
   "eures": {
    "density": 0,
    "error": 0,
@@ -1139,6 +1199,16 @@
    "style": 1,
    "warn": 1,
    "words": 538
+  },
+  "gamingnet": {
+   "density": 2,
+   "error": 0,
+   "origin": "translated",
+   "sha": "be34aee7a7538288",
+   "split": "seen",
+   "style": 0,
+   "warn": 7,
+   "words": 1099
   },
   "hastnet": {
    "density": 0,
@@ -1157,7 +1227,7 @@
    "sha": "fcf7e219a3d35420",
    "split": "held-out",
    "style": 8,
-   "warn": 9,
+   "warn": 10,
    "words": 2168
   },
   "jobseeker": {
@@ -1167,7 +1237,7 @@
    "sha": "cdbcea955d727177",
    "split": "held-out",
    "style": 3,
-   "warn": 3,
+   "warn": 5,
    "words": 3639
   },
   "loudavymkrokem": {
@@ -1177,8 +1247,28 @@
    "sha": "a0bed56d373a5cf7",
    "split": "seen",
    "style": 5,
-   "warn": 5,
+   "warn": 7,
    "words": 2460
+  },
+  "pandasecurity-1": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "812d406d47fe3c43",
+   "split": "seen",
+   "style": 2,
+   "warn": 3,
+   "words": 1052
+  },
+  "pandasecurity-2": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "274b3e4e159063fa",
+   "split": "seen",
+   "style": 1,
+   "warn": 2,
+   "words": 916
   },
   "plantagen": {
    "density": 0,
@@ -1197,7 +1287,7 @@
    "sha": "3165cf1061134b9a",
    "split": "held-out",
    "style": 1,
-   "warn": 7,
+   "warn": 9,
    "words": 2760
   },
   "proton-2": {
@@ -1207,8 +1297,18 @@
    "sha": "9fea9dfbee70812f",
    "split": "held-out",
    "style": 0,
-   "warn": 4,
+   "warn": 7,
    "words": 1407
+  },
+  "rituals": {
+   "density": 0,
+   "error": 0,
+   "origin": "translated",
+   "sha": "c26505e31b88e196",
+   "split": "seen",
+   "style": 8,
+   "warn": 0,
+   "words": 1021
   },
   "salesforce": {
    "density": 3,
@@ -1260,6 +1360,16 @@
    "warn": 2,
    "words": 834
   },
+  "shopify": {
+   "density": 3,
+   "error": 1,
+   "origin": "translated",
+   "sha": "7847da4ce2a665b4",
+   "split": "seen",
+   "style": 3,
+   "warn": 40,
+   "words": 2960
+  },
   "spiris": {
    "density": 0,
    "error": 0,
@@ -1279,6 +1389,26 @@
    "style": 0,
    "warn": 0,
    "words": 443
+  },
+  "tractive-1": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "8d13e9fa7dd42bde",
+   "split": "seen",
+   "style": 3,
+   "warn": 0,
+   "words": 1840
+  },
+  "tractive-2": {
+   "density": 1,
+   "error": 0,
+   "origin": "translated",
+   "sha": "5e14a724d47cdbab",
+   "split": "seen",
+   "style": 8,
+   "warn": 3,
+   "words": 2488
   },
   "truely": {
    "density": 1,
@@ -1407,7 +1537,7 @@
    "sha": "c3a8df4a727e4f5f",
    "split": "seen",
    "style": 21,
-   "warn": 45,
+   "warn": 47,
    "words": 8957
   },
   "wpbeginner-2": {
@@ -1417,7 +1547,7 @@
    "sha": "fa914cfec497afa1",
    "split": "seen",
    "style": 6,
-   "warn": 19,
+   "warn": 20,
    "words": 6179
   },
   "wpbeginner-3": {
@@ -1427,7 +1557,7 @@
    "sha": "6fc2b99c11d4e223",
    "split": "held-out",
    "style": 13,
-   "warn": 17,
+   "warn": 18,
    "words": 3288
   },
   "writingtips": {
@@ -1439,12 +1569,22 @@
    "style": 7,
    "warn": 7,
    "words": 1309
+  },
+  "yotpo": {
+   "density": 2,
+   "error": 1,
+   "origin": "translated",
+   "sha": "a0a99c1368f1a144",
+   "split": "seen",
+   "style": 3,
+   "warn": 23,
+   "words": 3007
   }
  },
- "ms_per_1000_words": 20.61,
+ "ms_per_1000_words": 24.09,
  "rules": {
-  "error": 39,
+  "error": 40,
   "style": 2,
-  "warn": 165
+  "warn": 194
  }
 }
