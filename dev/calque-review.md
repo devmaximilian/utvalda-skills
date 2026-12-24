@@ -177,6 +177,6 @@ Model: word 1 to 3-grams and character 2 to 5-grams, logistic regression. Tested
 
 - The dictionary column counts errors and warnings per sentence, not hits per 1,000 words, so it differs from the benchmark's separation. The dictionary was also built partly from the judged phrases and the seen articles.
 - Works as a score for a whole text, not for pointing out a phrase or a sentence: at 2% false alarms on native sentences it catches 6% of the translated ones, the same as the dictionary.
-- Part of the article result is genre: 10 of the 14 seen native texts are Wikipedia. Native texts that address the reader score like translations (1177 0.64, Spiris 0.34; 24 of the 48 translated texts score below 1177).
+- Part of the article result is genre: 10 of the 14 seen native texts are Wikipedia. Native texts that address the reader score like translations (1177 0.64, Spiris 0.34; 20 of the 48 translated texts score below 1177).
 - Strongest signs of translation: "för närvarande", "naturligtvis", "förmodligen", "vanligtvis", "det finns", "faktum att". Of native text: "ju", "väl", "nog", "alltså", "kring", "såklart", "däremot".
 Verdict: not added to the skill.
