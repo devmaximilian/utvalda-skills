@@ -160,3 +160,23 @@ Benchmark: one more hit in the held-out native texts (0.78 to 0.89 per 1,000 wor
 
 The same rates for the existing rules (1.5 million words per set) show warnings that native text triggers as often as translated text, or more. Not changed, most come from native verdicts:
 "landar på" 12 / 0 / 0.7, "X år gammal" 31 / 5 / 6, "symptom" 39 / 12 / 36, "på vägen" 34 / 73 / 41, "faktiskt" 128 / 824 / 158, "verkligen" 164 / 952 / 337, "exakt det/så/vad" 25 / 25 / 17, "en av världens mest" 23 / 6 / 16, "under perioden" 19 / 1 / 17, "från och med 1" 11 / 1 / 6, "startar upp" 12 / 9 / 5, "rakt igenom" 6 / 6 / 2, "kommer att åka/börja" 29 / 25 / 37, "tar plats" 17 / 9 / 10.
+
+## Trained model instead of rules, baseline (2026-12-24)
+Question: can a small trained model find translated Swedish that the dictionary misses?
+Data: 40,000 native sentences (`svt-2022`, `bloggmix2015`) against the same sentences machine-translated to English and back, so both sides have the same content. Three translation engines for the way back.
+Model: word 1 to 3-grams and character 2 to 5-grams, logistic regression. Tested on material it was not trained on. AUC, 0.5 = guessing, 1.0 = perfect:
+
+| Test | Dictionary | Model |
+|---|---|---|
+| Held-out articles, translated against native (10 / 11 texts) | 0.87 | 0.98 |
+| Seen articles (48 / 14 texts) | 0.84 | 0.95 |
+| Single sentences, held-out articles | 0.52 | 0.68 |
+| LiU, machine against human translation, one sentence | 0.50 | 0.62 |
+| LiU, the same, random groups of 20 sentences | 0.52 | 0.91 |
+| Judged phrases, wrong against fine | 0.95 | 0.46 |
+
+- The dictionary column counts errors and warnings per sentence, not hits per 1,000 words, so it differs from the benchmark's separation. The dictionary was also built partly from the judged phrases and the seen articles.
+- Works as a score for a whole text, not for pointing out a phrase or a sentence: at 2% false alarms on native sentences it catches 6% of the translated ones, the same as the dictionary.
+- Part of the article result is genre: 10 of the 14 seen native texts are Wikipedia. Native texts that address the reader score like translations (1177 0.64, Spiris 0.34; 24 of the 48 translated texts score below 1177).
+- Strongest signs of translation: "för närvarande", "naturligtvis", "förmodligen", "vanligtvis", "det finns", "faktum att". Of native text: "ju", "väl", "nog", "alltså", "kring", "såklart", "däremot".
+Verdict: not added to the skill.
