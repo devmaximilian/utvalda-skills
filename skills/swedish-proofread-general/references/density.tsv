@@ -12,3 +12,5 @@ effektiv	\beffektiv\w*	3	2	say what gets faster, cheaper or simpler
 samt	\bsamt\b	3	2	"och"
 säkerställa	\bsäkerställ\w*	3	1	"se till att" once, or say what is done: "kontrollera", "skydda"
 din/ditt/dina	\b(din|ditt|dina)\b	8	22	bare or definite form: "öppna filen", not "öppna din fil"
+verkligen	\bverkligen\b	3	0.9	cut, or keep the one that matters
+faktiskt	\bfaktiskt\b	3	0.9	cut, or keep the one that matters
