@@ -180,3 +180,18 @@ Model: word 1 to 3-grams and character 2 to 5-grams, logistic regression. Tested
 - Part of the article result is genre: 10 of the 14 seen native texts are Wikipedia. Native texts that address the reader score like translations (1177 0.64, Spiris 0.34; 20 of the 48 translated texts score below 1177).
 - Strongest signs of translation: "för närvarande", "naturligtvis", "förmodligen", "vanligtvis", "det finns", "faktum att". Of native text: "ju", "väl", "nog", "alltså", "kring", "såklart", "däremot".
 Verdict: not added to the skill.
+
+## Small models, one question each: prepositions (2026-12-25)
+Question: does the text use the preposition a Swede would? Hide it, guess it from the nearby words, flag it only when the guess is confident and different.
+Model: linear, 24 hashed features (up to three words on each side, the governing word, endings), 6.8 million examples from 64 million words of `svt-2018` to `svt-2021`, `bloggmix2012` to `bloggmix2014` and Swedish Wikipedia. Thresholds set on the first part of `svt-2022` and `bloggmix2015`, rates below from the last part. No sentences from there were used for training.
+Known errors: 101 sentences with an English-style preposition ("intresserad i", "bad för hjälp"), written by Claude before the model was trained, not checked by a native speaker.
+
+| Version | Known errors caught, right fix | Alarms per 1,000 words, news / blogs | Translated / native articles, seen |
+|---|---|---|---|
+| Eight common prepositions | 59 of 101 | 0.19 / 0.29 | 0.36 / 0.47 |
+| Same, only after words that nearly always take one preposition | 37 of 101 | 0.10 / 0.13 | 0.16 / 0.15 |
+
+- The model's first guess is the right word in 98% of the known errors, and no version flags any of the corrected sentences.
+- In real text most alarms are wrong: the other preposition is possible but means something else ("hålla koll med påminnelser"). In the stricter version, Claude judged about 6 of 22 alarms in the translated articles (135,000 words) to be real errors: "resa av självupptäckt", "återkommer för mer", "beroende för tillgänglighet", "förståelse till hur".
+- So a real find about every 20,000 words. Translated articles get no more alarms than native ones.
+Verdict: not added. Wrong prepositions are too rare in these texts for a separate checker to pay off. The fixed ones fit the dictionary.
