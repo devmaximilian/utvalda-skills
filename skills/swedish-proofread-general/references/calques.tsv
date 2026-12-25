@@ -299,3 +299,9 @@ warn	\b(din|ditt|er|ert) lokala\b	närmaste, där du bor	calque of "your local"	
 warn	\bi avsaknad av\b	utan	calque of "in the absence of"	opus
 style	\bpå (grundval|basis) av\b	utifrån, efter	calque of "on the basis of"	opus
 style	\boch mycket mer\b	med mera	"and much more"; far more common in translated text	opus
+error	\bförståelse till\b	förståelse för	wrong preposition	claude
+warn	(?<!skillnaden )\bberoende från\b	beroende av, beroende på	calque of "dependence/independence from"	claude
+warn	\b(återkomm(er|a)|kom(ma|mer|mit)? tillbaka) för mer(?=\s*([.!?,]|$))	kommer tillbaka gång på gång	calque of "come back for more"	claude
+warn	\b(är|som) en resa av (?!(den|det|detta|denna)\b)	handlar om, or say what happens	calque of "a journey of"	claude
+warn	\b(jobba|jobb|arbeta|arbete) om (jobb|arbete)(et)?\b	say what it is: möten, uppföljning, administration	calque of "work about work"	claude
+style	\bför närvarande\b	just nu, i dag, or cut	correct but stiff; about ten times as common in web translations as in news	opus

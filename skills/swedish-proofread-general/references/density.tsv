@@ -10,3 +10,5 @@ genom att	\bgenom att\b	3	2	start with what the reader does; split the sentence
 för att	\bför att\b	8	9	plain infinitive or a new sentence
 effektiv	\beffektiv\w*	3	2	say what gets faster, cheaper or simpler
 samt	\bsamt\b	3	2	"och"
+säkerställa	\bsäkerställ\w*	3	1	"se till att" once, or say what is done: "kontrollera", "skydda"
+din/ditt/dina	\b(din|ditt|dina)\b	8	22	bare or definite form: "öppna filen", not "öppna din fil"

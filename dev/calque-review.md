@@ -195,3 +195,9 @@ Known errors: 101 sentences with an English-style preposition ("intresserad i", 
 - In real text most alarms are wrong: the other preposition is possible but means something else ("hålla koll med påminnelser"). In the stricter version, Claude judged about 6 of 22 alarms in the translated articles (135,000 words) to be real errors: "resa av självupptäckt", "återkommer för mer", "beroende för tillgänglighet", "förståelse till hur".
 - So a real find about every 20,000 words. Translated articles get no more alarms than native ones.
 Verdict: not added. Wrong prepositions are too rare in these texts for a separate checker to pay off. The fixed ones fit the dictionary.
+
+## Rules from the two model tests (2026-12-25)
+- calques.tsv, 6 new. Preposition finds, source `claude`: "förståelse till", "beroende från", "kommer tillbaka för mer", "är en resa av", "jobba om jobb"; one hit in 3 million words each of news and blogs ("beroende från", blogs).
+- "för närvarande" is `style`, source `opus`: 19 per million words in news, 3 in blogs, 169 in web translations.
+- density.tsv, 2 new. Texts flagged, seen translated / seen native / held-out translated / held-out native: "säkerställa" 13 of 48 / 0 of 14 / 1 of 10 / 0 of 11, "din/ditt/dina" 13 / 0 / 3 / 1. Limits were set on the seen texts.
+- Left out: "det finns" (native text has it as often as translated), "förmodligen" and "naturligtvis" (three times as common or less in web translations, no clear difference in the articles), "beroende för" and "information för" (often correct).
