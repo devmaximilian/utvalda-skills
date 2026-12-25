@@ -206,3 +206,23 @@ Verdict: not added. Wrong prepositions are too rare in these texts for a separat
 Approved by the native speaker: 14 warnings that native text triggers about as often as translated text, or more, are now `style`: landar på, X år gammal, symptom, på vägen, faktiskt, verkligen, exakt det/så/vad, en av världens mest, under perioden, från och med 1, startar upp, rakt igenom, kommer att åka/börja, tar plats.
 Effect: 90 of 109 judged phrases still give a warning (103 before; the other 13 now give a style hint). Hits per 1,000 words in native texts fell (seen 0.96 to 0.53, held-out 0.89 to 0.78), but held-out separation fell from 0.95 to 0.86. Likely part of the cause: "verkligen" and "faktiskt" are common in native blogs, but in the seen articles they are 7 and 2.5 times as common in the translated ones (48 against 3 hits, 34 against 6, in 135,000 and 63,000 words).
 "verkligen" and "faktiskt" also got a density limit: 3 times and more than 0.9 per 1,000 words. Seen articles flagged: 5 and 4 of 48 translated, 0 of 14 native. Personal blogs use both a lot: about 15% of 1,500-word pieces have three or more.
+
+## Sentence-pattern model (2026-12-25)
+Idea: replace content words with their type and form, keep the small words ("VERB din NOUN för att VERB din NOUN"), and learn which patterns translated text overuses. Linear model over runs of 1 to 4 such units, scored on passages of about 200 words. Tagger: spaCy `sv_core_news_sm`.
+Training: about 9,400 translated passages (web translations from CCAligned, round-trip machine translation) and 9,400 native ones (17 agency sites, 37 company sites, news, blogs, Wikipedia without the benchmark articles, and the originals of the round trips; some repeated to balance the mix). Kept out: 5 agency sites, 6 company sites, all benchmark articles. The alarm level is set so that 5% of a native development set is flagged.
+
+| Test | Density rules | Patterns | Same model with all words |
+|---|---|---|---|
+| Held-out articles, passages, AUC | 0.70 | 0.86 | 0.93 |
+| Held-out translated passages flagged | 16% | 65% | 79% |
+| Native passages flagged: unseen agencies | 3% | 3% | 6% |
+| Native passages flagged: unseen companies | 9% | 13% | 17% |
+| Native passages flagged: held-out articles | 2% | 14% | 7% |
+| LiU, machine against human translation, 14 sentences, AUC | 0.59 | 0.66 | 0.72 |
+| LiU, GPT against human translation, 14 sentences, AUC | 0.58 | 0.60 | 0.59 |
+
+- A first version without company sites and Wikipedia flagged 42% of the native passages in the seen articles. The native side has to cover the kind of text that is checked.
+- Overused in translations: "kommer att", "denna/detta" + noun, "vi/vår/våra", "alla", "den" + adjective, "att" + infinitive, two bare nouns in a row, lists of nouns.
+- Underused, which no fixed rule can see: "ska", "man", "ju", "då", "får", "alltså", other adverbs, nouns in the definite form.
+- Some company pages may themselves be translated or follow English models; not checked.
+Verdict: the patterns carry a signal the rules miss, but one in seven or eight native company and article passages is flagged, and nothing here shows that it works on AI-written Swedish. Not added to the skill.
