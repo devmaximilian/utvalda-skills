@@ -201,3 +201,6 @@ Verdict: not added. Wrong prepositions are too rare in these texts for a separat
 - "för närvarande" is `style`, source `opus`: 19 per million words in news, 3 in blogs, 169 in web translations.
 - density.tsv, 2 new. Texts flagged, seen translated / seen native / held-out translated / held-out native: "säkerställa" 13 of 48 / 0 of 14 / 1 of 10 / 0 of 11, "din/ditt/dina" 13 / 0 / 3 / 1. Limits were set on the seen texts.
 - Left out: "det finns" (native text has it as often as translated), "förmodligen" and "naturligtvis" (three times as common or less in web translations, no clear difference in the articles), "beroende för" and "information för" (often correct).
+
+## Noisy warnings moved to style (2026-12-25)
+Approved by the native speaker: 14 warnings that native text triggers about as often as translated text, or more, are now `style`: landar på, X år gammal, symptom, på vägen, faktiskt, verkligen, exakt det/så/vad, en av världens mest, under perioden, från och med 1, startar upp, rakt igenom, kommer att åka/börja, tar plats.
