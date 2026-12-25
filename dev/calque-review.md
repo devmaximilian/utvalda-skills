@@ -204,3 +204,4 @@ Verdict: not added. Wrong prepositions are too rare in these texts for a separat
 
 ## Noisy warnings moved to style (2026-12-25)
 Approved by the native speaker: 14 warnings that native text triggers about as often as translated text, or more, are now `style`: landar på, X år gammal, symptom, på vägen, faktiskt, verkligen, exakt det/så/vad, en av världens mest, under perioden, från och med 1, startar upp, rakt igenom, kommer att åka/börja, tar plats.
+Effect: 90 of 109 judged phrases still give a warning (103 before; the other 13 now give a style hint). Hits per 1,000 words in native texts fell (seen 0.96 to 0.53, held-out 0.89 to 0.78), but held-out separation fell from 0.95 to 0.86. Likely part of the cause: "verkligen" and "faktiskt" are common in native blogs, but in the seen articles they are 7 and 2.5 times as common in the translated ones (48 against 3 hits, 34 against 6, in 135,000 and 63,000 words).
