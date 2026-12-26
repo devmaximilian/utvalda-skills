@@ -226,3 +226,22 @@ Training: about 9,400 translated passages (web translations from CCAligned, roun
 - Underused, which no fixed rule can see: "ska", "man", "ju", "då", "får", "alltså", other adverbs, nouns in the definite form.
 - Some company pages may themselves be translated or follow English models; not checked.
 Verdict: the patterns carry a signal the rules miss, but one in seven or eight native company and article passages is flagged, and nothing here shows that it works on AI-written Swedish. Not added to the skill.
+
+## Neural model from scratch (2026-12-26)
+Question: does a small neural network beat the word model above? No pretrained base: its own tokenizer (24,000 pieces) and an 8-layer transformer encoder (38 million parameters), first taught Swedish by guessing hidden words in about 650 million tokens of Wikipedia, FineWeb-2 and Språkbanken text, then trained to separate passages of 200 to 256 tokens. Training passages: 160,000 native (Wikipedia, FineWeb-2) against 110,000 translated (machine translation and round trips with opus-mt and m2m100, 3,900 texts translated or written by a local LLM). The alarm level is set so that 5% of a native development set is flagged; the same sites and articles as above were kept out.
+
+| Test | Word model (above) | Neural model |
+|---|---|---|
+| Held-out articles, passages, AUC | 0.93 | 0.92 |
+| Held-out articles, whole texts, AUC | | 0.97 |
+| Held-out translated passages flagged | 79% | 72% |
+| Native passages flagged: unseen agencies | 6% | 7% |
+| Native passages flagged: unseen companies | 17% | 10% |
+| Native passages flagged: held-out articles | 7% | 2% |
+| LiU, machine against human translation, 14 sentences, AUC | 0.72 | 0.76 |
+| LiU, GPT against human translation, 14 sentences, AUC | 0.59 | 0.57 |
+
+- Its own test split, the same kind of text as training: 5.6% native flagged, 87% to 100% of each translated kind caught.
+- Most flagged native sites, all pages: Folkhälsomyndigheten 20% of 2,816 passages; pharmacy shops (Kronans Apotek 60% of 268), whose product texts may themselves be translated (not checked).
+- It flags far fewer native company and article passages than the word model, but catches fewer translated passages, and it does no better on GPT translations: the translated training side is mostly older machine translation.
+Verdict: misses two of the four targets (translated caught, unseen agencies). Not added to the skill.
