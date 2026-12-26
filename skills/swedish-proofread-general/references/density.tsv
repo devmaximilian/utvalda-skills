@@ -1,0 +1,16 @@
+name	pattern	min_count	max_per_1000	fix
+hjälper dig att	\bhjälp(a|er|te)? (dig|er|dem|oss|företag|teamet) (med )?att\b	3	1	use the verb alone: "X sparar tid", "med X kan du"
+se till att	\bse(r)? till att\b	3	1.2	say the action itself: "Kontrollera", "Spara"
+så att du	\bså att (du|ni)\b	3	1.8	split the sentence, or cut the purpose
+när det gäller	\bnär det gäller\b	3	1	use a preposition: "i", "för", "om"
+oavsett om	\boavsett (om|vad|hur|var|vilken)\b	3	1	cut, or keep one
+kommer att	\bkommer (\w+ )?att\b	3	2	present tense
+gör det möjligt/enkelt	\b(gör|göra) det (\w+ )?(möjligt|enkelt|enklare|lätt|lättare)\b	3	0.5	"då kan du", or the verb alone
+genom att	\bgenom att\b	3	2	start with what the reader does; split the sentence
+för att	\bför att\b	8	9	plain infinitive or a new sentence
+effektiv	\beffektiv\w*	3	2	say what gets faster, cheaper or simpler
+samt	\bsamt\b	3	2	"och"
+säkerställa	\bsäkerställ\w*	3	1	"se till att" once, or say what is done: "kontrollera", "skydda"
+din/ditt/dina	\b(din|ditt|dina)\b	8	22	bare or definite form: "öppna filen", not "öppna din fil"
+verkligen	\bverkligen\b	3	0.9	cut, or keep the one that matters
+faktiskt	\bfaktiskt\b	3	0.9	cut, or keep the one that matters

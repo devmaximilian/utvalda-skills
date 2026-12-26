@@ -28,6 +28,7 @@ For every sentence, ask: would a Swede writing from scratch, who had never seen 
 - **Swedish words, except the field's own terms.** Replace an English word or a Swedish verb made from one ("feedback", "supporta") when Swedish has a word with the same meaning. In technical and professional text, the term the field uses in writing wins: keep "workshop", "pipeline", "release", "tenant", "implementera", "on-premise" and "Q2" where practitioners use them. When no Swedish word exists, use the established loan in Swedish spelling ("mejl", "mejla", "deadline"). See the lists in part 3.
 - **Compounds are one word.** A split compound (särskrivning) changes the meaning and is the error Swedes notice most: "sjuksköterska", not "sjuk sköterska" (a nurse who is ill); "rökfritt", not "rök fritt"; "prishöjning".
 - **No Oxford comma.** Never a comma before "och", "eller" or "samt" in a list: "lån, avgifter och skatter".
+- **Don't tack on information with ", med ...".** Not "Filer lagras krypterade, med nycklar hanterade av Microsoft" (English "with keys managed by") but "Filerna lagras krypterade. Microsoft hanterar nycklarna." Where "med" belongs to the sentence, drop the comma: "en stad med omkring 70 museer". An inserted phrase in the middle is fine: "Hotellet, med anor från 1899, är".
 - **Capital letter only where Swedish needs one.** Only the first word of a title or multi-word name: "Sagan om ringen", "Förenta nationerna", "Svenska kyrkan". Product and brand names keep their official form: "Azure DevOps", "SharePoint". Weekdays, months, languages, nationalities and Swedish job titles are lower case; an English job title keeps its form ("Lead Cloud Architect"). No capital after a colon unless a full sentence follows.
 - **No apostrophe, ever.** Genitive takes a plain -s: "Annas café", "Bolagsverkets"; no extra -s after a name ending in s: "Lars lägenhet". An ending on an abbreviation or numeral takes a colon: "EU:s", "SMS:et", "USB:er", "3:e". A compound with an abbreviation or numeral takes a hyphen: "K3-regler", "1990-talet".
 
@@ -46,6 +47,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - **Say the link between sentences** in running prose: "Därför", "alltså", "däremot", "dessutom", rather than semicolons or unlinked sentences.
 - **A request is friendly and comes first**: "Hör gärna av dig om du hittar ett fel." A caveat is a plain imperative: "Kontrollera viktiga uppgifter mot originalet." Swedish has no "please".
 - **Generic statements in indefinite singular**: "Ett företag med lån betalar ränta."
+- **Definite form only when the noun must be specific.** English "the" does not map to Swedish "-en/-et": check every definite noun and use the bare or indefinite form unless the text points at one known thing. "Utredning pågår", not "Utredningen pågår"; "Gång- och cykeltrafik leds om". Cut the noun entirely when the reader already has it.
 - **Present tense for the future**; "kommer att" only for prediction. "Ska" for a plan or decision is not future tense; keep it.
 - **Headings**: a short noun phrase, capital on the first word only, no full stop.
 
@@ -86,7 +88,7 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - över tid → med tiden, genom åren; i slutändan → till slut; i slutet av dagen → när allt kommer omkring
 - baserat på → utifrån, enligt; ha en påverkan på → påverka; göra ett beslut → fatta beslut
 - adressera ett problem → ta itu med; det gör sense → det är rimligt, det stämmer
-- fixat ett problem där → rättat ett fel som; vi strävar efter → vi vill, vi försöker; arbeta nära → arbeta tätt med
+- fixat ett problem där → rättat ett fel som; vi strävar efter → vi vill, vi försöker
 - i vila, under överföring (at rest, in transit) → när de lagras, när de skickas
 - nå ut till → kontakta, höra av sig till; låt mig veta → säg till, hör av dig
 - ta till nästa nivå → say what improves; designad för → gjord för, byggd för
@@ -99,7 +101,9 @@ These fit reports, documents and informational web pages. In emails, chat, UI te
 - jobba full tid, part time → jobba heltid, deltid
 - så kort jag kan (as short as I can) → i korthet, kortfattat, så kort som möjligt; "så kort jag kan" is not a correct clause in Swedish
 - betala efter X (pay according to X) → make the cause the subject: "Temperaturen påverkar inte vad någon betalar", not "Ingen betalar efter sin temperatur"
-- jag är ledsen (apology) → förlåt, tyvärr, jag beklagar; du är välkommen (reply to thanks) → varsågod, ingen orsak
+- jag är ledsen (apology; means sad, or very formal) → förlåt, tyvärr, jag beklagar, "Ledsen att jag inte svarade" (casual); du är välkommen (reply to thanks) → varsågod, ingen orsak
+
+Native-speaker corrections and calques from published sources are collected in references/calques.tsv (see the source column); run `python3 references/check.py FILE` for a static pass (error = always wrong, warn = check in context, style = minor and common in native text too, including officialese, density = fine once but repeated too often in this text; limits in references/density.tsv). A clean run does not mean the text is clean.
 
 **English words and Swenglish verbs** (tell → usually better, unless the field uses the English term; see part 1)
 - feedback, input → återkoppling, synpunkter; issue → problem, fråga, ärende; case → fall, ärende
@@ -126,7 +130,7 @@ Keep an English term when the field has no Swedish one or Swedes in the field wr
 - "18 november 2026" in text, "2026-11-18" alone, never "November 18, 2026". No ordinal in a date: "20 december" or "den 20 december", not "20:e december". 24-hour clock: "kl. 15.00", not "3 PM"; "kl. 9.45".
 - Ranges with an en dash, no spaces: "2019–2024". A spaced en dash (tankstreck) for an aside or explanation is correct: "Prova gratis i 30 dagar – inget kort." No em dash. Minus is "−".
 - Quotation marks ”like this”.
-- No comma after a short opening adverbial or before an "att"-clause. A comma before "men", "för", "så" (meaning therefore) and "annars" when they join two main clauses, also in chat and notes: "Han är sjuk i dag, så vi löser det själva." A "vilket"-clause about the whole sentence takes a comma. A comma after a name used to address someone: "Kalle och Sara, kan ni ...".
+- No comma after a short opening adverbial or before an "att"-clause. A comma before "men", "för", "så" (meaning therefore) and "annars" when they join two main clauses, also in chat and notes: "Han är sjuk i dag, så vi löser det själva." No comma before "och", not even between two main clauses or before the last list item: join with a bare "och" or end the sentence and start a new one. A "vilket"-clause about the whole sentence takes a comma. A comma after a name used to address someone: "Kalle och Sara, kan ni ...".
 - "var" position, "vart" direction; "före" + noun, "innan" + clause.
 - Prefer two words in "i dag", "i morgon", "i går", "i stället", "i gång", and keep one form throughout. Chat written by a person may keep "idag".
 - A multi-word expression as the first part of a compound takes a hyphen only before the last part: "hub and spoke-topologi", "change request-process".

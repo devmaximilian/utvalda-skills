@@ -1,0 +1,93 @@
+severity	pattern	fix	reason	source
+warn	^\S+( \S+)? har definierats$	Vad är nätfiske?	mistranslated heading "Phishing defined"	candidate
+warn	\bhåll(a|er)? (dig|sig|er) informera(d|de)\b	följa, hålla sig uppdaterad	calque of "stay informed"	candidate
+warn	\bär utforma(d|t|de) för att\b	ska, or the verb alone	calque of "is designed to"	candidate
+warn	\bbrett spektrum av\b	många, många olika	calque of "a wide range of"	candidate
+warn	\bbred uppsättning\b	många	calque of "a broad set of"	candidate
+warn	\ben mängd olika\b	många olika	calque of "a variety of"	candidate
+warn	\bindivider\b	personer, människor	calque of "individuals"	candidate
+warn	\bi ett försök att\b	för att	calque of "in an attempt to"	candidate
+warn	\bnegativ inverkan på\b	skada, försämra	calque of "negative impact on"	candidate
+warn	\blär dig mer om\b	läs mer om	calque of "learn more about"	candidate
+warn	\bpassar dina (\w+ )?(behov|mål)\b	som passar dig	calque of "fits your needs"	candidate
+warn	\butför(a|de)? (\w+ ){0,2}forskning om\b	ta reda på, undersöka	calque of "do research on" outside science	candidate
+warn	\btill hjälp\?	Hade du nytta av sidan?	calque of "Was this page helpful?"	candidate
+warn	\bmöjliggör(a|s)?\b	"gör att", "så att ... kan"	calque of "enables"	candidate
+warn	\brobust(a)?\b	tillförlitlig, stabil	calque of "robust" for abstract things	candidate
+warn	\bmed självförtroende\b	tryggt, or cut (fine about people)	calque of "with confidence"	candidate
+warn	\bväck(a|er)? (\w+ ){0,3}till liv\b	förverkliga dina idéer	calque of "bring ... to life"	candidate
+warn	\bmed (?!det |detta )(\w+ ){1,3}i åtanke\b	byggt för, anpassat för	calque of "with ... in mind"	candidate
+warn	\b(utnyttja|kombinera|använd|med) (\w+ ){0,3}kraften i\b	use the thing directly: "Använd AI för att ..."	calque of "the power of"	candidate
+warn	\bengagerande\b	say why it holds attention	calque of "engaging"	candidate
+warn	\bdriva tillväxt\b	växa, öka försäljningen	calque of "drive growth"	candidate
+warn	^Upplev\b	Prova, Testa	calque of "Experience [product]"	candidate
+warn	\b(ligga|hålla dig|håll dig) på topp\b	ha koll, hinna med	calque of "stay on top"	candidate
+warn	\bvar som helst, när som helst\b	var och när du vill	calque of "anywhere, anytime"	candidate
+warn	\ballt på ett (och samma )?ställe\b	cut, or say what is collected	calque of "all in one place"	candidate
+warn	\bfinns här för dig\b	hör av dig om du behöver hjälp	calque of "here for you"	candidate
+warn	\b(online|global |digital |stark )närvaro\b	finnas på nätet, finnas i flera länder	calque of "presence"	candidate
+warn	\bhjälper (dig|er|oss|företag|till|teamet) att\b	the verb alone: "X skyddar", "med X kan du"	calque of "helps you to"	candidate
+warn	\bföremål för\b	omfattas av, gäller	calque of "is subject to"	candidate
+warn	\bförlita(r)? sig på\b	använda, lita på	calque of "rely on"	candidate
+warn	\boöverträffa(d|t|de)\b	cut, or give a figure	calque of "unmatched"	candidate
+warn	\bdriv(s|et|na|en) av AI\b|\bAI-driv(en|et|na)\b	med AI, som använder AI	calque of "AI-powered"	candidate
+warn	\bför att matcha\b	som passar	calque of "to match"	candidate
+warn	\bdyk(a|er)? djupare i\b	titta närmare på, läsa mer om	calque of "dive deeper into"	candidate
+warn	\bfrån dag ett\b	från början, från första dagen	calque of "from day one"	candidate
+warn	\bopererar (på|inom|i)\b	arbetar, finns, är verksam	calque of "operate on/in"	candidate
+warn	\bi hjärtat av\b	mitt i	calque of "in the heart of"	candidate
+warn	\bfördjupa dig i\b	läs mer om, upptäck	calque of "immerse yourself in"	candidate
+warn	\bhisnande (vy|utsikt|natur)	vacker, or describe it	calque of "breathtaking"	candidate
+warn	\ben (\w+ )?blandning av \w+ \w+ och modern	describe the place	calque of "a blend of historic charm and modern"	candidate
+warn	\bkomplett med\b	med	calque of "complete with"	candidate
+warn	\bbege(r)? dig till\b	gå till, åk till	calque of "head to"	candidate
+warn	\bvilket (säkerställer|garanterar|gör det till)\b	new sentence, or "så att"	calque of ", ensuring / making it"	candidate
+warn	\bproffstips\b	tips	calque of "pro tip"	candidate
+warn	\brevolutionera(r|t|de)?\b	say what changed	calque of "revolutionize"	candidate
+warn	\bsätt(a|er) tonen\b	ge ett första intryck	calque of "set the tone"	candidate
+warn	\b(är|var) nyckeln till\b	det viktigaste för	calque of "is the key to"	candidate
+warn	\bmindre är mer\b	håll det enkelt	calque of "less is more"	candidate
+warn	\bkämpar med\b	har svårt att, har problem med	calque of "struggle with"	candidate
+warn	\b\w*(mat|shopping|musik|konst)scen(en)?\b	name what is there: "många bra restauranger"	calque of "food scene"	candidate
+warn	\bkickstarta\b	komma i gång med	calque of "kickstart"	candidate
+warn	\bföreställ dig\b	tänk dig, or cut	calque of "imagine"	candidate
+warn	\bta(r)? det första steget\b	börja	calque of "take the first step"	candidate
+warn	\bkraftfull(t|a)? (verktyg\w*|funktion\w*|sätt|plattform\w*|mall\w*|strategi\w*|princip\w*)\b	bra, effektiv, or say what it does	calque of "powerful tool"	candidate
+warn	\bhandlar inte (bara |enbart )?om [^.]{3,90}(, utan|\. det handlar)	state the positive claim	calque of "it's not about X, it's about Y"	candidate
+warn	\bnavigera (i|genom)\b	klara, hitta rätt i	calque of "navigate" for abstract things	candidate
+warn	\bvilket gör det (enkelt|enklare|lätt|lättare|möjligt)\b	"så att du lätt kan"	calque of ", which makes it easy"	candidate
+warn	\bdetta (hjälper|säkerställer|gör|innebär|förbättrar)\b	det, or join the sentences	calque of "This helps ..."	candidate
+warn	\bär avgörande för\b	behövs för, är viktigt för	calque of "is crucial for"	candidate
+warn	\boavsett om (du|det|ni) (?!är)	cut, or name the cases	calque of "Whether you ..."	candidate
+warn	\beliminera(r|t)?\b	ta bort, slippa	calque of "eliminate"	candidate
+warn	\bimplementera(r|t)?\b	införa, börja med	calque of "implement"	candidate
+warn	\bbanbrytande\b	ny, or say what is new	calque of "groundbreaking"	candidate
+warn	\bkonversationer\b	samtal	calque of "conversations"	candidate
+warn	\buppslukande\b	say what it is like	calque of "immersive"	candidate
+warn	\bpå rätt spår\b	enligt plan	calque of "on track"	candidate
+warn	\bfå (det|arbetet|jobbet) gjort\b	bli klar med	calque of "get it done"	candidate
+warn	\bskala upp\b	växa, utöka	calque of "scale up"	candidate
+warn	\bvem (skulle|vill|gillar) inte\b	cut	calque of "who doesn't want ..."	candidate
+warn	\bunika behov\b	vad du behöver	calque of "unique needs"	candidate
+warn	\b(går|gå|gick|är|blir) live\b	öppnar, lanseras	"go live"	candidate
+warn	\bfaktum är att\b	cut it	overuse of "in fact"; also normal Swedish	candidate
+warn	\barbetsbelastningar(na)?\b	system, laster	"workloads" in IT; vendors use it as a term	candidate
+warn	\bsom ett proffs\b	cut it	calque of "like a pro"	candidate
+warn	\bförutsättningar(na)? för framgång\b	goda förutsättningar	calque of "set up for success"	candidate
+warn	\bdramatiskt (påverka|öka|förbättra|minska)\w*	kraftigt	calque of "dramatically"	candidate
+warn	\bett övertygande argument för\b	talar för	calque of "a compelling case for"	candidate
+warn	\b(öka|ökar|minskar?) oddsen att\b	risken, chansen	calque of "increase the odds"	candidate
+warn	\bspendera(r|t|de)?\b	lägga, använda, tillbringa	"spend"; established but loan-like	candidate
+warn	\bkritiska? (funktion|beslut|teknik|lucka|luckor)\w*	viktig, avgörande	"critical" in the sense of important	candidate
+warn	\bta(r|git)? itu med\b	åtgärda, lösa	good Swedish, but 23 to 142 per million words in translations against 1 in agency text	candidate
+warn	\bspela(r|t|de)? en (\w+ )?roll\b	har betydelse för	correct, but 2 to 14 times as common in translated text	candidate
+warn	\bi (våra|deras|era) liv\b	i livet	calque of "in our lives"; can be right	candidate
+warn	\b(tog|tar) plats (i|på|under|den)\b	ägde rum	calque of "take place"; right about sitting down	candidate
+warn	\ben uppsättning\b	flera, ett antal	calque of "a set of"; right about a set	candidate
+warn	\ben integrerad del av\b	en naturlig del av, en viktig del av	calque of "an integral part of"	candidate
+warn	\bom du letar efter\b|\bletar du efter\b	söker du, vill du ha	"are you looking for"; ad language, 38 against 1 per million words	candidate
+warn	\b(brett|stort) (utbud|urval|sortiment) av\b	många, mycket att välja på	"a wide range of"; correct, but 20 times as common in translated text	candidate
+warn	\blätt(a)? att använda\b|\benke(l|lt|la) att använda\b	lättanvänd	"easy to use"; correct, but 18 times as common in translated text	candidate
+warn	\bfrån tid till annan\b	då och då	"from time to time"; an established Swedish phrase, but 8 against 0.2 per million words	candidate
+warn	\bett team av\b	flera, en grupp	"a team of"; 9 against 0.3 per million words	candidate
+warn	\bi förenta staterna\b	i USA	"the United States"; formal Swedish	candidate

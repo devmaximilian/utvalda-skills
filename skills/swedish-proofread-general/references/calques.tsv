@@ -1,0 +1,307 @@
+severity	pattern	fix	reason	source
+error	så (kort|snabbt|enkelt|tydligt) (jag|vi) kan	så kort som möjligt, i korthet, kortfattat	not a correct clause; needs "som möjligt"	native
+warn	betala[rs]? efter	make the cause the subject: "Temperaturen påverkar inte vad någon betalar"	preposition misused ("betala efter förbrukning" is fine)	native
+warn	\bi (samma|en annan|liknande) storlek	av samma storlek, lika stora	wrong preposition	native
+warn	\bbaser(as|ad|at|ade) på	kommer från, utifrån, enligt	calque of "based on"	native
+warn	den aktuella situationen	läget i dag	nominal office style	native
+warn	belåning på	(ask: preferred wording)	flagged by native speaker	native
+warn	vilket (främst |huvudsakligen )?beror på	new sentence: "Det beror främst på ..."	flagged by native speaker	native
+warn	läser av (siffrorna|uppgifterna|värdena)	hämtar, läser in	"läsa av" is for meters	native
+warn	\bvanligtvis\b	brukar + verb: "Det brukar ta några minuter"	stiff	native
+warn	\bi den här (artikeln|texten|guiden) (tittar|går|ser) vi	start with the finding	stock English opener ("In this article we take a closer look")	native
+warn	hängt med i samma takt	inte ökat lika mycket	flagged by native speaker	native
+warn	\bha[r]? tillgång till	ha: "Om du har föreningens årsredovisning"	calque of "have access to" when it means possess	native
+warn	ladda upp (den|det|dem) här\b	"på den här sidan" or a link label	ambiguous: "here" or "this one"	native
+warn	\bär (finansierade|baserade|beräknade) (med|på)	-s passive: "finansieras med"	stative participle where Swedish uses -s passive	native
+warn	\bi relation till	i förhållande till, jämföra med	calque of "in relation to"	native
+warn	\bvanligt? för [a-zåäö]+(er|ar|or|na)\b	vanligt i, vanligt bland	wrong preposition	native
+error	följa upp kring	följa upp + object: "följa upp mötet"	wrong preposition	native
+error	tveka inte att	hör gärna av dig/er	calque of "don't hesitate to"	native
+warn	\bkommer att vara (på|ledig|borta|hemma)	present tense: "Jag är på semester nästa vecka"	overuse of "kommer att" for planned events	native
+warn	\bfixa(t|de|r)? (ett|en|felet|buggen|problemet)	rätta, åtgärda	Swenglish "fixa" in written copy	native
+error	\bvi ses där\b	Vi ses! (not "Väl mött", which is disliked)	calque of "See you there"	native
+warn	planera för rätt antal	så att vi vet hur många som kommer	stiff	native
+warn	börja med att förvärma	"Sätt ugnen på 200 grader."	calque of "start by preheating"	native
+warn	låt (det|den) puttra	fräs, steka (puttra is for liquids)	wrong verb for the dish	native
+warn	växa tillsammans med oss	goda möjligheter att utvecklas	calque of "grow with us"	native
+warn	\b(du|vi|ni) kommer att (arbeta|jobba|ha|få)\b	present tense: "Du arbetar i"	overuse of "kommer att"	native
+warn	flexibel arbetsplats	flexibla arbetstider, möjlighet att jobba hemifrån	calque of "flexible workplace"	native
+warn	vara med och bygga framtidens	say what they build	empty ad phrase	native
+error	\bjag är ledsen (att|för att|över att)	Ledsen att ... (casual), Förlåt att ...; "jag är ledsen" means sad or is very formal	calque of "I'm sorry"	native
+error	\bjag är fri (efter|på|i)	Jag är tillgänglig efter fyra	calque of "I'm free"	native
+warn	kom tillbaka från (ett )?[0-9]+–[0-9]+(-underläge)?	vände 0–2 till 3–2	calque of "came back from"	native
+style	\bexakt (det|så|vad)\b	precis det, precis så	calque of "exactly"	native
+style	\bkommer (\w+ )?att (åka|lämna|resa|börja|komma)\b	present tense for scheduled events: "Nästa vecka åker klassen"	overuse of "kommer att"	native
+warn	\bkommer i (\w+ )?(färger|storlekar|modeller|varianter)	Finns i tre färger	calque of "comes in"	native
+warn	\b(dator|skärm|tv) upp till [0-9]+ tum	på upp till 15 tum	missing "på" before a measure	native
+error	låt mig veta	hör av dig, berätta	calque of "let me know"	native
+warn	det låter som att	det låter som om	"som att" after "låter"	native
+warn	hjälpa till att (lindra|minska|förbättra|förebygga)	verb alone: "kan lindra symtomen"	calque of "help to"	native
+style	\bsymptom	symtom	medical Swedish spelling	native
+error	på den (lilla|stora|dyra|billiga) sidan	ganska litet, lite för dyrt	calque of "on the small side"	native
+error	gick utöver det vanliga	gjorde allt för att	calque of "went above and beyond"	native
+error	rekommenderas starkt	rekommenderas varmt	calque of "highly recommended"	native
+warn	som ett resultat av	på grund av	calque of "as a result of"	native
+warn	på största allvar	ser allvarligt på	calque of "take this very seriously"	native
+error	glad att (kunna )?dela att	glad att berätta att	calque of "happy to share"	native
+style	på vägen\b	cut, or "under tiden"	calque of "along the way" (literal road is fine)	native
+warn	nytt kapitel som	"börjat som produktchef på"	calque of "new chapter"	native
+warn	\b\w+trafiken leds om	bare form: "Gång- och cykeltrafik leds om"	unneeded definite	native
+warn	\bbussarna på linje	"Buss 4 och 7 får tillfällig hållplats"	wordy definite; drop the article too	native
+warn	\bhur sömnen påverkar	bare form: "hur sömn påverkar minnet"	unneeded definite for a generic noun	native
+warn	\bi det här avsnittet (pratar|går|tittar)	start with the content: "Forskaren Lena Ek berättar ..."	stock opener	native
+style	\bfaktiskt\b	cut	filler from English "actually"	native
+error	\bträna(r|de)? mot (nästa|ett|sitt) (lopp|tävling)	träna inför nästa lopp	wrong preposition	native
+warn	saldot på ditt konto	Ditt saldo är nu, Nytt saldo:	wordy	native
+warn	den här transaktionen	betalningen	stiff; name the thing	native
+warn	\bskapa(t|de|r)? (en|ett) ticket	skapa ett ärende	English word (keep if the team says ticket)	native
+warn	\blagt till (loggarna|filerna|skärmdumparna)	bifogat loggar	calque of "added" + unneeded definite	native
+error	\b(vara|är|blir) en bra passform	passa bra i	calque of "a good fit"	native
+error	jag skriver för att (ansöka|söka|fråga|informera)	"Jag söker tjänsten som ..."	calque of "I'm writing to apply"	native
+warn	i min nuvarande roll	"I dag ansvarar jag för"	calque of "in my current role"	native
+warn	den bästa tiden att	imperative with time: "Plantera tulpanlökar på hösten"	calque of "the best time to"	native
+error	\bi (Gotland|Öland|Orust|Tjörn|Visingsö)\b	på Gotland	islands take "på"	native
+style	under perioden\b	på den tiden	calque of "the period"	native
+warn	\bdekorationen består av	"Skålen är dekorerad med"	nominal; make the object the subject	native
+style	, och\b	bare "och", or full stop and a new sentence	no comma before "och"	native
+warn	, med\b(?:(?!\b(?:som|vilk\w+)\b)[^,;:.!?])*\b(?:\w+(?:(?:ad|ade|erat|rd|rda|lld|llda|iven|ivet|ivna|gna|gda|kta) av|(?:ad|ade) mot)\b[^,;:.!?]*|\w+(?:ade|slagen|slaget|slagna))(?=[.!?]|\s*$)	new sentence with a verb: "Filerna lagras krypterade. Microsoft hanterar nycklarna."	calque of "with X managed by Y" tacked on at the end	native
+style	, med\b(?! (?:undantag|hänvisning|reservation)\b)[^,;:.!?]*(?=[.!?]|\s*$)	bare "med", or a new sentence	extra information tacked on after a comma	native
+warn	(neutrala|klart|färdigt?|klara) till (19|20)[0-9]{2}	senast 2030	calque of "by 2030"	native
+error	en central del av allt (vi|jag) gör	cut; say what you do	calque of "at the heart of everything we do"	native
+warn	\bunder det senaste (året|halvåret|kvartalet)	Det senaste året	calque of "over the past year"	native
+warn	\barbetar aktivt för att	verb alone: "Vi minskar ..."	filler	native
+warn	\bvänligen\b	plain imperative, "... gärna"	stiff "please"	native
+warn	en tid hos (tandläkaren|läkaren|frisören)	en tandläkartid	wordy; use a compound	native
+error	(människor|människorna|personer|personerna|folk) (jag|vi|du) vet\b	människor jag känner	"veta" is for facts, "känna" for people	native
+error	höja (våra|era) glas	Skål för brudparet!	calque of "raise our glasses"	native
+style	\b[0-9a-zåäö]+ år gamla?\b	cut "år gamla": "sedan vi var sju"	wordy	native
+style	\bverkligen\b	cut	filler from English "really"	native
+error	rekommenderar (också |även )?att (byta|köpa|använda|göra|testa)	att du byter	missing subject; calque of "recommend replacing"	native
+warn	gå(r)? vidare med (jobbet|arbetet|reparationen|beställningen)	Ska vi göra jobbet?	calque of "go ahead with"	native
+style	\blandar på\b	Det kostar totalt	colloquial	native
+style	\brakt igenom\b	hela vägen, genomgående	calque of "throughout"	native
+error	stannat kvar hos mig	"slutet har jag tänkt på i flera dagar"	calque of "stayed with me"	native
+error	kommer att bli (kontaktad|kontaktade|uppringd|informerad)	Vi kontaktar dig	passive + "kommer att"; make the actor the subject	native
+warn	\bmestadels\b	mest	stiff	native
+warn	temperaturen ligger (runt|på|kring)	Det blir runt 12 grader	nominal; "det blir"	native
+error	alla tips uppskattas	Tacksam för tips!	calque of "all tips appreciated"	native
+error	gått igenom något (liknande|sådant)	varit med om något liknande	calque of "gone through"	native
+warn	\b(son|dotter|barn) på [0-9]+ år	Vår fyraåring	calque of "son of 4 years"; use a compound	native
+warn	försenat i (nästan |ungefär )?\w+ (timmar|minuter)	"var nästan fem timmar försenat"	calque of "delayed for"	native
+warn	utan att (vi|jag) fick någon	"och vi fick ingen information"	calque of "without any"	native
+warn	för extra (krisp|krispighet|smak|crunch)	"Med friterad lök på toppen"	calque of "for extra crunch"	native
+warn	på begäran	"Finns även glutenfri"	calque of "on request"	native
+warn	\bserverad med\b	"med" alone on menus	menu calque of "served with"	native
+warn	varit med på (\w+ )?(lista|listan|världsarvslista)	står på listan; är världsarv sedan	wrong verb	native
+style	\ben av (Sveriges|Europas|världens) (bäst|mest|största)	en av de bäst bevarade ... i Sverige	genitive calque	native
+warn	^(För att|När du|Om du|Innan du)[^,.]{3,60}, (kör|klicka|välj|committa|öppna|tryck|skriv|gå|pusha)\b	imperative first: "Kör följande kommando för att skapa en ny gren"	English clause order with comma	native
+warn	\bmatavfallet blir\b	bare form: "Matavfall blir biogas"	unneeded definite for a generic noun	native
+style	\bfrån och med [0-9]+	"Från den 1 januari"	wordy	native
+warn	hoppas (att )?vi kan ses snart igen	Vi ses snart hoppas jag!	calque of "hope we can meet again soon"	native
+warn	tack så mycket för inbjudan	Tack för inbjudan!	wordy	native
+warn	med normal användning	vid normal användning	wrong preposition	native
+error	(kameran|datorn|telefonen|motorn|appen) presterar	say what it does: "tar bra bilder"	calque of "performs"	native
+warn	har svårt i (mörker|kyla|motljus)	sämre i mörker	calque of "struggles in"	native
+error	för vad (man|du) får	cut: "Priset är högt."	calque of "for what you get"	native
+warn	\bspender(a|ar|ade|at) (\w+ )*(tid|tiden|dagar|timmar|veckor)	tillbringa, vara, ägna tid åt	rejected by native reviewer, but accepted by SAOL and Språktidningen	native+uu
+warn	\bmöt(a|er|te|t) upp (honom|henne|dem|dig|mig|er|oss)\b	möta, träffa	calque of "meet up with"	uu
+style	\bta(r|git)? plats\b	äga rum, ske (when it means "happen")	calque of "take place"	uu
+warn	\bför en anledning\b	av en anledning, det finns ett skäl	calque of "for a reason"	uu
+warn	\bkollektion av\b	samling (except clothes)	calque of "collection of"	uu
+warn	\bför exempel\b(?! på)	till exempel	calque of "for example"	uu
+error	\bför din information\b	drop, or "bara så att du vet"	calque of "for your information"	uu
+warn	\bför en stund\b(?! sedan| sen)	en stund	calque of "for a while"	uu
+warn	\bgör(a|)? (en )?(stor )?skillnad\b(?! på| mellan| i )	spela roll, ha betydelse	calque of "make a difference"	uu
+error	\bfå det över med\b	få det överstökat	calque of "get it over with"	uu
+warn	\berkän(na|ner|de|t) till\b	erkänna + object: "erkänna brottet"	calque of "confess to"	uu
+error	\bintresserade? i\b(?! (dag|går|morgon|natt|kväll|år|så fall|stället))	intresserad av	calque of "interested in"	uu
+warn	\bden senaste teknologin\b	den senaste tekniken	calque of "technology"	uu
+error	\bigen och igen\b	om och om igen, gång på gång	calque of "again and again"	uu
+error	\bdet var allt för nu\b	det var allt för den här gången	calque of "that's all for now"	spraktidningen
+warn	\b(inte bekväm|obekväm) med\b	"Det känns inte bra", trivs inte med	calque of "not comfortable with"	spraktidningen
+error	\bfå huvudet runt\b	förstå, begripa	calque of "get your head around"	ulingo
+warn	\bspirituell	andlig ("spirituell" means witty)	false friend	elbrundino
+warn	\bdedikera(t|de|d) (team|medarbetare|personal)	engagerad, särskild	calque of "dedicated"	elbrundino
+style	\bstart(a|ar|ade|at) upp\b	starta	calque of "start up"	elbrundino
+warn	\binte bara\b[^.]{3,80}\butan (också|även)\b	say the second point directly	overused in AI text	m3
+error	\bkonfigurera(r)? dig för framgång	"ge dig goda förutsättningar", or cut	calque of "set you up for success"	claude
+error	\banrop till åtgärd(er)?\b	uppmaning	calque of "call to action"	claude
+warn	^Viktiga (insikter|lärdomar)$	Sammanfattning, I korthet	calque of heading "Key takeaways"	claude
+warn	\bfå(r)? mer gjort\b	hinna mer	calque of "get more done"	claude
+warn	\buppnå mer\b	hinna mer, or say what	calque of "achieve more"	claude
+warn	\b(säker|säkra) online\b	skydda dig på nätet	calque of "stay safe online"	claude
+warn	\boavsett om du är\b	name the readers, or cut	calque of opener "Whether you're a ..."	claude
+warn	\bsömlös(t|a)?\b	smidig, utan avbrott	calque of "seamless"	claude
+warn	\b(produktiv|skräddarsydd|förbättrad) upplevelse\b	say what works better	calque of "experience" in marketing	claude
+warn	\bagerar? (\w+ )?värd för\b	driva, lagra	calque of "host"	claude
+warn	\bexempel inkluderar\b	till exempel	calque of "examples include"	claude
+warn	\bvärdefulla insikter\b	say what the reader learns	calque of "valuable insights"	claude
+error	\benda källa(n)? till sanning(en)?\b	en samlad källa, "allt finns på ett ställe"	calque of "single source of truth"	claude
+error	\bgör dig redo för affärer\b	börja sälja	calque of "get ready for business"	claude
+warn	\ben plats att växa på\b	cut	calque of "a place to grow"	claude
+warn	\bmed ro i sinnet\b	tryggt, utan att oroa dig	calque of "with peace of mind"	claude
+warn	\btom duk\b	börja från noll	calque of "blank canvas"	claude
+warn	\bfrån scratch\b	från början, från grunden	calque of "from scratch"	claude
+warn	\bfrigör(a)? (din |er |sin )?(potential|möjligheter)	say what becomes possible	calque of "unlock your potential"	claude
+warn	\btill nästa nivå\b	say what improves	calque of "to the next level"	claude
+warn	\bdela (din|er|sin) berättelse\b	berätta om	calque of "share your story"	claude
+warn	\bgör(a)? (du |ni )?anspråk på erbjudande	hämta erbjudandet, använda erbjudandet	calque of "claim the offer"	claude
+warn	\bredo att konvertera\b	redo att köpa	calque of "ready to convert"	claude
+warn	\blevererar? en (\w+ ){0,2}\w*upplevelse\b	say what works well	calque of "deliver an experience"	claude
+warn	\b(betalnings|kassa|boknings|commerce-)upplevelse	betalning, kassa, bokning	calque of "checkout experience"	claude
+warn	\b(håll|hålla) (dig|sig) organisera(d|de)\b	hålla ordning	calque of "stay organized"	claude
+warn	\bfå(r)? saker gjorda\b	få något gjort	calque of "get things done"	claude
+warn	\bförbli ansluten\b	ha kontakt, vara uppkopplad	calque of "stay connected"	claude
+warn	\b(detta|dessa|det) inkluderar\b	hit räknas, till exempel	calque of "this includes"	claude
+error	\bmåste-se\b	värd ett besök, "missa inte"	calque of "must-see"	claude
+error	\bväxa (min|din|er|sin|vår|mitt|ditt|ert|sitt|vårt) (webbplats|blogg|företag|verksamhet|kundbas|varumärke|butik)\b	utveckla; få bloggen att växa	calque of transitive "grow your business"	claude
+warn	\blåt oss (dyka|utforska|gå igenom|komma igång|börja)\b	start with the content	opener "let's dive in / explore"	claude
+warn	\bdet är viktigt att (notera|komma ihåg|förstå)\b	cut it, or "Tänk på att ..."	calque of "it is important to note"	claude
+warn	^redo att [^.?!]*\?	cut, or name the action: "Boka en kurs"	calque of "Ready to ...?"	claude
+warn	\bmed det sagt\b	men, samtidigt	calque of "that said"	claude
+warn	\bhär är varför\b	därför	calque of "here's why"	claude
+warn	\bdet är (där|här) [^.,]{1,40} kommer in( i bilden)?\b	say what it does	calque of "that's where X comes in"	claude
+warn	\bär (numera |också |även )?hem (till|för|åt)\b	här finns, rymmer	calque of "is home to"	claude
+warn	\bhöj(a|er)? (din|ditt|er) (\w+ )?\w*(upplevelse|stil|vardag|hem)\b	say what gets better	calque of "elevate your"	claude
+warn	\b(din|min|er) (blogg|tränings|viktminsknings|hälso|karriär|krypto|dyk|lärande)resa\b	cut "resa": "när du bloggar"	calque of "your ... journey"	claude
+warn	\bgör(a)? (det|den|dem) live\b	publicera	calque of "make it live"	claude
+warn	\bkliv(a)? in i en värld\b	cut	calque of "step into a world of"	claude
+warn	\bett nav (av|för aktivitet)\b	här händer det mycket, samlingsplats	calque of "a hub of"	claude
+warn	\b(få|får|ge|ger dig) en smak av\b	prova på, få en bild av	calque of "get a taste of"	claude
+warn	\bbringa(r)? (en )?känsla\b	kännas, ge en känsla	calque of "bring a sense of"	claude
+warn	\bgrabba(r)? [^.]{0,20}uppmärksamhet	fånga uppmärksamheten	calque of "grab attention"	claude
+warn	\b(aktiv|passiv)(a)? röst(er|en)?\b	aktiv form, passiv form (fine about people)	calque of "active/passive voice"	claude
+warn	\bvänligen observera\b	tänk på att, obs!	calque of "please observe / note"	claude
+warn	\b(omfattande|ultimata?|kompletta?) guide(n)?\b	guide, or say what it covers	calque of "comprehensive / ultimate guide"	claude
+warn	\bing(et|en) mer gissning	du slipper gissa	calque of "no more guesswork"	claude
+warn	^(\d+[.)] )?hur man (?!.*\?)	"Så väljer du ..." as a heading	heading "How to ..."	claude
+warn	\bdet bästa av allt\?	cut, state the point	calque of "best of all?"	claude
+warn	\benskild(a)? felpunkt(er)?\b	svag punkt	calque of "single point of failure"	claude
+warn	\bta(r)? (vi )?(dig|er|oss) med på en resa genom\b	visa, berätta om	calque of "take you on a journey through"	claude
+error	\bkontakta försäljning\b	Kontakta oss, Prata med en säljare	calque of "contact sales"	claude
+warn	\b(är|vara|alla|ni|ligger|håller) på samma sida\b(?! (av|som|om|i))	är överens, vet vad som gäller	calque of "on the same page"	claude
+warn	\bövertänk(a|er|t|te)?\b	grubbla, tänka för mycket	calque of "overthink"	claude
+warn	\bgame[- ]?changer\b	gör stor skillnad	calque of "game changer"	claude
+warn	^har du någonsin\b	start with the point	opener "Have you ever ...?"	claude
+warn	\bkänsla av brådska\b	få det att kännas bråttom, or a deadline	calque of "sense of urgency"	claude
+warn	\bvägkarta(n)? (till|för|mot)\b	plan	calque of "roadmap to"	claude
+warn	\bdjupt arbete\b	arbeta ostört	calque of "deep work"	claude
+warn	\bprioritera skoningslöst\b	prioritera hårt	calque of "prioritize ruthlessly"	claude
+warn	\b(stor genomslagskraft|(låg|hög) inverkan|arbete med högt värde)\b	det som gör störst nytta	calque of "high-impact work"	claude
+warn	\bkänn(a|er) (dig|sig|mig|oss) (mer )?fulländad\b	nöjd med vad man fått gjort	calque of "feel accomplished"	claude
+warn	\bsätt(a|er)? [^.]{1,40} på autopilot\b	låta det gå automatiskt	calque of "put on autopilot"	claude
+warn	\bkundframgång\b	kundsupport, kundansvariga	calque of "customer success"	claude
+warn	\bbekväm(a)? med (att|grundläggande)\b	van vid, trygg med	calque of "comfortable with"	claude
+warn	\bkomfortnivå\b	hur trygg du känner dig	calque of "comfort level"	claude
+warn	(^|[,.–-] )(och )?lita på mig,	tro mig	calque of "trust me"	claude
+warn	\bär (den här \w+|detta|det här) (något )?för dig\b	då passar det dig, or cut	calque of "this is for you"	claude
+warn	\bsom ett resultat( av detta)?\b(?! av)	därför	calque of "as a result"	claude
+warn	\bfå(r)? ut det mesta av\b	utnyttja, ha mest nytta av	calque of "get the most out of"	claude
+warn	\bta(r)? kontroll över (din|ditt|dina|er)\b	få ordning på	calque of "take control of your"	claude
+warn	\b(och|men) det är inte allt\b	dessutom	calque of "and that's not all"	claude
+warn	\bdefinitiv(a)? guide(n)?\b	guide	calque of "the definitive guide"	claude
+warn	\b(personliga|privata) och professionella\b	privat och i jobbet	calque of "personal and professional"	claude
+warn	\bgenomförbar(a|t)? (steg|plan\w*|insikter|uppgifter|råd)\b	konkreta steg	calque of "actionable"	claude
+warn	\bhanterbar(a|t)? (del\w*|steg|uppgifter|bitar)\b	mindre delar	calque of "manageable chunks"	claude
+warn	\bsom verkligen (betyder något|räknas|spelar roll)\b	det viktigaste	calque of "what really matters"	claude
+warn	\bkänn(a|er|t|de)? (dig|sig|oss|mig) överväldiga(d|de)\b	"det blir för mycket", stressad	calque of "feel overwhelmed"	claude
+warn	\binte (är )?förhandlingsbar(a|t)?\b|\bicke[- ]förhandlingsbar	ett måste, ett krav	calque of "non-negotiable"; fine about prices and contracts	claude
+warn	(?<!slag )(?<!slå )\bunder bältet\b	har gjort, har bakom sig	calque of "under your belt"	claude
+warn	\bsociala? bevis(et|en)?\b	kundomdömen, andras omdömen	calque of "social proof"	claude
+warn	\bsmärtpunkt(er|erna)?\b	problem, det som är krångligt	calque of "pain point"	claude
+warn	\bdriv(a|er) (\w+ )?trafik\b	få fler besökare	calque of "drive traffic"	claude
+warn	\bpassionera(d|de|t) för\b	brinner för	calque of "passionate about"	claude
+warn	^(\d+[.)] )?hur du (?!.*(\?|\.$))	"Så startar du ..." as a heading	heading "How you ..."	claude
+warn	\bexplosionsradie	vad som drabbas, hur stor skadan blir	calque of "blast radius"; fine about explosions	claude
+warn	\ben (djupare|närmare) titt på\b	mer om	calque of "a deeper look at"	claude
+warn	\bvad du står emot\b	vad du har att möta, vilka du konkurrerar med	calque of "what you are up against"	claude
+warn	\bsociala? ingenjör(skonst|s)	social manipulation	calque of "social engineering"	claude
+warn	\bkasta (ut )?ett brett nät\b	rikta sig brett	calque of "cast a wide net"	claude
+warn	\butseendet och känslan\b|\butseende och känsla\b	utseendet	calque of "look and feel"	claude
+warn	\bgö(r|ra|rde) hela skillnaden\b	är avgörande, betyder mycket	calque of "make all the difference"	claude
+warn	\bi aktion\b	när de används, i arbete	calque of "in action"	claude
+warn	\bgånger mer sannolikt\b	så stor chans, så stor risk	calque of "times more likely"	claude
+warn	\binnan du hoppar in\b	innan du sätter i gång	calque of "before you jump in"	claude
+warn	\bsäkerhetsställning	säkerhetsnivå	calque of "security posture"	claude
+warn	\bnollförtroende	zero trust, nolltillit	calque of "zero trust"	claude
+warn	\bresa(n)? (\w+ ){0,3}(har bara börjat|börjar (nu|här)|tar inte slut)	cut it	calque of "your journey has just begun"; fine about travel	claude
+warn	\bleta längre än\b	välj, X räcker	calque of "look no further than"	claude
+warn	\bi kommentarerna (nedan|här)\b	skriv en kommentar	calque of "in the comments below"	claude
+warn	\bvarumärkesröst	tonläge, tilltal	calque of "brand voice"	claude
+warn	\btvingande (produktbeskrivning|innehåll|text|berättelse|erbjudande)	övertygande, som säljer	wrong sense of "compelling"	claude
+warn	\b(hot|konkurrens|cyberbrotts|cyberhots|e-handels|affärs|marknadsförings)landskap(et)?\b	hotbild, konkurrens, marknad	calque of "landscape"	claude
+warn	\baccepter(a|ar) (\w+ )?betalning(ar)?\b	ta emot betalningar	calque of "accept payments"	claude
+warn	\binkluderar:\s*$	är, till exempel	calque of "include:" before a list	claude
+warn	\bkrypter\w+ (\w+ ){0,3}i vila\b|\bdata i vila\b	lagrade data, när de lagras	calque of "encrypted at rest"	claude
+warn	\bmöjliggör för \w+ att\b	låter, gör att X kan	calque of "enables X to"	claude
+error	\bhandtag (på|i) (dina )?sociala medier	användarnamn	calque of "social media handles"	claude
+error	\bbollen (är |ligger )?i (din|er|vår|min|deras|hans|hennes) domstol\b	bollen ligger hos dig	calque of "the ball is in your court"	liu
+error	\bgör (ingen|inte någon) mening\b	är inte begripligt, är inte vettigt	calque of "makes no sense"	claude
+error	\bta(r|git)? (stor |full )?fördel av\b	dra nytta av, utnyttja	calque of "take advantage of"	claude
+warn	\bkommer (till|med) ett pris\b	har sitt pris, kostar	calque of "comes at a price"	liu
+warn	\blåt oss (börja|titta|se|gå|prata|utforska|dyka)\b	nu ska vi, vi börjar med, or leave out	calque of "let's"; none in 1 million words of Swedish agency text	liu+opus
+warn	\bkapab(el|elt|la) (till )?att\b	kan, klarar att	calque of "capable of"	opus
+warn	\bslut(a|ar|ade|at) upp (som|med|i|på)\b	hamnar till slut, blir till slut	calque of "end up"	opus
+warn	\bi frånvaro av\b	utan, om det inte finns	calque of "in the absence of"	eu
+warn	\bsom svar på\b	med anledning av, efter	calque of "in response to"; fine for a literal answer	opus
+warn	\bpå området för\b	inom, i fråga om	calque of "in the area of"	eu+opus
+warn	\bnivå(n|er|erna) av\b	nivån på, halten av, mängden	calque of "level of"	opus
+warn	\b(föreslå|föreslår|föreslog|föreslagit) att (godkänna|ta|ändra|införa|använda|minska|öka|inrätta|bevilja|anta|göra|ge|lägga|stryka)\b	föreslog att X skulle godkännas, föreslog att vi skulle	calque of "propose to" + infinitive	eu
+warn	\bdet (bör|ska|skall|måste) (noteras|påpekas|understrykas) att\b	observera att, or leave out	calque of "it should be noted that"	eu+opus
+warn	\btillhandahåll(en|et|na) av\b	från	calque of "provided by"	eu
+style	\bdet faktum att\b	att, eftersom	"the fact that"; much more common in translated text	eu+opus
+style	\b(erlägg(a|er|s))\b	betala	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(inkom(ma|mer|mit) med)\b	lämna in, skicka in	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(erfordra(s|r|des)?|erforderlig(a|t)?)\b	behövs, krävs, nödvändig	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(föreligg(a|er))\b	finnas	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(föranled(a|er|s|de|tt))\b	leda till, orsaka	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bjämlikt (\d|§|lag|förordning|artikel|kap)	enligt	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(tillställ(a|er|s|ts))\b	skicka till	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(hemställ(a|er|t|an))\b	begära, begäran	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(åtnjut(a|er|it))\b	få, ha	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(utrön(a|er|t))\b	ta reda på	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(anmoda(r|s|t|d|de|n)?)\b	uppmana	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bdärvid\b	då	officialese, on the Swedish government's list of words to replace	regeringen
+style	\beljest\b	annars	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(efterkomma|hörsamma)(r|s|t|de)?\b	följa	officialese, on the Swedish government's list of words to replace	regeringen
+style	\butan hinder av\b	trots	officialese, on the Swedish government's list of words to replace	regeringen
+style	\b(tillskapa(r|s|t|ts|de)?)\b	skapa	officialese, on the Swedish government's list of words to replace	regeringen
+style	\butom riket\b	utomlands	officialese, on the Swedish government's list of words to replace	regeringen
+style	\bsåvitt avser\b	när det gäller	officialese, on the Swedish government's list of words to replace	regeringen
+error	\brättigheter reserverade\b	med ensamrätt, alla rättigheter förbehållna	calque of "all rights reserved"	opus
+error	\bvid dina fingertoppar\b	nära till hands, direkt	calque of "at your fingertips"	opus
+error	\ben av ett slag\b	unik	calque of "one of a kind"	opus
+error	\bhögt rekommendera(d|t|de)\b	varmt rekommenderad	calque of "highly recommended"	opus
+warn	\btillåter (dig|er|oss|användare\w*) att\b	låter dig, gör att du kan	calque of "allows you to"	opus
+warn	\bger (dig|er) möjlighet(en)? att\b	du kan	calque of "gives you the opportunity to"	opus
+warn	\bfrån det ögonblick\b	så fort, från det att	calque of "from the moment"	opus
+warn	\bi världen av\b	inom, bland	calque of "in the world of"	opus
+style	\bi hjärtat av\b	mitt i, i centrala	calque of "in the heart of"	opus
+warn	\bligger i centrum av\b	ligger i centrala	calque of "in the center of"	opus
+warn	\bdra(r|git)? fördel av\b	dra nytta av, utnyttja	calque of "take advantage of"	opus
+warn	\bdedikera(d|de|t) (till|åt)\b	ägnad åt, för, engagerad i	calque of "dedicated to"	opus
+warn	\binte begränsa(t|d|de) till\b	bland annat, till exempel	calque of "including but not limited to"	opus
+warn	\balla av (dem|oss|er|dessa)\b	alla, alla dessa	calque of "all of them"	opus
+warn	\b(varje|alla) aspekt(er)? av\b	allt som rör, hela	calque of "every aspect of"	opus
+warn	\bför (din|er) bekvämlighet\b	leave out, or say what the reader gains	calque of "for your convenience"	opus
+warn	\b(volymen|längden|antalet|priset|färgen|kvaliteten|storleken) av (den|det|de|din|ditt|dina|en|ett)\b	längden på, priset på	calque of "the length of"	opus
+warn	\bi tillägg\b	dessutom, utöver	calque of "in addition"	opus
+warn	\b(med|genom) användning av\b	med, med hjälp av	calque of "using", "with the use of"	opus
+warn	\bbasera(d|t|de) i\b	med säte i, som finns i	calque of "based in"	opus
+warn	\bkolla in (vår|våra|vårt)\b	se, läs, titta på	calque of "check out our"	opus
+warn	\bdu kommer att (kunna|se|hitta|upptäcka|älska|märka|behöva)\b	present tense: du kan, du ser, du behöver	calque of "you will"	opus
+warn	\bkommer att (hjälpa|ge) (dig|er)\b	present tense: hjälper dig, ger dig	calque of "will help you"	opus
+warn	\b(brett|stort) spektr(um|a) av\b	många olika	calque of "a wide spectrum of"	opus
+warn	\bäven känd som\b	även kallad	calque of "also known as"	opus
+warn	\bhöra från (dig|er)\b	höra av dig	calque of "hear from you"	opus
+warn	\bidealisk(t|a)? för\b	passar, perfekt till	calque of "ideal for"	opus
+warn	\b(din|ditt|er|ert) lokala\b	närmaste, där du bor	calque of "your local"	opus
+warn	\bi avsaknad av\b	utan	calque of "in the absence of"	opus
+style	\bpå (grundval|basis) av\b	utifrån, efter	calque of "on the basis of"	opus
+style	\boch mycket mer\b	med mera	"and much more"; far more common in translated text	opus
+error	\bförståelse till\b	förståelse för	wrong preposition	claude
+warn	(?<!skillnaden )\bberoende från\b	beroende av, beroende på	calque of "dependence/independence from"	claude
+warn	\b(återkomm(er|a)|kom(ma|mer|mit)? tillbaka) för mer(?=\s*([.!?,]|$))	kommer tillbaka gång på gång	calque of "come back for more"	claude
+warn	\b(är|som) en resa av (?!(den|det|detta|denna)\b)	handlar om, or say what happens	calque of "a journey of"	claude
+warn	\b(jobba|jobb|arbeta|arbete) om (jobb|arbete)(et)?\b	say what it is: möten, uppföljning, administration	calque of "work about work"	claude
+style	\bför närvarande\b	just nu, i dag, or cut	correct but stiff; about ten times as common in web translations as in news	opus
