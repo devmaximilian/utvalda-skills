@@ -214,6 +214,8 @@ Two per sentence at most, or it becomes a cipher.
 
 ## Emoji
 
+For reading emoji in a source, or when the user asks for them. Otherwise keep the source's emoji as they are and add none, including those in the tables above.
+
 - 💀 😭 laughing (not death or grief) · 🙏 please or thanks, also mock pleading · 🔥 excellent
 - 🥀 sad, usually ironic · 💔 ironic disappointment · 🫡 will do · 🫠 coping · 😮‍💨 relief or admiration
 - 🗣️ said loudly · 🚩 warning sign · 🧢 a lie · 👀 interested · 🤡 foolish, often oneself · 🐐 the GOAT

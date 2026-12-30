@@ -7,7 +7,7 @@ description: Translate text into dense, natural-sounding gen-z English, using a 
 
 Read [dictionary.md](dictionary.md) before translating. It is organised by meaning: look up what the source is *saying*, then pick the term.
 
-Return only the translation, unless the user asks for notes or alternatives.
+Return only the translation, unless the user asks for notes or alternatives. Never explain a joke, in the text or after it: no glosses, no "(meaning…)", no spelled-out punchline. A joke in the source stays a joke, with its timing intact.
 
 ## Settings
 
@@ -18,7 +18,7 @@ Defaults apply unless the user says otherwise.
 | Density | **full**: a slang move in nearly every clause | **light**: one per sentence, safe for a mixed audience. **brainrot**: maximum, absurdity welcome |
 | Voice | group chat | caption, video voiceover, corporate parody (formal syntax, slang nouns) |
 | Casing | lowercase, light punctuation | standard casing for documents and slides |
-| Emoji | 0 to 2 per paragraph | none, or heavy for brainrot |
+| Emoji | same as the source: keep its emoji where they are, add none if it has none | add or remove only if asked |
 | Language | English, whatever the source language | keep the source language only if asked |
 
 ## Method
@@ -63,7 +63,7 @@ A dense clause uses two layers, sometimes three. Four is a parody of itself.
 
 ## Reverse direction
 
-Slang to plain English: give the meaning in neutral register, keep the stance, and note irony where it flips the sense ("love that for me" is a complaint). For one term: meaning, pattern, example, whether it is still current.
+Slang to plain English: give the meaning in neutral register, keep the stance, and translate irony as what it means ("love that for me" is a complaint) without commenting on it. For one term: meaning, pattern, example, whether it is still current.
 
 ## Examples
 
@@ -85,4 +85,4 @@ Slang to plain English: give the meaning in neutral register, keep the stance, a
 **Too much, and why**
 > no cap fr fr the food was bussin fire goated slay but the service was mid sus cringe ong 💀💀
 
-Synonyms piled up, tags at both ends, "sus" used for slow, and the complaint about price is gone.
+Synonyms piled up, emoji the source didn't have, tags at both ends, "sus" used for slow, and the complaint about price is gone.
